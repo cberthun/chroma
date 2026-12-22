@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Feedback und Overlays – Komponenten – {{site.name}}", "description": "Dialoge, Drawer, Popover, Hinweise und Ladezustände."})
+</head>
+<body data-page="ressourcen">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><a class="hover:text-ink" href="komponenten.html">Komponenten</a><span aria-hidden="true">/</span><span aria-current="page">Feedback &amp; Overlays</span></nav>
+        <p class="eyebrow mt-10">UI-Bibliothek</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Feedback &amp; Overlays</h1>
+        <p class="lead">Dialoge, Drawer, Popover, Hinweise und Ladezustände.</p>
+        <div class="mt-8"><nav class="tabs" aria-label="Bibliothek"><a class="tab" href="komponenten.html">Grundlagen</a><a class="tab " href="komponenten-navigation.html">Navigation</a><a class="tab " href="komponenten-formulare.html">Formulare</a><a class="tab " href="komponenten-daten.html">Daten</a><a class="tab bg-ink text-bg!" href="komponenten-feedback.html" aria-current="page">Feedback &amp; Overlays</a><a class="tab " href="komponenten-marketing.html">Marketing</a></nav></div>
+      </div>
+    </section>
+    <div class="wrap py-10">
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c0">
+        <h2 id="c0" class="h3 scroll-mt-28">Drawer</h2>
+        <p class="mt-1 text-sm text-muted">Seitlich einfahrendes Panel.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><div><button type="button" class="btn-primary" data-open-modal="drawer">Drawer öffnen</button><dialog id="drawer" class="drawer" aria-labelledby="drawer-t"><h3 id="drawer-t" class="h3">Filter</h3><div class="mt-5 space-y-3 text-sm"><label class="flex gap-3"><input type="checkbox" class="accent-accent">Nur offene</label><label class="flex gap-3"><input type="checkbox" class="accent-accent">Nur meine</label></div><form method="dialog" class="mt-8"><button class="btn-primary">Anwenden</button></form></dialog></div></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code0">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code0">&lt;div&gt;
+  &lt;button type="button" class="btn-primary" data-open-modal="drawer"&gt;Drawer öffnen&lt;/button&gt;
+  &lt;dialog id="drawer" class="drawer" aria-labelledby="drawer-t"&gt;
+    &lt;h3 id="drawer-t" class="h3"&gt;Filter&lt;/h3&gt;
+    &lt;div class="mt-5 space-y-3 text-sm"&gt;
+      &lt;label class="flex gap-3"&gt;
+        &lt;input type="checkbox" class="accent-accent"&gt;Nur offene&lt;/label&gt;
+        &lt;label class="flex gap-3"&gt;
+          &lt;input type="checkbox" class="accent-accent"&gt;Nur meine&lt;/label&gt;
+        &lt;/div&gt;
+        &lt;form method="dialog" class="mt-8"&gt;
+          &lt;button class="btn-primary"&gt;Anwenden&lt;/button&gt;
+        &lt;/form&gt;
+      &lt;/dialog&gt;
+    &lt;/div&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c1">
+        <h2 id="c1" class="h3 scroll-mt-28">Popover</h2>
+        <p class="mt-1 text-sm text-muted">Nativ, schließt beim Klick daneben.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><div><button type="button" class="btn-ghost" popovertarget="pop">Details</button><div id="pop" popover class="m-auto max-w-xs rounded-2xl border border-line bg-surface p-5 text-sm text-ink shadow-xl">Ein Popover braucht kein JavaScript.</div></div></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code1">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code1">&lt;div&gt;
+  &lt;button type="button" class="btn-ghost" popovertarget="pop"&gt;Details&lt;/button&gt;
+  &lt;div id="pop" popover class="m-auto max-w-xs rounded-2xl border border-line bg-surface p-5 text-sm text-ink shadow-xl"&gt;Ein Popover braucht kein JavaScript.&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c2">
+        <h2 id="c2" class="h3 scroll-mt-28">Cookie-Hinweis</h2>
+        <p class="mt-1 text-sm text-muted">Vorschau. Diese Vorlage setzt selbst keine Cookies.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><div><button type="button" class="btn-ghost" data-show="cookie">Hinweis anzeigen</button><div id="cookie" hidden class="fixed inset-x-4 bottom-4 z-50 mx-auto max-w-xl rounded-2xl border border-line bg-surface p-5 shadow-2xl"><p class="text-sm">Wir möchten Statistik-Cookies setzen. Ohne eure Zustimmung passiert nichts.</p><div class="mt-4 flex flex-wrap justify-end gap-3"><button type="button" class="btn-ghost" data-hide="cookie">Ablehnen</button><button type="button" class="btn-ghost" data-hide="cookie">Akzeptieren</button></div></div></div></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code2">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code2">&lt;div&gt;
+  &lt;button type="button" class="btn-ghost" data-show="cookie"&gt;Hinweis anzeigen&lt;/button&gt;
+  &lt;div id="cookie" hidden class="fixed inset-x-4 bottom-4 z-50 mx-auto max-w-xl rounded-2xl border border-line bg-surface p-5 shadow-2xl"&gt;
+    &lt;p class="text-sm"&gt;Wir möchten Statistik-Cookies setzen. Ohne eure Zustimmung passiert nichts.&lt;/p&gt;
+    &lt;div class="mt-4 flex flex-wrap justify-end gap-3"&gt;
+      &lt;button type="button" class="btn-ghost" data-hide="cookie"&gt;Ablehnen&lt;/button&gt;
+      &lt;button type="button" class="btn-ghost" data-hide="cookie"&gt;Akzeptieren&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c3">
+        <h2 id="c3" class="h3 scroll-mt-28">Bestätigungsdialog</h2>
+        <p class="mt-1 text-sm text-muted">Für unwiderrufliche Aktionen.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><div><button type="button" class="btn-ghost" data-open-modal="del">Server löschen …</button><dialog id="del" class="modal" aria-labelledby="del-t"><h3 id="del-t" class="h3">Wirklich löschen?</h3><p class="mt-2 text-sm text-muted">Das lässt sich nicht rückgängig machen.</p><form method="dialog" class="mt-6 flex justify-end gap-3"><button class="btn-ghost">Abbrechen</button><button class="btn bg-red-600 text-white">Löschen</button></form></dialog></div></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code3">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code3">&lt;div&gt;
+  &lt;button type="button" class="btn-ghost" data-open-modal="del"&gt;Server löschen …&lt;/button&gt;
+  &lt;dialog id="del" class="modal" aria-labelledby="del-t"&gt;
+    &lt;h3 id="del-t" class="h3"&gt;Wirklich löschen?&lt;/h3&gt;
+    &lt;p class="mt-2 text-sm text-muted"&gt;Das lässt sich nicht rückgängig machen.&lt;/p&gt;
+    &lt;form method="dialog" class="mt-6 flex justify-end gap-3"&gt;
+      &lt;button class="btn-ghost"&gt;Abbrechen&lt;/button&gt;
+      &lt;button class="btn bg-red-600 text-white"&gt;Löschen&lt;/button&gt;
+    &lt;/form&gt;
+  &lt;/dialog&gt;
+&lt;/div&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c4">
+        <h2 id="c4" class="h3 scroll-mt-28">Toast</h2>
+        <p class="mt-1 text-sm text-muted">Kurze Rückmeldung.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><div class="flex flex-wrap gap-3"><button type="button" class="btn-ghost" data-toast="Gespeichert ✓">Erfolg</button><button type="button" class="btn-ghost" data-toast="Keine Verbindung ✕">Fehler</button></div></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code4">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code4">&lt;div class="flex flex-wrap gap-3"&gt;
+  &lt;button type="button" class="btn-ghost" data-toast="Gespeichert ✓"&gt;Erfolg&lt;/button&gt;
+  &lt;button type="button" class="btn-ghost" data-toast="Keine Verbindung ✕"&gt;Fehler&lt;/button&gt;
+&lt;/div&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c5">
+        <h2 id="c5" class="h3 scroll-mt-28">Ladezustände</h2>
+        <p class="mt-1 text-sm text-muted">Spinner, Punkte und Skeleton.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><div class="flex flex-wrap items-center gap-10"><span class="size-8 animate-spin rounded-full border-2 border-ink/15 border-t-accent" role="status" aria-label="Lädt"></span><span class="flex gap-1" aria-hidden="true"><i class="size-2 animate-bounce rounded-full bg-accent"></i><i class="size-2 animate-bounce rounded-full bg-accent [animation-delay:.1s]"></i><i class="size-2 animate-bounce rounded-full bg-accent [animation-delay:.2s]"></i></span><div class="w-48 space-y-2"><div class="skeleton h-3"></div><div class="skeleton h-3 w-2/3"></div></div></div></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code5">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code5">&lt;div class="flex flex-wrap items-center gap-10"&gt;
+  &lt;span class="size-8 animate-spin rounded-full border-2 border-ink/15 border-t-accent" role="status" aria-label="Lädt"&gt;
+  &lt;/span&gt;
+  &lt;span class="flex gap-1" aria-hidden="true"&gt;
+    &lt;i class="size-2 animate-bounce rounded-full bg-accent"&gt;
+    &lt;/i&gt;
+    &lt;i class="size-2 animate-bounce rounded-full bg-accent [animation-delay:.1s]"&gt;
+    &lt;/i&gt;
+    &lt;i class="size-2 animate-bounce rounded-full bg-accent [animation-delay:.2s]"&gt;
+    &lt;/i&gt;
+  &lt;/span&gt;
+  &lt;div class="w-48 space-y-2"&gt;
+    &lt;div class="skeleton h-3"&gt;
+    &lt;/div&gt;
+    &lt;div class="skeleton h-3 w-2/3"&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c6">
+        <h2 id="c6" class="h3 scroll-mt-28">Leerer Zustand</h2>
+        <p class="mt-1 text-sm text-muted">Mit nächstem Schritt.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><div class="rounded-2xl border border-dashed border-line p-10 text-center"><p class="font-medium">Noch keine Projekte</p><p class="mt-1 text-sm text-muted">Legt das erste an, um loszulegen.</p><button type="button" class="btn-primary mt-5" data-toast="Demo">Projekt anlegen</button></div></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code6">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code6">&lt;div class="rounded-2xl border border-dashed border-line p-10 text-center"&gt;
+  &lt;p class="font-medium"&gt;Noch keine Projekte&lt;/p&gt;
+  &lt;p class="mt-1 text-sm text-muted"&gt;Legt das erste an, um loszulegen.&lt;/p&gt;
+  &lt;button type="button" class="btn-primary mt-5" data-toast="Demo"&gt;Projekt anlegen&lt;/button&gt;
+&lt;/div&gt;</code></pre>
+        </details>
+      </section>
+    </div>
+    <p data-toast-box role="status" hidden class="fixed bottom-6 left-1/2 z-50 -translate-x-1/2 rounded-full bg-ink px-5 py-3 text-sm text-bg shadow-xl"></p>
+  </main>
+  @@include('footer.html')
+</body>
+</html>

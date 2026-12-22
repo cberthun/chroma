@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Security Consultant – {{site.name}}", "description": "Beispiel einer Stellenanzeige."})
+</head>
+<body data-page="ueber">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><a class="hover:text-ink" href="karriere.html">Karriere</a><span aria-hidden="true">/</span><span aria-current="page">Security Consultant</span></nav>
+        <p class="eyebrow mt-10">Remote · Teilzeit möglich</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Security Consultant</h1>
+        <p class="lead">Komm in ein Team, das ruhig und sorgfältig arbeitet.</p>
+        <div class="mt-9"><a href="kontakt.html" class="btn-primary">Jetzt bewerben</a></div>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <div class="grid gap-4 lg:grid-cols-2"><div class="card"><h2 class="h3">Deine Aufgaben</h2><div class="mt-5"><ul class="check-list"><li>Audits durchführen</li><li>Maßnahmen priorisieren</li><li>Teams schulen</li></ul></div></div><div class="card"><h2 class="h3">Das bringst du mit</h2><div class="mt-5"><ul class="check-list"><li>Erfahrung in IT-Sicherheit</li><li>Verständliche Sprache</li><li>Sorgfalt im Umgang mit Daten</li></ul></div></div></div>
+      </div>
+    </section>
+  </main>
+  @@include('footer.html')
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Gesundheit – {{site.name}}", "description": "Verlässlich, wo es zählt."})
+</head>
+<body data-page="leistungen">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><a class="hover:text-ink" href="branchen.html">Branchen</a><span aria-hidden="true">/</span><span aria-current="page">Gesundheit</span></nav>
+        <p class="eyebrow mt-10">Gesundheit</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Verlässlich, wo es zählt.</h1>
+        <p class="lead">Typische Herausforderungen in der Branche Gesundheit und wie man sie angeht.</p>
+        <div class="mt-9"><a href="kontakt.html" class="btn-primary">Gespräch vereinbaren</a></div>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <div class="grid gap-4 lg:grid-cols-2"><div class="card"><h2 class="h3">Herausforderungen</h2><ul class="mt-5 space-y-3 text-sm text-muted"><li>✕ Sensible Daten</li><li>✕ Ausfälle stören den Betrieb</li><li>✕ Viele geteilte Arbeitsplätze</li></ul></div><div class="card border-accent!"><h2 class="h3">Unser Vorgehen</h2><div class="mt-5"><ul class="check-list"><li>Zugriffe nach Rolle</li><li>Geprüfte Sicherungen</li><li>Schneller Nutzerwechsel</li></ul></div></div></div>
+        <img src="assets/img/covers/cover-3.svg" alt="" width="800" height="450" class="mt-4 aspect-[21/9] w-full rounded-3xl object-cover">
+      </div>
+    </section>
+    <section class="section border-t border-line">
+      <div class="wrap">
+        <p class="eyebrow">Projekte</p>
+        <h2 class="h2">Beispiele aus der Praxis.</h2>
+        <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <a data-item="cloud" href="projekt-nordwerk.html" class="group overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-1.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><span class="chip">Cloud</span><h3 class="h3 mt-4">Cloud-Umzug ohne Stillstand</h3><p class="mt-1 text-sm text-muted">Nordwerk · −38 % Infrastrukturkosten</p><p class="link mt-4">Fallstudie ansehen →</p></div>
+          </a>
+          <a data-item="software" href="projekt-feldmark.html" class="group overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-2.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><span class="chip">Software</span><h3 class="h3 mt-4">Auftragserfassung neu gedacht</h3><p class="mt-1 text-sm text-muted">Feldmark · 6× schneller erfasst</p><p class="link mt-4">Fallstudie ansehen →</p></div>
+          </a>
+          <a data-item="security" href="projekt-quantia.html" class="group overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-3.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><span class="chip">Sicherheit</span><h3 class="h3 mt-4">Vom Audit zum Notfallplan</h3><p class="mt-1 text-sm text-muted">Quantia · 0 offene kritische Befunde</p><p class="link mt-4">Fallstudie ansehen →</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+    @@include('cta.html')
+  </main>
+  @@include('footer.html')
+</body>
+</html>

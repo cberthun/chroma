@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('app-head.html', {"title": "Benutzer"})
+</head>
+<body data-page="benutzer">
+  @@include('app-sidebar.html')
+  <div class="min-w-0 lg:pl-64">
+    @@include('app-topbar.html')
+    <main id="inhalt" class="app-main mx-auto w-full max-w-7xl space-y-5 p-4 sm:p-6">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div><h1 class="text-2xl font-medium tracking-tight">Benutzer</h1><p class="mt-1 text-sm text-muted">5 Konten · 2 ohne 2FA</p></div>
+        <div class="flex flex-wrap gap-2"><button type="button" class="btn-primary" data-open-modal="invite">Einladen</button></div>
+      </div>
+      <div data-filterable>
+        <input data-search type="search" class="field mb-4 mt-0 sm:w-72" placeholder="Benutzer suchen …" aria-label="Benutzer suchen">
+        <div class="table-wrap"><table class="table min-w-[46rem]!"><thead><tr><th>Name</th><th>Rolle</th><th>2FA</th><th>Status</th><th>Zuletzt aktiv</th><th><span class="sr-only">Aktionen</span></th></tr></thead><tbody>
+          <tr data-item="user"><td><span class="flex items-center gap-3"><span class="avatar size-8!" style="background:#6d4aff" aria-hidden="true">AM</span><span><strong class="block font-medium text-ink">Alex Muster</strong>alex@example.com</span></span></td><td>Administrator</td><td><span class="badge badge-success">✓ An</span></td><td><span class="badge badge-success">✓ Aktiv</span></td><td>gerade eben</td><td><button type="button" class="link" data-open-modal="edit-user">Bearbeiten</button></td></tr>
+          <tr data-item="user"><td><span class="flex items-center gap-3"><span class="avatar size-8!" style="background:#6d4aff" aria-hidden="true">JB</span><span><strong class="block font-medium text-ink">Jona Beispiel</strong>jona@example.com</span></span></td><td>Techniker</td><td><span class="badge badge-success">✓ An</span></td><td><span class="badge badge-success">✓ Aktiv</span></td><td>vor 1 Std.</td><td><button type="button" class="link" data-open-modal="edit-user">Bearbeiten</button></td></tr>
+          <tr data-item="user"><td><span class="flex items-center gap-3"><span class="avatar size-8!" style="background:#6d4aff" aria-hidden="true">KV</span><span><strong class="block font-medium text-ink">Kim Vorlage</strong>kim@example.com</span></span></td><td>Techniker</td><td><span class="badge badge-success">✓ An</span></td><td><span class="badge badge-success">✓ Aktiv</span></td><td>vor 3 Std.</td><td><button type="button" class="link" data-open-modal="edit-user">Bearbeiten</button></td></tr>
+          <tr data-item="user"><td><span class="flex items-center gap-3"><span class="avatar size-8!" style="background:#6d4aff" aria-hidden="true">SB</span><span><strong class="block font-medium text-ink">Sam Beispiel</strong>sam@example.com</span></span></td><td>Manager</td><td><span class="badge badge-danger">✕ Aus</span></td><td><span class="badge badge-success">✓ Aktiv</span></td><td>gestern</td><td><button type="button" class="link" data-open-modal="edit-user">Bearbeiten</button></td></tr>
+          <tr data-item="user"><td><span class="flex items-center gap-3"><span class="avatar size-8!" style="background:#6d4aff" aria-hidden="true">RT</span><span><strong class="block font-medium text-ink">Robin Test</strong>robin@example.com</span></span></td><td>Kunde</td><td><span class="badge badge-danger">✕ Aus</span></td><td><span class="badge badge-warning">! Eingeladen</span></td><td>—</td><td><button type="button" class="link" data-open-modal="edit-user">Bearbeiten</button></td></tr>
+        </tbody></table></div>
+        <p data-empty hidden class="mt-4 rounded-2xl border border-dashed border-line p-10 text-center text-muted">Niemand gefunden.</p>
+      </div>
+      <dialog id="invite" class="modal" aria-labelledby="invite-t">
+        <h2 id="invite-t" class="text-lg font-medium">Benutzer einladen</h2>
+        <form method="dialog" class="mt-4 space-y-4"><label class="block text-sm font-medium">E-Mail<input class="field" type="email" value="" required></label><label class="block text-sm font-medium">Rolle<select class="field"><option>Techniker</option><option>Manager</option><option>Kunde</option><option>Administrator</option></select></label><div class="flex justify-end gap-3"><button class="btn-ghost" formnovalidate>Abbrechen</button><button class="btn-primary">Einladen</button></div></form>
+      </dialog>
+      <dialog id="edit-user" class="modal" aria-labelledby="edit-user-t">
+        <h2 id="edit-user-t" class="text-lg font-medium">Benutzer bearbeiten</h2>
+        <form method="dialog" class="mt-4 space-y-4"><label class="block text-sm font-medium">Rolle<select class="field"><option>Techniker</option><option>Manager</option><option>Kunde</option><option>Administrator</option></select></label><label class="flex items-center justify-between gap-4 py-3"><span class="text-sm"><strong class="block font-medium">2FA erzwingen</strong><span class="text-muted">Beim nächsten Login einrichten</span></span><input type="checkbox" role="switch" class="switch" checked></label><label class="flex items-center justify-between gap-4 py-3"><span class="text-sm"><strong class="block font-medium">Konto gesperrt</strong><span class="text-muted">Anmeldung nicht möglich</span></span><input type="checkbox" role="switch" class="switch" ></label><div class="flex justify-end gap-3"><button class="btn-ghost" formnovalidate>Abbrechen</button><button class="btn-primary">Speichern</button></div></form>
+      </dialog>
+      <p class="pt-4 text-center text-xs text-muted">Demo – reines Design. Alle Daten sind erfunden, nichts wird gespeichert.</p>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Leistungen – {{site.name}}", "description": "Software, Cloud, Sicherheit, Daten, Automatisierung und Support."})
+</head>
+<body data-page="leistungen">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><span aria-current="page">Leistungen</span></nav>
+        <p class="eyebrow mt-10">Leistungen</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Von der Idee bis zum Betrieb.</h1>
+        <p class="lead">Sechs Bereiche, ein Team. Ihr bucht, was ihr braucht.</p>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <div class="divide-y divide-line border-y border-line">
+          <a href="leistung-software.html" class="reveal grid gap-3 py-8 transition hover:text-accent-text sm:grid-cols-[4rem_1fr_1fr_auto] sm:items-center"><span class="font-mono text-sm text-accent-text">01</span><h2 class="text-2xl font-medium tracking-tight">Softwareentwicklung</h2><p class="text-muted">Vom internen Tool bis zum Kundenportal.</p><span aria-hidden="true">→</span></a>
+          <a href="leistung-cloud.html" class="reveal grid gap-3 py-8 transition hover:text-accent-text sm:grid-cols-[4rem_1fr_1fr_auto] sm:items-center"><span class="font-mono text-sm text-accent-text">02</span><h2 class="text-2xl font-medium tracking-tight">Cloud &amp; Infrastruktur</h2><p class="text-muted">Umzüge in Etappen, Kosten sichtbar.</p><span aria-hidden="true">→</span></a>
+          <a href="leistung-sicherheit.html" class="reveal grid gap-3 py-8 transition hover:text-accent-text sm:grid-cols-[4rem_1fr_1fr_auto] sm:items-center"><span class="font-mono text-sm text-accent-text">03</span><h2 class="text-2xl font-medium tracking-tight">IT-Sicherheit</h2><p class="text-muted">Priorisierte Maßnahmen und geübte Wiederherstellung.</p><span aria-hidden="true">→</span></a>
+          <a href="leistung-daten.html" class="reveal grid gap-3 py-8 transition hover:text-accent-text sm:grid-cols-[4rem_1fr_1fr_auto] sm:items-center"><span class="font-mono text-sm text-accent-text">04</span><h2 class="text-2xl font-medium tracking-tight">Daten &amp; Analyse</h2><p class="text-muted">Kennzahlen aus einer Quelle.</p><span aria-hidden="true">→</span></a>
+          <a href="leistung-automatisierung.html" class="reveal grid gap-3 py-8 transition hover:text-accent-text sm:grid-cols-[4rem_1fr_1fr_auto] sm:items-center"><span class="font-mono text-sm text-accent-text">05</span><h2 class="text-2xl font-medium tracking-tight">Automatisierung</h2><p class="text-muted">Freigaben und Berichte ohne Handarbeit.</p><span aria-hidden="true">→</span></a>
+          <a href="leistung-support.html" class="reveal grid gap-3 py-8 transition hover:text-accent-text sm:grid-cols-[4rem_1fr_1fr_auto] sm:items-center"><span class="font-mono text-sm text-accent-text">06</span><h2 class="text-2xl font-medium tracking-tight">Managed Support</h2><p class="text-muted">Ein Ansprechpartner, der eure Systeme kennt.</p><span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="section border-t border-line">
+      <div class="wrap">
+        <p class="eyebrow">Zusammenarbeit</p>
+        <h2 class="h2">Drei Modelle.</h2>
+        <div class="mt-10"><div class="table-wrap"><table class="table">
+          <thead><tr><th scope="col">Modell</th><th scope="col">Passt, wenn</th><th scope="col">Abrechnung</th><th scope="col">Laufzeit</th></tr></thead>
+          <tbody>
+            <tr><td>Festpreis</td><td>der Umfang klar ist</td><td>nach Meilensteinen</td><td>projektbezogen</td></tr>
+            <tr><td>Nach Aufwand</td><td>vieles noch offen ist</td><td>monatlich nach Stunden</td><td>1 Monat Frist</td></tr>
+            <tr><td>Retainer</td><td>ihr dauerhaft Unterstützung braucht</td><td>Monatspauschale</td><td>ab 6 Monaten</td></tr>
+          </tbody>
+        </table></div></div>
+      </div>
+    </section>
+    @@include('cta.html')
+  </main>
+  @@include('footer.html')
+</body>
+</html>

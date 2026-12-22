@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "{{site.name}} – IT, die klar bleibt", "description": "Softwareentwicklung, Cloud und IT-Sicherheit für den Mittelstand."})
+</head>
+<body data-page="home">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative grid items-center gap-14 py-20 sm:py-28 lg:grid-cols-[1.2fr_1fr]">
+        <div>
+          <p class="chip inline-flex items-center gap-2"><span class="size-1.5 rounded-full bg-emerald-500"></span>Kapazität für neue Projekte</p>
+          <h1 class="h1 mt-7">IT, die <span class="text-accent-text">klar</span> bleibt.</h1>
+          <p class="lead">Wir entwickeln Software, betreiben Cloud-Systeme und sichern sie ab – ohne Buzzwords und ohne Überraschungen.</p>
+          <div class="mt-9 flex flex-wrap gap-3">
+            <a href="kontakt.html" class="btn-primary">Projekt starten <span aria-hidden="true">→</span></a>
+            <a href="projekte.html" class="btn-ghost">Referenzen ansehen</a>
+          </div>
+          <div class="mt-10 flex items-center gap-4 text-sm text-muted">
+            <div class="flex -space-x-2"><span class="avatar" style="background:#6d4aff" aria-hidden="true">AM</span><span class="avatar" style="background:#1f63e0" aria-hidden="true">JK</span><span class="avatar" style="background:#0c7a70" aria-hidden="true">SB</span><span class="avatar" style="background:#c4401f" aria-hidden="true">RT</span></div>
+            <p><span class="text-amber-500" aria-label="5 von 5 Sternen">★★★★★</span><br>Beispielbewertung aus 40 Projekten</p>
+          </div>
+        </div>
+        <div data-float class="overflow-hidden rounded-2xl border border-line bg-surface shadow-2xl shadow-black/10" role="img" aria-label="Beispielhafte Statusübersicht">
+          <div class="spectrum h-1"></div>
+          <div class="flex items-center justify-between border-b border-line px-5 py-3 font-mono text-xs text-muted"><span>systemstatus</span><span class="badge badge-success">alles läuft</span></div>
+          <div class="p-5">
+            <p class="text-xs text-muted">Verfügbarkeit, 30 Tage</p>
+            <p class="mt-1 text-4xl font-medium tracking-tight">99,98 %</p>
+            <div data-bars class="mt-4 flex h-20 items-end gap-1"><i class="flex-1 rounded-sm bg-accent" style="--i:0;height:45%;opacity:0.25"></i><i class="flex-1 rounded-sm bg-accent" style="--i:1;height:60%;opacity:0.32"></i><i class="flex-1 rounded-sm bg-accent" style="--i:2;height:52%;opacity:0.39"></i><i class="flex-1 rounded-sm bg-accent" style="--i:3;height:70%;opacity:0.45"></i><i class="flex-1 rounded-sm bg-accent" style="--i:4;height:64%;opacity:0.52"></i><i class="flex-1 rounded-sm bg-accent" style="--i:5;height:80%;opacity:0.59"></i><i class="flex-1 rounded-sm bg-accent" style="--i:6;height:58%;opacity:0.66"></i><i class="flex-1 rounded-sm bg-accent" style="--i:7;height:76%;opacity:0.73"></i><i class="flex-1 rounded-sm bg-accent" style="--i:8;height:88%;opacity:0.79"></i><i class="flex-1 rounded-sm bg-accent" style="--i:9;height:72%;opacity:0.86"></i><i class="flex-1 rounded-sm bg-accent" style="--i:10;height:92%;opacity:0.93"></i><i class="flex-1 rounded-sm bg-accent" style="--i:11;height:100%;opacity:1.00"></i></div>
+            <ul class="mt-5 divide-y divide-line border-t border-line font-mono text-xs">
+              <li class="flex justify-between py-3"><span>api.gateway</span><span class="text-muted">42 ms</span></li>
+              <li class="flex justify-between py-3"><span>db.cluster</span><span class="text-muted">8 ms</span></li>
+              <li class="flex justify-between pt-3"><span>backup.nightly</span><span class="text-muted">03:00 ✓</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="border-b border-line" aria-label="Beispielkunden">
+      <div class="wrap flex flex-wrap items-center justify-between gap-x-10 gap-y-4 py-8 font-mono text-sm uppercase tracking-widest text-muted overflow-hidden"><div data-marquee class="flex flex-wrap justify-between gap-y-4">
+        <span class="px-10">Nordwerk</span><span class="px-10">Lumen&amp;Co</span><span class="px-10">Feldmark</span><span class="px-10">Quantia</span><span class="px-10">Hafenlabs</span></div>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <p class="eyebrow">Leistungen</p>
+        <h2 class="h2">Alles, was eure IT braucht.</h2>
+        <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <a href="leistung-software.html" class="card reveal block hover:border-accent"><span class="grid size-11 place-items-center rounded-xl bg-accent/10 font-mono text-accent-text" aria-hidden="true">{ }</span><h3 class="h3 mt-6">Softwareentwicklung</h3><p class="mt-2 text-sm leading-relaxed text-muted">Web-Anwendungen, Schnittstellen und interne Tools, passend zu euren Abläufen.</p><p class="link mt-5">Mehr erfahren →</p></a>
+          <a href="leistung-cloud.html" class="card reveal block hover:border-accent"><span class="grid size-11 place-items-center rounded-xl bg-accent/10 font-mono text-accent-text" aria-hidden="true">☁</span><h3 class="h3 mt-6">Cloud &amp; Infrastruktur</h3><p class="mt-2 text-sm leading-relaxed text-muted">Migration, Betrieb und Kostenkontrolle, als Code dokumentiert.</p><p class="link mt-5">Mehr erfahren →</p></a>
+          <a href="leistung-sicherheit.html" class="card reveal block hover:border-accent"><span class="grid size-11 place-items-center rounded-xl bg-accent/10 font-mono text-accent-text" aria-hidden="true">⛨</span><h3 class="h3 mt-6">IT-Sicherheit</h3><p class="mt-2 text-sm leading-relaxed text-muted">Audits, Härtung und Notfallpläne, damit ein Vorfall nicht zur Krise wird.</p><p class="link mt-5">Mehr erfahren →</p></a>
+          <a href="leistung-daten.html" class="card reveal block hover:border-accent"><span class="grid size-11 place-items-center rounded-xl bg-accent/10 font-mono text-accent-text" aria-hidden="true">▥</span><h3 class="h3 mt-6">Daten &amp; Analyse</h3><p class="mt-2 text-sm leading-relaxed text-muted">Saubere Datenflüsse und Dashboards, auf die man sich verlassen kann.</p><p class="link mt-5">Mehr erfahren →</p></a>
+          <a href="leistung-automatisierung.html" class="card reveal block hover:border-accent"><span class="grid size-11 place-items-center rounded-xl bg-accent/10 font-mono text-accent-text" aria-hidden="true">↻</span><h3 class="h3 mt-6">Automatisierung</h3><p class="mt-2 text-sm leading-relaxed text-muted">Wiederkehrende Aufgaben erledigt die Maschine.</p><p class="link mt-5">Mehr erfahren →</p></a>
+          <a href="leistung-support.html" class="card reveal block hover:border-accent"><span class="grid size-11 place-items-center rounded-xl bg-accent/10 font-mono text-accent-text" aria-hidden="true">☏</span><h3 class="h3 mt-6">Managed Support</h3><p class="mt-2 text-sm leading-relaxed text-muted">Feste Ansprechpartner und klare Reaktionszeiten.</p><p class="link mt-5">Mehr erfahren →</p></a>
+        </div>
+      </div>
+    </section>
+    <section class="section border-t border-line">
+      <div class="wrap">
+        <p class="eyebrow">Für wen</p>
+        <h2 class="h2">Passend zu eurer Situation.</h2>
+        <div data-tabs class="mt-10">
+          <div class="tabs" role="tablist">
+            <button type="button" role="tab" class="tab" id="rolle-t0" aria-controls="rolle-p0" aria-selected="true" tabindex="0">Geschäftsführung</button>
+            <button type="button" role="tab" class="tab" id="rolle-t1" aria-controls="rolle-p1" aria-selected="false" tabindex="-1">IT-Leitung</button>
+            <button type="button" role="tab" class="tab" id="rolle-t2" aria-controls="rolle-p2" aria-selected="false" tabindex="-1">Fachabteilung</button>
+          </div>
+          <div role="tabpanel" id="rolle-p0" aria-labelledby="rolle-t0" class="mt-6"><div class="card grid gap-8 lg:grid-cols-2"><div><h3 class="h3">Planbare Kosten, weniger Risiko</h3><p class="mt-3 text-sm text-muted">Ihr bekommt einen verständlichen Überblick statt technischer Details.</p></div><ul class="check-list"><li>Feste Monatspreise</li><li>Quartalsbericht in Klartext</li><li>Priorisierte Risikoliste</li></ul></div></div>
+          <div role="tabpanel" id="rolle-p1" aria-labelledby="rolle-t1" class="mt-6" hidden><div class="card grid gap-8 lg:grid-cols-2"><div><h3 class="h3">Verstärkung, die sich einfügt</h3><p class="mt-3 text-sm text-muted">Wir arbeiten in euren Werkzeugen und dokumentieren mit.</p></div><ul class="check-list"><li>Gemeinsames Ticketsystem</li><li>Infrastruktur als Code</li><li>Saubere Übergaben</li></ul></div></div>
+          <div role="tabpanel" id="rolle-p2" aria-labelledby="rolle-t2" class="mt-6" hidden><div class="card grid gap-8 lg:grid-cols-2"><div><h3 class="h3">Werkzeuge, die den Alltag erleichtern</h3><p class="mt-3 text-sm text-muted">Wir starten bei euren Abläufen, nicht bei der Technik.</p></div><ul class="check-list"><li>Klickbare Prototypen</li><li>Kurze Feedbackschleifen</li><li>Schulung inklusive</li></ul></div></div>
+        </div>
+      </div>
+    </section>
+    <section class="section border-t border-line">
+      <div class="wrap">
+        <p class="eyebrow">Projekte</p>
+        <h2 class="h2">Ergebnisse statt Folien.</h2>
+        <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <a data-item="cloud" href="projekt-nordwerk.html" class="group overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-1.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><span class="chip">Cloud</span><h3 class="h3 mt-4">Cloud-Umzug ohne Stillstand</h3><p class="mt-1 text-sm text-muted">Nordwerk · −38 % Infrastrukturkosten</p><p class="link mt-4">Fallstudie ansehen →</p></div>
+          </a>
+          <a data-item="software" href="projekt-feldmark.html" class="group overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-2.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><span class="chip">Software</span><h3 class="h3 mt-4">Auftragserfassung neu gedacht</h3><p class="mt-1 text-sm text-muted">Feldmark · 6× schneller erfasst</p><p class="link mt-4">Fallstudie ansehen →</p></div>
+          </a>
+          <a data-item="security" href="projekt-quantia.html" class="group overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-3.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><span class="chip">Sicherheit</span><h3 class="h3 mt-4">Vom Audit zum Notfallplan</h3><p class="mt-1 text-sm text-muted">Quantia · 0 offene kritische Befunde</p><p class="link mt-4">Fallstudie ansehen →</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="section border-t border-line">
+      <div class="wrap">
+        <dl class="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
+          <div class="bg-surface p-7"><dt class="text-sm text-muted">Projekte</dt><dd class="mt-2 text-4xl font-medium tracking-tight">140+</dd></div>
+          <div class="bg-surface p-7"><dt class="text-sm text-muted">Verfügbarkeit</dt><dd class="mt-2 text-4xl font-medium tracking-tight">99,98 %</dd></div>
+          <div class="bg-surface p-7"><dt class="text-sm text-muted">Reaktionszeit</dt><dd class="mt-2 text-4xl font-medium tracking-tight">&lt; 4 h</dd></div>
+          <div class="bg-surface p-7"><dt class="text-sm text-muted">Bleiben Kunde</dt><dd class="mt-2 text-4xl font-medium tracking-tight">96 %</dd></div>
+        </dl>
+        <div class="mt-4 grid gap-4 lg:grid-cols-3">
+          <figure class="card reveal"><blockquote class="leading-relaxed">„Endlich ein IT-Partner, der in ganzen Sätzen erklärt, was er tut.“</blockquote><figcaption class="mt-6 flex items-center gap-3 text-sm"><span class="avatar" style="background:#6d4aff" aria-hidden="true">AM</span><span><strong class="block font-medium">Alex Muster</strong><span class="text-muted">Geschäftsführung, Musterfirma</span></span></figcaption></figure>
+          <figure class="card reveal"><blockquote class="leading-relaxed">„Der Umzug lief über ein Wochenende. Montag hat niemand etwas gemerkt.“</blockquote><figcaption class="mt-6 flex items-center gap-3 text-sm"><span class="avatar" style="background:#1f63e0" aria-hidden="true">JB</span><span><strong class="block font-medium">Jona Beispiel</strong><span class="text-muted">IT-Leitung, Nordwerk</span></span></figcaption></figure>
+          <figure class="card reveal"><blockquote class="leading-relaxed">„Unser Team spart jede Woche Stunden an Handarbeit.“</blockquote><figcaption class="mt-6 flex items-center gap-3 text-sm"><span class="avatar" style="background:#0c7a70" aria-hidden="true">KV</span><span><strong class="block font-medium">Kim Vorlage</strong><span class="text-muted">Betrieb, Feldmark</span></span></figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <section class="section border-t border-line">
+      <div class="wrap">
+        <p class="eyebrow">Vergleich</p>
+        <h2 class="h2">Was sich mit uns ändert.</h2>
+        <div class="mt-12 grid gap-4 lg:grid-cols-2">
+          <div class="card"><h3 class="h3 text-muted">Ohne Plan</h3><ul class="mt-5 space-y-3 text-sm text-muted"><li>✕ Wissen steckt in einzelnen Köpfen</li><li>✕ Updates, wenn gerade Zeit ist</li><li>✕ Backups ungetestet</li><li>✕ Kosten erst auf der Rechnung sichtbar</li></ul></div>
+          <div class="card border-accent!"><h3 class="h3">Mit {{site.name}}</h3><div class="mt-5"><ul class="check-list"><li>Dokumentation, die alle nutzen</li><li>Feste Wartungsfenster</li><li>Wiederherstellung wird geübt</li><li>Budgets mit Warnschwellen</li></ul></div></div>
+        </div>
+      </div>
+    </section>
+    <section class="section border-t border-line">
+      <div class="wrap">
+        <p class="eyebrow">Integrationen</p>
+        <h2 class="h2">Passt zu euren Werkzeugen.</h2>
+        <p class="lead">Beispiele für Systeme, die sich anbinden lassen.</p>
+        <div class="mt-12 grid gap-4 grid-cols-2 lg:grid-cols-4">
+          <div class="card text-center text-sm font-medium">E-Mail</div>
+          <div class="card text-center text-sm font-medium">Kalender</div>
+          <div class="card text-center text-sm font-medium">Chat</div>
+          <div class="card text-center text-sm font-medium">Verzeichnisdienst</div>
+          <div class="card text-center text-sm font-medium">Buchhaltung</div>
+          <div class="card text-center text-sm font-medium">CRM</div>
+          <div class="card text-center text-sm font-medium">Warenwirtschaft</div>
+          <div class="card text-center text-sm font-medium">Monitoring</div>
+        </div>
+        <p class="mt-6"><a class="link" href="partner.html">Alle Technologien ansehen →</a></p>
+      </div>
+    </section>
+    <section class="section border-t border-line">
+      <div class="wrap">
+        <div class="grid gap-12 lg:grid-cols-2">
+          <div><p class="eyebrow">Versprechen</p>
+        <h2 class="h2">Sicherheit ist kein Extra.</h2>
+        <p class="lead">Diese Grundsätze gelten in jedem Projekt.</p><p class="mt-8"><a class="btn-ghost" href="checklisten.html">Zu den Checklisten</a></p></div>
+          <div class="grid gap-4 sm:grid-cols-2"><article class="card reveal"><h3 class="h3">Geringste Rechte</h3><p class="mt-2 text-sm leading-relaxed text-muted">Zugriff nur, wo er nötig ist.</p></article><article class="card reveal"><h3 class="h3">Verschlüsselung</h3><p class="mt-2 text-sm leading-relaxed text-muted">Bei Übertragung und Speicherung.</p></article><article class="card reveal"><h3 class="h3">Nachvollziehbar</h3><p class="mt-2 text-sm leading-relaxed text-muted">Änderungen sind protokolliert.</p></article><article class="card reveal"><h3 class="h3">Getestete Backups</h3><p class="mt-2 text-sm leading-relaxed text-muted">Wiederherstellung wird geprobt.</p></article></div>
+        </div>
+      </div>
+    </section>
+    <section class="section border-t border-line">
+      <div class="wrap">
+        <p class="eyebrow">Preise</p>
+        <h2 class="h2">Planbar ab dem ersten Tag.</h2>
+        <div class="mt-10 grid gap-4 lg:grid-cols-3">
+          <article class="card flex flex-col ">
+            <div class="flex items-center justify-between"><h3 class="h3">Basis</h3></div>
+            <p class="mt-5 text-4xl font-medium tracking-tight"><span data-monthly="490 €" data-yearly="415 €">490 €</span> <span class="text-sm font-normal text-muted">/ Monat</span></p>
+            <p class="mt-3 text-sm text-muted">Für kleine Teams mit überschaubarer IT.</p>
+            <div class="my-8"><ul class="check-list"><li>Monitoring &amp; Updates</li><li>Support an Werktagen</li><li>Monatlicher Bericht</li></ul></div>
+            <a href="kontakt.html" class="btn-ghost mt-auto">Anfragen</a>
+          </article>
+          <article class="card flex flex-col border-accent ring-1 ring-accent">
+            <div class="flex items-center justify-between"><h3 class="h3">Wachstum</h3><span class="badge badge-accent">Beliebt</span></div>
+            <p class="mt-5 text-4xl font-medium tracking-tight"><span data-monthly="1.290 €" data-yearly="1.095 €">1.290 €</span> <span class="text-sm font-normal text-muted">/ Monat</span></p>
+            <p class="mt-3 text-sm text-muted">Für Unternehmen, die weiterentwickeln wollen.</p>
+            <div class="my-8"><ul class="check-list"><li>Alles aus Basis</li><li>Reaktion in 4 Stunden</li><li>16 Entwicklungsstunden</li><li>Quartalsplanung</li></ul></div>
+            <a href="kontakt.html" class="btn-primary mt-auto">Anfragen</a>
+          </article>
+          <article class="card flex flex-col ">
+            <div class="flex items-center justify-between"><h3 class="h3">Individuell</h3></div>
+            <p class="mt-5 text-4xl font-medium tracking-tight"><span data-monthly="Auf Anfrage" data-yearly="Auf Anfrage">Auf Anfrage</span></p>
+            <p class="mt-3 text-sm text-muted">Für komplexe Systeme und Projekte.</p>
+            <div class="my-8"><ul class="check-list"><li>Eigenes Team</li><li>24/7-Bereitschaft</li><li>Sicherheitsaudits</li></ul></div>
+            <a href="kontakt.html" class="btn-ghost mt-auto">Anfragen</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section border-t border-line">
+      <div class="wrap">
+        <p class="eyebrow">Blog</p>
+        <h2 class="h2">Wissen aus der Praxis.</h2>
+        <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <a data-item="security" href="blog-artikel.html" class="overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-3.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><p class="flex items-center gap-3 text-xs text-muted"><span class="badge badge-accent">Sicherheit</span>6 Min. Lesezeit</p><h3 class="h3 mt-4">Backups, die im Ernstfall wirklich funktionieren</h3><p class="mt-2 text-sm text-muted">Warum ungetestete Sicherungen nur eine Hoffnung sind.</p></div>
+          </a>
+          <a data-item="cloud" href="blog-artikel-1.html" class="overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-1.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><p class="flex items-center gap-3 text-xs text-muted"><span class="badge badge-accent">Cloud</span>8 Min. Lesezeit</p><h3 class="h3 mt-4">Cloud-Kosten: fünf Stellen, an denen Geld versickert</h3><p class="mt-2 text-sm text-muted">Von vergessenen Testsystemen bis zu überdimensionierten Datenbanken.</p></div>
+          </a>
+          <a data-item="software" href="blog-artikel-2.html" class="overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-2.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><p class="flex items-center gap-3 text-xs text-muted"><span class="badge badge-accent">Software</span>5 Min. Lesezeit</p><h3 class="h3 mt-4">Bauen oder kaufen? Eine ehrliche Checkliste</h3><p class="mt-2 text-sm text-muted">Wann sich Individualsoftware lohnt – und wann nicht.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+    @@include('cta.html')
+  </main>
+  @@include('footer.html')
+</body>
+</html>

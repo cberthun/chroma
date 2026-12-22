@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Datenschutz – {{site.name}}", "description": "Datenschutz"})
+</head>
+<body data-page="other">
+  @@include('header.html')
+  <main id="inhalt">
+    <article class="wrap prose-legal max-w-3xl py-20">
+      <h1 class="text-4xl font-medium tracking-tight">Datenschutz</h1>
+      <p class="alert alert-warning">Platzhalter: Vor der Veröffentlichung durch eigene, rechtlich geprüfte Angaben ersetzen.</p>
+      <h2>Verantwortliche Stelle</h2><p>{{site.legalName}}, {{site.street}}, {{site.zip}} {{site.city}}, {{site.email}}</p>
+      <h2>Server-Logfiles</h2><p>Hier beschreiben, welche Daten dein Hoster beim Aufruf verarbeitet.</p>
+      <h2>Lokale Speicherung</h2><p>Diese Vorlage speichert die gewählte Darstellung (hell/dunkel) und Akzentfarbe im lokalen Speicher des Browsers. Es werden keine Cookies gesetzt und keine Schriften von Drittservern geladen.</p>
+      <h2>Formulare</h2><p>Hier Zweck, Rechtsgrundlage und Speicherdauer für Kontakt, Bewerbung und Newsletter ergänzen.</p>
+      <h2>Deine Rechte</h2><p>Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch, Datenübertragbarkeit und Beschwerde bei einer Aufsichtsbehörde.</p>
+    </article>
+  </main>
+  @@include('footer.html')
+</body>
+</html>

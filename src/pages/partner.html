@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Technologien und Partner – {{site.name}}", "description": "Womit wir arbeiten."})
+</head>
+<body data-page="ressourcen">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><span aria-current="page">Technologien</span></nav>
+        <p class="eyebrow mt-10">Technologie</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Bewährt statt modisch.</h1>
+        <p class="lead">Wir wählen Werkzeuge, die lange gepflegt werden. Genannte Namen sind keine Partnerschaften, sondern Beispiele.</p>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <div data-filterable><div class="tabs" role="group" aria-label="Filter">
+            <button type="button" class="tab" data-filter="all" aria-pressed="true">Alle</button>
+            <button type="button" class="tab" data-filter="cloud" aria-pressed="false">Cloud</button>
+            <button type="button" class="tab" data-filter="dev" aria-pressed="false">Entwicklung</button>
+            <button type="button" class="tab" data-filter="ops" aria-pressed="false">Betrieb</button>
+          </div>
+        <div class="mt-12 grid gap-4 grid-cols-2 sm:grid-cols-3 lg:grid-cols-4">
+          <div data-item="cloud" class="card text-center font-mono text-sm">AWS</div>
+          <div data-item="cloud" class="card text-center font-mono text-sm">Azure</div>
+          <div data-item="cloud" class="card text-center font-mono text-sm">Hetzner</div>
+          <div data-item="dev" class="card text-center font-mono text-sm">TypeScript</div>
+          <div data-item="dev" class="card text-center font-mono text-sm">.NET</div>
+          <div data-item="dev" class="card text-center font-mono text-sm">Python</div>
+          <div data-item="dev" class="card text-center font-mono text-sm">PostgreSQL</div>
+          <div data-item="ops" class="card text-center font-mono text-sm">Terraform</div>
+          <div data-item="ops" class="card text-center font-mono text-sm">Kubernetes</div>
+          <div data-item="ops" class="card text-center font-mono text-sm">Docker</div>
+          <div data-item="ops" class="card text-center font-mono text-sm">Grafana</div>
+          <div data-item="ops" class="card text-center font-mono text-sm">Ansible</div>
+        </div></div>
+      </div>
+    </section>
+    @@include('cta.html')
+  </main>
+  @@include('footer.html')
+</body>
+</html>

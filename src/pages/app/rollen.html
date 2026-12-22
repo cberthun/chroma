@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('app-head.html', {"title": "Rollen und Rechte"})
+</head>
+<body data-page="rollen">
+  @@include('app-sidebar.html')
+  <div class="min-w-0 lg:pl-64">
+    @@include('app-topbar.html')
+    <main id="inhalt" class="app-main mx-auto w-full max-w-7xl space-y-5 p-4 sm:p-6">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div><h1 class="text-2xl font-medium tracking-tight">Rollen &amp; Rechte</h1><p class="mt-1 text-sm text-muted">Wer darf was? Nach dem Prinzip der geringsten Rechte.</p></div>
+        <div class="flex flex-wrap gap-2"><button type="button" class="btn-primary" data-open-modal="new-role">Neue Rolle</button><dialog id="new-role" class="modal" aria-labelledby="new-role-t">
+        <h2 id="new-role-t" class="text-lg font-medium">Neue Rolle</h2>
+        <form method="dialog" class="mt-4 space-y-4"><label class="block text-sm font-medium">Name<input class="field" type="text" value="" required></label><label class="block text-sm font-medium">Vorlage<select class="field"><option>Leer</option><option>Techniker</option><option>Manager</option></select></label><div class="flex justify-end gap-3"><button class="btn-ghost" formnovalidate>Abbrechen</button><button class="btn-primary">Erstellen</button></div></form>
+      </dialog></div>
+      </div>
+      <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
+      <article class="panel"><h2 class="font-medium">Administrator</h2><p class="text-sm text-muted">Voller Zugriff</p><p class="mt-3 text-xs text-muted">1 Benutzer</p></article>
+      <article class="panel"><h2 class="font-medium">Manager</h2><p class="text-sm text-muted">Berichte und Teams</p><p class="mt-3 text-xs text-muted">1 Benutzer</p></article>
+      <article class="panel"><h2 class="font-medium">Techniker</h2><p class="text-sm text-muted">Tickets und Assets</p><p class="mt-3 text-xs text-muted">2 Benutzer</p></article>
+      <article class="panel"><h2 class="font-medium">Kunde</h2><p class="text-sm text-muted">Eigene Tickets</p><p class="mt-3 text-xs text-muted">1 Benutzer</p></article>
+      </div>
+      <form data-save="Rechte gespeichert (Demo)" method="post">
+        <section class="panel ">
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-2"><h2 class="panel-title">Berechtigungsmatrix</h2><button class="btn-primary">Speichern</button></div>
+        <div class="table-wrap "><table class="table">
+          <thead><tr><th scope="col">Recht</th><th scope="col">Administrator</th><th scope="col">Manager</th><th scope="col">Techniker</th><th scope="col">Kunde</th></tr></thead>
+          <tbody>
+            <tr><td>Tickets ansehen</td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Tickets ansehen: Administrator" checked disabled></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Tickets ansehen: Manager" checked ></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Tickets ansehen: Techniker" checked ></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Tickets ansehen: Kunde" checked ></td></tr>
+            <tr><td>Tickets bearbeiten</td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Tickets bearbeiten: Administrator" checked disabled></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Tickets bearbeiten: Manager" checked ></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Tickets bearbeiten: Techniker" checked ></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Tickets bearbeiten: Kunde"  ></td></tr>
+            <tr><td>Assets verwalten</td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Assets verwalten: Administrator" checked disabled></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Assets verwalten: Manager"  ></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Assets verwalten: Techniker" checked ></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Assets verwalten: Kunde"  ></td></tr>
+            <tr><td>Monitoring ansehen</td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Monitoring ansehen: Administrator" checked disabled></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Monitoring ansehen: Manager" checked ></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Monitoring ansehen: Techniker" checked ></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Monitoring ansehen: Kunde"  ></td></tr>
+            <tr><td>Benutzer verwalten</td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Benutzer verwalten: Administrator" checked disabled></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Benutzer verwalten: Manager"  ></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Benutzer verwalten: Techniker"  ></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Benutzer verwalten: Kunde"  ></td></tr>
+            <tr><td>Rollen ändern</td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Rollen ändern: Administrator" checked disabled></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Rollen ändern: Manager"  ></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Rollen ändern: Techniker"  ></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Rollen ändern: Kunde"  ></td></tr>
+            <tr><td>Berichte exportieren</td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Berichte exportieren: Administrator" checked disabled></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Berichte exportieren: Manager" checked ></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Berichte exportieren: Techniker"  ></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Berichte exportieren: Kunde"  ></td></tr>
+            <tr><td>Abrechnung</td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Abrechnung: Administrator" checked disabled></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Abrechnung: Manager"  ></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Abrechnung: Techniker"  ></td><td><input type="checkbox" class="size-4 accent-accent" aria-label="Abrechnung: Kunde"  ></td></tr>
+          </tbody>
+        </table></div>
+      </section>
+      </form>
+      <p class="pt-4 text-center text-xs text-muted">Demo – reines Design. Alle Daten sind erfunden, nichts wird gespeichert.</p>
+    </main>
+  </div>
+</body>
+</html>

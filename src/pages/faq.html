@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Häufige Fragen – {{site.name}}", "description": "Antworten zu Ablauf, Kosten und Sicherheit."})
+</head>
+<body data-page="ueber">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><span aria-current="page">FAQ</span></nav>
+        <p class="eyebrow mt-10">Hilfe</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Häufige Fragen.</h1>
+        <p class="lead">Sucht nach einem Stichwort oder filtert nach Thema.</p>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <div data-filterable class="mx-auto max-w-3xl">
+          <label><span class="sr-only">Fragen durchsuchen</span><input data-search type="search" class="field mt-0" placeholder="Frage suchen …"></label>
+          <div class="my-6"><div class="tabs" role="group" aria-label="Filter">
+            <button type="button" class="tab" data-filter="all" aria-pressed="true">Alle</button>
+            <button type="button" class="tab" data-filter="projekt" aria-pressed="false">Projekt</button>
+            <button type="button" class="tab" data-filter="kosten" aria-pressed="false">Kosten</button>
+            <button type="button" class="tab" data-filter="sicherheit" aria-pressed="false">Sicherheit</button>
+          </div></div>
+          <div class="divide-y divide-line border-y border-line">
+          <details class="group py-5" data-item="projekt">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-medium">Wie schnell könnt ihr starten?<span class="text-xl text-muted transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+            <p class="mt-3 text-sm leading-relaxed text-muted">Ein Erstgespräch ist meist innerhalb einer Woche möglich.</p>
+          </details>
+          <details class="group py-5" data-item="projekt">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-medium">Wer ist mein Ansprechpartner?<span class="text-xl text-muted transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+            <p class="mt-3 text-sm leading-relaxed text-muted">Eine feste Person, die euer Projekt von Anfang an begleitet.</p>
+          </details>
+          <details class="group py-5" data-item="kosten">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-medium">Arbeitet ihr zum Festpreis?<span class="text-xl text-muted transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+            <p class="mt-3 text-sm leading-relaxed text-muted">Klar umrissene Pakete ja, offene Vorhaben nach Aufwand.</p>
+          </details>
+          <details class="group py-5" data-item="kosten">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-medium">Was kostet das Erstgespräch?<span class="text-xl text-muted transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+            <p class="mt-3 text-sm leading-relaxed text-muted">Nichts. 30 Minuten, unverbindlich.</p>
+          </details>
+          <details class="group py-5" data-item="sicherheit">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-medium">Wo liegen unsere Daten?<span class="text-xl text-muted transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+            <p class="mt-3 text-sm leading-relaxed text-muted">Standardmäßig in Rechenzentren in der EU.</p>
+          </details>
+          <details class="group py-5" data-item="sicherheit">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-medium">Unterschreibt ihr eine Geheimhaltung?<span class="text-xl text-muted transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+            <p class="mt-3 text-sm leading-relaxed text-muted">Ja, auf Wunsch vor dem ersten Gespräch.</p>
+          </details>
+        </div>
+          <p data-empty hidden class="mt-6 rounded-2xl border border-dashed border-line p-10 text-center text-muted">Nichts gefunden.</p>
+        </div>
+      </div>
+    </section>
+    @@include('cta.html')
+  </main>
+  @@include('footer.html')
+</body>
+</html>

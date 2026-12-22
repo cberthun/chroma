@@ -1,0 +1,53 @@
+/* ── Animationen (nur ohne „reduzierte Bewegung“) ── */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+
+  @keyframes rise { from { opacity: 0; translate: 0 18px; } }
+  @keyframes fade-in { from { opacity: 0; translate: 0 -6px; } }
+  @keyframes pop { from { opacity: 0; scale: .96; } }
+  @keyframes grow-y { from { scale: 1 0; } }
+  @keyframes grow-x { from { scale: 0 1; } }
+  @keyframes float { 50% { translate: 0 -10px; } }
+  @keyframes shimmer { to { background-position: -200% 0; } }
+  @keyframes marquee { to { translate: -50% 0; } }
+  @keyframes wipe { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+
+  /* Einstieg der ersten Sektion */
+  .js main > section:first-of-type :is(.chip, .crumbs, .eyebrow, h1, .lead, h1 ~ div) { animation: rise .7s cubic-bezier(.2,.7,.2,1) backwards; }
+  .js main > section:first-of-type h1 { animation-delay: .08s; }
+  .js main > section:first-of-type .lead { animation-delay: .16s; }
+  .js main > section:first-of-type h1 ~ div { animation-delay: .24s; }
+
+  .js h1 .text-accent-text {
+    background: linear-gradient(90deg, var(--accent-text), #2f7cf6, #12bfae, var(--accent-text)) 0 0 / 200% 100%;
+    background-clip: text;
+    color: transparent;
+    animation: shimmer 6s linear infinite;
+  }
+
+  .js [data-float] { animation: float 7s ease-in-out infinite; }
+  .js [data-bars] > i { transform-origin: bottom; animation: grow-y .8s cubic-bezier(.2,.7,.2,1) backwards; animation-delay: calc(var(--i) * 50ms); }
+  .js .spectrum { background-size: 200% 100%; animation: shimmer 8s linear infinite; }
+  .js .spectrum[data-progress] { animation: none; }
+
+  .js [data-marquee] { flex-wrap: nowrap; justify-content: flex-start; width: max-content; animation: marquee 30s linear infinite; }
+  .js [data-marquee]:hover { animation-play-state: paused; }
+
+  .js .reveal { transition: opacity .7s ease var(--delay, 0s), transform .7s cubic-bezier(.2,.7,.2,1) var(--delay, 0s), translate .25s ease, border-color .25s ease, box-shadow .25s ease; }
+  .js main a.reveal:hover, .js main a.card:hover { translate: 0 -5px; box-shadow: 0 18px 40px -20px rgb(0 0 0 / .35); }
+  main a img { transition: scale .5s ease; }
+  main a:hover img { scale: 1.05; }
+
+  .btn-primary:active, .btn-ghost:active { scale: .97; }
+  .menu:not([hidden]) { animation: fade-in .18s ease-out; }
+  [role="tabpanel"]:not([hidden]), details[open] > p { animation: fade-in .3s ease-out; }
+  dialog[open] { animation: pop .2s ease-out; }
+
+  /* Dashboard */
+  .js .app-main > * { animation: rise .5s cubic-bezier(.2,.7,.2,1) backwards; }
+  .js .app-main > :nth-child(2) { animation-delay: .06s; }
+  .js .app-main > :nth-child(3) { animation-delay: .12s; }
+  .js .app-main > :nth-child(n+4) { animation-delay: .18s; }
+  .js .hbar > i { transform-origin: left; animation: grow-x .9s cubic-bezier(.2,.7,.2,1) backwards; }
+  .js svg:has(> .line-series) { animation: wipe 1.2s ease-out backwards; }
+}

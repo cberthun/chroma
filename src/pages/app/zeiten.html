@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('app-head.html', {"title": "Zeiterfassung"})
+</head>
+<body data-page="zeiten">
+  @@include('app-sidebar.html')
+  <div class="min-w-0 lg:pl-64">
+    @@include('app-topbar.html')
+    <main id="inhalt" class="app-main mx-auto w-full max-w-7xl space-y-5 p-4 sm:p-6">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div><h1 class="text-2xl font-medium tracking-tight">Zeiterfassung</h1><p class="mt-1 text-sm text-muted">Stunden pro Kunde (Beispieldaten)</p></div>
+        <div class="flex flex-wrap gap-2"><a class="btn-ghost" href="rechnungen.html">Zu den Rechnungen</a></div>
+      </div>
+      <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
+      <article class="panel"><p class="text-sm text-muted">Heute (Std.)</p><p class="mt-1 text-3xl font-medium" data-time-today>4:45</p><p class="mt-1 text-xs text-muted"><span data-time-count>2</span> Einträge</p></article>
+      <article class="panel"><p class="text-sm text-muted">Diese Woche (Std.)</p><p class="mt-1 text-3xl font-medium" >26:30</p><p class="mt-1 text-xs text-muted">Ziel: 40:00</p></article>
+      <article class="panel"><p class="text-sm text-muted">Abrechenbar</p><p class="mt-1 text-3xl font-medium" >82 %</p><p class="mt-1 text-xs text-muted">Ziel: 75 %</p></article>
+      <article class="panel"><p class="text-sm text-muted">Noch nicht abgerechnet (€)</p><p class="mt-1 text-3xl font-medium" >2.940</p><p class="mt-1 text-xs text-muted">3 Kunden</p></article>
+      </div>
+      <section class="panel" data-tracker>
+        <h2 class="panel-title">Neuer Eintrag</h2>
+        <form class="mt-3 grid items-end gap-4 sm:grid-cols-2 xl:grid-cols-[11rem_1fr_7rem_auto_auto]">
+          <label class="text-sm">Kunde<select class="field" name="customer"><option>Nordwerk</option><option>Quantia</option><option>Feldmark</option><option>Hafenlabs</option><option>Intern</option></select></label>
+          <label class="text-sm">Tätigkeit<input class="field" name="task" required maxlength="80" placeholder="Woran arbeitest du?"></label>
+          <label class="text-sm">Dauer<input class="field font-mono" name="duration" placeholder="1:30" pattern="\d{1,2}:[0-5]\d" title="Stunden:Minuten, z. B. 1:30" required></label>
+          <button type="button" class="btn-ghost font-mono" data-timer aria-pressed="false">Timer starten</button>
+          <button type="submit" class="btn-primary">Eintragen</button>
+        </form>
+      </section>
+      <section class="panel">
+        <h2 class="panel-title mb-4">Letzte Einträge</h2>
+        <div class="table-wrap"><table class="table" data-entries>
+          <thead><tr><th scope="col">Datum</th><th scope="col">Kunde</th><th scope="col">Tätigkeit</th><th scope="col">Dauer</th><th scope="col">Art</th></tr></thead>
+          <tbody>
+            <tr><td>22.12.2026</td><td>Nordwerk</td><td>Firewall-Regeln prüfen</td><td>1:30</td><td><span class="badge badge-success">✓ Abrechenbar</span></td></tr>
+            <tr><td>22.12.2026</td><td>Quantia</td><td>API-Schnittstelle erweitern</td><td>3:15</td><td><span class="badge badge-success">✓ Abrechenbar</span></td></tr>
+            <tr><td>21.12.2026</td><td>Feldmark</td><td>Backup-Test</td><td>0:45</td><td><span class="badge badge-success">✓ Abrechenbar</span></td></tr>
+            <tr><td>21.12.2026</td><td>Intern</td><td>Teambesprechung</td><td>1:00</td><td><span class="badge badge-neutral">Intern</span></td></tr>
+          </tbody>
+        </table></div>
+      </section>
+      <p class="pt-4 text-center text-xs text-muted">Demo – reines Design. Alle Daten sind erfunden, nichts wird gespeichert.</p>
+    </main>
+  </div>
+</body>
+</html>

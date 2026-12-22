@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('app-head.html', {"title": "Assets"})
+</head>
+<body data-page="assets">
+  @@include('app-sidebar.html')
+  <div class="min-w-0 lg:pl-64">
+    @@include('app-topbar.html')
+    <main id="inhalt" class="app-main mx-auto w-full max-w-7xl space-y-5 p-4 sm:p-6">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div><h1 class="text-2xl font-medium tracking-tight">Assets</h1><p class="mt-1 text-sm text-muted">Server, Geräte und Lizenzen</p></div>
+        <div class="flex flex-wrap gap-2"><button type="button" class="btn-ghost" data-toast="In der Demo nicht aktiv">Importieren</button><button type="button" class="btn-primary" data-open-modal="new-asset">Asset anlegen</button><dialog id="new-asset" class="modal" aria-labelledby="new-asset-t">
+        <h2 id="new-asset-t" class="text-lg font-medium">Neues Asset</h2>
+        <form method="dialog" class="mt-4 space-y-4"><label class="block text-sm font-medium">Name<input class="field" type="text" value="" required></label><label class="block text-sm font-medium">Typ<select class="field"><option>Server</option><option>Notebook</option><option>Netzwerkgerät</option><option>Lizenz</option></select></label><div class="flex justify-end gap-3"><button class="btn-ghost" formnovalidate>Abbrechen</button><button class="btn-primary">Speichern</button></div></form>
+      </dialog></div>
+      </div>
+      <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
+      <article class="panel"><p class="text-sm text-muted">Server</p><p class="mt-1 text-3xl font-medium" data-count>24</p></article>
+      <article class="panel"><p class="text-sm text-muted">Clients</p><p class="mt-1 text-3xl font-medium" data-count>186</p></article>
+      <article class="panel"><p class="text-sm text-muted">Netzwerkgeräte</p><p class="mt-1 text-3xl font-medium" data-count>31</p></article>
+      <article class="panel"><p class="text-sm text-muted">Lizenzen</p><p class="mt-1 text-3xl font-medium" data-count>240</p></article>
+      </div>
+      <div data-tabs>
+        <div class="tabs" role="tablist">
+          <button type="button" role="tab" class="tab" id="assets-t0" aria-controls="assets-p0" aria-selected="true" tabindex="0">Server</button><button type="button" role="tab" class="tab" id="assets-t1" aria-controls="assets-p1" aria-selected="false" tabindex="-1">Geräte</button><button type="button" role="tab" class="tab" id="assets-t2" aria-controls="assets-p2" aria-selected="false" tabindex="-1">Lizenzen</button>
+        </div>
+        <div role="tabpanel" id="assets-p0" aria-labelledby="assets-t0" class="mt-5 space-y-5"><div class="table-wrap "><table class="table">
+          <thead><tr><th scope="col">Name</th><th scope="col">System</th><th scope="col">IP (Beispiel)</th><th scope="col">Standort</th><th scope="col">Status</th></tr></thead>
+          <tbody>
+            <tr><td>srv-web-01</td><td>Debian 13</td><td>192.0.2.11</td><td>RZ Nord</td><td><span class="badge badge-success">✓ Online</span></td></tr>
+            <tr><td>srv-db-02</td><td>Debian 13</td><td>192.0.2.24</td><td>RZ Nord</td><td><span class="badge badge-warning">! Warnung</span></td></tr>
+            <tr><td>srv-file-01</td><td>Windows Server 2025</td><td>192.0.2.40</td><td>Büro</td><td><span class="badge badge-success">✓ Online</span></td></tr>
+            <tr><td>srv-test-03</td><td>Ubuntu 26.04</td><td>192.0.2.77</td><td>Cloud</td><td><span class="badge badge-danger">✕ Offline</span></td></tr>
+          </tbody>
+        </table></div></div>
+        <div role="tabpanel" id="assets-p1" aria-labelledby="assets-t1" class="mt-5 space-y-5" hidden><div class="table-wrap "><table class="table">
+          <thead><tr><th scope="col">Inventar</th><th scope="col">Typ</th><th scope="col">Zugewiesen</th><th scope="col">Garantie bis</th></tr></thead>
+          <tbody>
+            <tr><td>NB-0142</td><td>Notebook</td><td>Alex Muster</td><td>03/2028</td></tr>
+            <tr><td>NB-0143</td><td>Notebook</td><td>Kim Vorlage</td><td>07/2027</td></tr>
+            <tr><td>PRN-BUCH-01</td><td>Drucker</td><td>Buchhaltung</td><td>11/2026</td></tr>
+          </tbody>
+        </table></div></div>
+        <div role="tabpanel" id="assets-p2" aria-labelledby="assets-t2" class="mt-5 space-y-5" hidden><div class="table-wrap "><table class="table">
+          <thead><tr><th scope="col">Produkt</th><th scope="col">Belegt</th><th scope="col">Gesamt</th><th scope="col">Ablauf</th></tr></thead>
+          <tbody>
+            <tr><td>Office-Suite</td><td>112</td><td>120</td><td>30.06.2027</td></tr>
+            <tr><td>Endpoint-Schutz</td><td>186</td><td>200</td><td>15.03.2027</td></tr>
+            <tr><td>Design-Werkzeug</td><td>8</td><td>8</td><td>01.02.2027</td></tr>
+          </tbody>
+        </table></div></div>
+      </div>
+      <p class="pt-4 text-center text-xs text-muted">Demo – reines Design. Alle Daten sind erfunden, nichts wird gespeichert.</p>
+    </main>
+  </div>
+</body>
+</html>

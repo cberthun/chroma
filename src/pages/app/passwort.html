@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('app-head.html', {"title": "Passwort zurücksetzen"})
+</head>
+<body data-page="auth">
+  <main class="relative grid min-h-screen place-items-center overflow-hidden px-4 py-10">
+    <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+    <div class="app-main relative w-full max-w-sm">
+      <a href="../index.html" class="flex justify-center" aria-label="{{site.name}} – zur Website">@@include('logo.html')</a>
+      <div class="panel mt-8 p-7!">
+        <h1 class="text-xl font-medium">Passwort zurücksetzen</h1>
+        <p class="mt-1 text-sm text-muted">Wir senden dir einen Link (in der Demo passiert nichts).</p>
+        <form data-save="Demo: Es wurde keine E-Mail gesendet" method="post" class="mt-6 space-y-4"><label class="block text-sm font-medium">E-Mail<input class="field" type="email" value="" autocomplete="off" required></label><button class="btn-primary w-full">Link senden</button></form><p class="mt-5 text-center text-sm text-muted"><a class="link" href="login.html">Zurück zur Anmeldung</a></p>
+      </div>
+      <p class="mt-5 text-center text-xs text-muted">Demo – reines Design. Bitte keine echten Zugangsdaten eingeben.</p>
+    </div>
+    <p data-toast-box role="status" hidden class="fixed bottom-6 left-1/2 -translate-x-1/2 rounded-full bg-ink px-5 py-3 text-sm text-bg"></p>
+  </main>
+</body>
+</html>

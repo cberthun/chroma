@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Preise – {{site.name}}", "description": "Transparente Beispielpakete."})
+</head>
+<body data-page="preise">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><span aria-current="page">Preise</span></nav>
+        <p class="eyebrow mt-10">Preise</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Planbar statt überraschend.</h1>
+        <p class="lead">Monatlich kündbar oder mit Jahresrabatt. Alle Preise sind Beispielwerte zzgl. MwSt.</p>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <label class="flex items-center justify-center gap-3 text-sm font-medium">Monatlich<input type="checkbox" role="switch" data-billing class="switch" aria-label="Jährlich abrechnen">Jährlich <span class="badge badge-success">15 % sparen</span></label>
+        <div class="mt-10 grid gap-4 lg:grid-cols-3">
+          <article class="card flex flex-col ">
+            <div class="flex items-center justify-between"><h2 class="h3">Basis</h2></div>
+            <p class="mt-5 text-4xl font-medium tracking-tight"><span data-monthly="490 €" data-yearly="415 €">490 €</span> <span class="text-sm font-normal text-muted">/ Monat</span></p>
+            <p class="mt-3 text-sm text-muted">Für kleine Teams mit überschaubarer IT.</p>
+            <div class="my-8"><ul class="check-list"><li>Monitoring &amp; Updates</li><li>Support an Werktagen</li><li>Monatlicher Bericht</li></ul></div>
+            <a href="kontakt.html" class="btn-ghost mt-auto">Anfragen</a>
+          </article>
+          <article class="card flex flex-col border-accent ring-1 ring-accent">
+            <div class="flex items-center justify-between"><h2 class="h3">Wachstum</h2><span class="badge badge-accent">Beliebt</span></div>
+            <p class="mt-5 text-4xl font-medium tracking-tight"><span data-monthly="1.290 €" data-yearly="1.095 €">1.290 €</span> <span class="text-sm font-normal text-muted">/ Monat</span></p>
+            <p class="mt-3 text-sm text-muted">Für Unternehmen, die weiterentwickeln wollen.</p>
+            <div class="my-8"><ul class="check-list"><li>Alles aus Basis</li><li>Reaktion in 4 Stunden</li><li>16 Entwicklungsstunden</li><li>Quartalsplanung</li></ul></div>
+            <a href="kontakt.html" class="btn-primary mt-auto">Anfragen</a>
+          </article>
+          <article class="card flex flex-col ">
+            <div class="flex items-center justify-between"><h2 class="h3">Individuell</h2></div>
+            <p class="mt-5 text-4xl font-medium tracking-tight"><span data-monthly="Auf Anfrage" data-yearly="Auf Anfrage">Auf Anfrage</span></p>
+            <p class="mt-3 text-sm text-muted">Für komplexe Systeme und Projekte.</p>
+            <div class="my-8"><ul class="check-list"><li>Eigenes Team</li><li>24/7-Bereitschaft</li><li>Sicherheitsaudits</li></ul></div>
+            <a href="kontakt.html" class="btn-ghost mt-auto">Anfragen</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section border-t border-line">
+      <div class="wrap">
+        <p class="eyebrow">Vergleich</p>
+        <h2 class="h2">Alle Details.</h2>
+        <div class="mt-10"><div class="table-wrap"><table class="table">
+          <thead><tr><th scope="col">Funktion</th><th scope="col">Basis</th><th scope="col">Wachstum</th><th scope="col">Individuell</th></tr></thead>
+          <tbody>
+            <tr><td>Monitoring</td><td>✓</td><td>✓</td><td>✓</td></tr>
+            <tr><td>Updates &amp; Patches</td><td>monatlich</td><td>wöchentlich</td><td>nach Plan</td></tr>
+            <tr><td>Reaktionszeit</td><td>1 Werktag</td><td>4 Stunden</td><td>1 Stunde</td></tr>
+            <tr><td>Entwicklungsstunden</td><td>—</td><td>16 / Monat</td><td>individuell</td></tr>
+            <tr><td>Bereitschaft 24/7</td><td>—</td><td>—</td><td>✓</td></tr>
+            <tr><td>Sicherheitsaudit</td><td>—</td><td>jährlich</td><td>halbjährlich</td></tr>
+          </tbody>
+        </table></div></div>
+      </div>
+    </section>
+    <section class="section border-t border-line">
+      <div class="wrap">
+        <div class="mx-auto max-w-3xl"><p class="eyebrow">Fragen</p>
+        <h2 class="h2">Zu Preisen und Verträgen.</h2><div class="mt-10"><div class="divide-y divide-line border-y border-line">
+          <details class="group py-5">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-medium">Gibt es eine Mindestlaufzeit?<span class="text-xl text-muted transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+            <p class="mt-3 text-sm leading-relaxed text-muted">Bei monatlicher Abrechnung nicht. Jahrespakete laufen 12 Monate.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-medium">Verfallen ungenutzte Stunden?<span class="text-xl text-muted transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+            <p class="mt-3 text-sm leading-relaxed text-muted">Sie werden einen Monat übertragen.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-medium">Kann ich das Paket wechseln?<span class="text-xl text-muted transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+            <p class="mt-3 text-sm leading-relaxed text-muted">Jederzeit zum nächsten Monat.</p>
+          </details>
+        </div></div></div>
+      </div>
+    </section>
+    @@include('cta.html')
+  </main>
+  @@include('footer.html')
+</body>
+</html>

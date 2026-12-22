@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('app-head.html', {"title": "Monitoring"})
+</head>
+<body data-page="monitoring">
+  @@include('app-sidebar.html')
+  <div class="min-w-0 lg:pl-64">
+    @@include('app-topbar.html')
+    <main id="inhalt" class="app-main mx-auto w-full max-w-7xl space-y-5 p-4 sm:p-6">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div><h1 class="text-2xl font-medium tracking-tight">Monitoring</h1><p class="mt-1 text-sm text-muted">Beispielwerte, keine Live-Daten</p></div>
+        <div class="flex flex-wrap gap-2"><button type="button" class="btn-ghost" data-toast="In der Demo nicht aktiv">Wartungsfenster planen</button></div>
+      </div>
+      <div class="grid grid-cols-1 gap-5 md:grid-cols-3">
+      <section class="panel ">
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-2"><h2 class="panel-title">srv-web-01</h2><span class="badge badge-success">✓ Gesund</span></div>
+        <div class="space-y-3"><div><p class="mb-1 flex justify-between text-sm"><span>CPU</span><span class="text-muted">34 %</span></p><div class="hbar"><i style="width:34%"></i></div></div><div><p class="mb-1 flex justify-between text-sm"><span>Arbeitsspeicher</span><span class="text-muted">52 %</span></p><div class="hbar"><i style="width:52%"></i></div></div><div><p class="mb-1 flex justify-between text-sm"><span>Speicher</span><span class="text-muted">48 %</span></p><div class="hbar"><i style="width:48%"></i></div></div></div>
+      </section>
+      <section class="panel ">
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-2"><h2 class="panel-title">srv-db-02</h2><span class="badge badge-warning">! Warnung</span></div>
+        <div class="space-y-3"><div><p class="mb-1 flex justify-between text-sm"><span>CPU</span><span class="text-muted">71 %</span></p><div class="hbar"><i style="width:71%"></i></div></div><div><p class="mb-1 flex justify-between text-sm"><span>Arbeitsspeicher</span><span class="text-muted">83 %</span></p><div class="hbar"><i style="width:83%"></i></div></div><div><p class="mb-1 flex justify-between text-sm"><span>Speicher</span><span class="text-muted">91 % · ! kritisch</span></p><div class="hbar"><i style="width:91%"></i></div></div></div>
+      </section>
+      <section class="panel ">
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-2"><h2 class="panel-title">srv-test-03</h2><span class="badge badge-danger">✕ Offline</span></div>
+        <div class="space-y-3"><div><p class="mb-1 flex justify-between text-sm"><span>CPU</span><span class="text-muted">0 %</span></p><div class="hbar"><i style="width:0%"></i></div></div><div><p class="mb-1 flex justify-between text-sm"><span>Arbeitsspeicher</span><span class="text-muted">0 %</span></p><div class="hbar"><i style="width:0%"></i></div></div><div><p class="mb-1 flex justify-between text-sm"><span>Speicher</span><span class="text-muted">62 %</span></p><div class="hbar"><i style="width:62%"></i></div></div></div>
+      </section>
+      </div>
+      <section class="panel ">
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-2"><h2 class="panel-title">Aktive Alarme</h2></div>
+        <div class="table-wrap "><table class="table">
+          <thead><tr><th scope="col">Schwere</th><th scope="col">Meldung</th><th scope="col">System</th><th scope="col">Seit</th></tr></thead>
+          <tbody>
+            <tr><td><span class="badge badge-danger">✕ Kritisch</span></td><td>Host nicht erreichbar</td><td>srv-test-03</td><td>42 Min.</td></tr>
+            <tr><td><span class="badge badge-warning">! Warnung</span></td><td>Speicher über 90 %</td><td>srv-db-02</td><td>5 Min.</td></tr>
+          </tbody>
+        </table></div>
+      </section>
+      <section class="panel ">
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-2"><h2 class="panel-title">Protokoll</h2></div>
+        <pre class="code" tabindex="0"><code>10:41:02  INFO   srv-web-01  health check ok (38 ms)
+10:41:30  WARN   srv-db-02   disk usage 91%
+10:42:00  ERROR  srv-test-03 connection timed out
+10:42:12  INFO   backup      nightly job verified</code></pre>
+      </section>
+      <p class="pt-4 text-center text-xs text-muted">Demo – reines Design. Alle Daten sind erfunden, nichts wird gespeichert.</p>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "name": "chroma-theme",
+  "version": "1.1.0",
+  "description": "Chroma – minimalistische Website-Vorlage für IT-Unternehmen (HTML, Tailwind CSS, Gulp)",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "gulp",
+    "build": "gulp build",
+    "test": "node --test",
+    "release": "gulp release",
+    "clean": "gulp clean",
+    "check": "gulp build && node tools/check.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@fontsource-variable/geist": "^5.3.1",
+    "@fontsource-variable/geist-mono": "^5.3.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "browser-sync": "^3.0.4",
+    "gulp": "^5.0.1",
+    "gulp-file-include": "^2.3.0",
+    "gulp-postcss": "^10.0.0",
+    "gulp-terser": "^2.1.0",
+    "gulp-zip": "^6.1.0",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5"
+  }
+}

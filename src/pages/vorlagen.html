@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Startseiten-Vorlagen – {{site.name}}", "description": "Sechs Startseiten zur Auswahl."})
+</head>
+<body data-page="vorlagen">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><span aria-current="page">Vorlagen</span></nav>
+        <p class="eyebrow mt-10">Vorlagen</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Eine Startseite für jedes Geschäft.</h1>
+        <p class="lead">Sechs Varianten aus denselben Bausteinen.</p>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <a href="index.html" class="group overflow-hidden rounded-2xl border border-line bg-surface hover:border-accent"><img src="assets/img/covers/cover-5.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover"><div class="p-6"><h2 class="h3">Klassisch</h2><p class="mt-1 text-sm text-muted">IT-Dienstleister</p></div></a>
+          <a href="start-saas.html" class="group overflow-hidden rounded-2xl border border-line bg-surface hover:border-accent"><img src="assets/img/covers/cover-2.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover"><div class="p-6"><h2 class="h3">Software-Produkt</h2><p class="mt-1 text-sm text-muted">Für Anbieter von Software als Dienst.</p></div></a>
+          <a href="start-msp.html" class="group overflow-hidden rounded-2xl border border-line bg-surface hover:border-accent"><img src="assets/img/covers/cover-1.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover"><div class="p-6"><h2 class="h3">Systemhaus</h2><p class="mt-1 text-sm text-muted">Für Managed-Service-Anbieter.</p></div></a>
+          <a href="start-security.html" class="group overflow-hidden rounded-2xl border border-line bg-surface hover:border-accent"><img src="assets/img/covers/cover-3.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover"><div class="p-6"><h2 class="h3">IT-Sicherheit</h2><p class="mt-1 text-sm text-muted">Für Sicherheitsberatungen.</p></div></a>
+          <a href="start-agentur.html" class="group overflow-hidden rounded-2xl border border-line bg-surface hover:border-accent"><img src="assets/img/covers/cover-4.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover"><div class="p-6"><h2 class="h3">Digitalagentur</h2><p class="mt-1 text-sm text-muted">Für Web- und App-Agenturen.</p></div></a>
+          <a href="start-freelancer.html" class="group overflow-hidden rounded-2xl border border-line bg-surface hover:border-accent"><img src="assets/img/covers/cover-6.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover"><div class="p-6"><h2 class="h3">Freelancer</h2><p class="mt-1 text-sm text-muted">Für selbstständige IT-Fachleute.</p></div></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  @@include('footer.html')
+</body>
+</html>

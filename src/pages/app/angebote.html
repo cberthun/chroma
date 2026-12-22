@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('app-head.html', {"title": "Angebote"})
+</head>
+<body data-page="angebote">
+  @@include('app-sidebar.html')
+  <div class="min-w-0 lg:pl-64">
+    @@include('app-topbar.html')
+    <main id="inhalt" class="app-main mx-auto w-full max-w-7xl space-y-5 p-4 sm:p-6">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div><h1 class="text-2xl font-medium tracking-tight">Angebote</h1><p class="mt-1 text-sm text-muted">Offene und entschiedene Angebote (Beispieldaten)</p></div>
+        <div class="flex flex-wrap gap-2"><button type="button" class="btn-ghost" data-toast="In der Demo nicht aktiv">Neues Angebot</button></div>
+      </div>
+      <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
+      <article class="panel"><p class="text-sm text-muted">Offen (€)</p><p class="mt-1 text-3xl font-medium" >8.450</p><p class="mt-1 text-xs text-muted">2 Angebote</p></article>
+      <article class="panel"><p class="text-sm text-muted">Angenommen (€)</p><p class="mt-1 text-3xl font-medium" >12.900</p><p class="mt-1 text-xs text-muted">im Dezember</p></article>
+      <article class="panel"><p class="text-sm text-muted">Annahmequote</p><p class="mt-1 text-3xl font-medium" >64 %</p><p class="mt-1 text-xs text-muted">letzte 90 Tage</p></article>
+      <article class="panel"><p class="text-sm text-muted">Ø Entscheidung (Tage)</p><p class="mt-1 text-3xl font-medium" >9</p><p class="mt-1 text-xs text-muted">Ziel: 14</p></article>
+      </div>
+      <section class="panel">
+        <h2 class="panel-title mb-4">Alle Angebote</h2>
+        <div class="table-wrap"><table class="table">
+          <thead><tr><th scope="col">Nummer</th><th scope="col">Kunde</th><th scope="col">Gültig bis</th><th scope="col">Betrag</th><th scope="col">Status</th></tr></thead>
+          <tbody>
+            <tr><td><a class="link" href="angebot.html">ANG-DEMO-318</a></td><td>Nordwerk</td><td>15.01.2027</td><td>6.200 €</td><td><span class="badge badge-warning">! Offen</span></td></tr>
+            <tr><td>ANG-DEMO-317</td><td>Hafenlabs</td><td>08.01.2027</td><td>2.250 €</td><td><span class="badge badge-warning">! Offen</span></td></tr>
+            <tr><td>ANG-DEMO-316</td><td>Quantia</td><td>18.12.2026</td><td>12.900 €</td><td><span class="badge badge-success">✓ Angenommen</span></td></tr>
+            <tr><td>ANG-DEMO-315</td><td>Feldmark</td><td>30.11.2026</td><td>1.800 €</td><td><span class="badge badge-danger">✕ Abgelehnt</span></td></tr>
+          </tbody>
+        </table></div>
+      </section>
+      <p class="pt-4 text-center text-xs text-muted">Demo – reines Design. Alle Daten sind erfunden, nichts wird gespeichert.</p>
+    </main>
+  </div>
+</body>
+</html>

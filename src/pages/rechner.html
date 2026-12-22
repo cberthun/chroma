@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "IT-Kostenrechner – {{site.name}}", "description": "Unverbindliche Beispielrechnung."})
+</head>
+<body data-page="preise">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><a class="hover:text-ink" href="preise.html">Preise</a><span aria-hidden="true">/</span><span aria-current="page">Rechner</span></nav>
+        <p class="eyebrow mt-10">Werkzeug</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Was kostet Betreuung ungefähr?</h1>
+        <p class="lead">Beispielrechnung, keine Zusage. Die Formel steht in ui.js.</p>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <div data-calculator class="card mx-auto max-w-xl"><label class="block text-sm font-medium">Arbeitsplätze: <span data-out="users"></span><input type="range" name="users" min="5" max="200" value="30" class="w-full accent-accent"></label><label class="mt-6 block text-sm font-medium">Server: <span data-out="servers"></span><input type="range" name="servers" min="0" max="30" value="4" class="w-full accent-accent"></label><p class="mt-8 text-sm text-muted">Beispiel pro Monat zzgl. MwSt.</p><p class="text-5xl font-medium" data-out="total"></p><a href="kontakt.html" class="btn-primary mt-8">Angebot anfragen</a></div>
+      </div>
+    </section>
+  </main>
+  @@include('footer.html')
+</body>
+</html>

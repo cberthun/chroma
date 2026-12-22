@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Über uns – {{site.name}}", "description": "Das Team hinter {{site.name}} und wofür es steht."})
+</head>
+<body data-page="ueber">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><span aria-current="page">Über uns</span></nav>
+        <p class="eyebrow mt-10">Über uns</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Ein kleines Team mit klarem Anspruch.</h1>
+        <p class="lead">Wir bauen Systeme so, dass man sie auch in drei Jahren noch versteht.</p>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <dl class="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
+          <div class="bg-surface p-7"><dt class="text-sm text-muted">Menschen im Team</dt><dd class="mt-2 text-4xl font-medium tracking-tight">12</dd></div>
+          <div class="bg-surface p-7"><dt class="text-sm text-muted">Gegründet</dt><dd class="mt-2 text-4xl font-medium tracking-tight">2018</dd></div>
+          <div class="bg-surface p-7"><dt class="text-sm text-muted">Projekte</dt><dd class="mt-2 text-4xl font-medium tracking-tight">140+</dd></div>
+          <div class="bg-surface p-7"><dt class="text-sm text-muted">Standorte remote</dt><dd class="mt-2 text-4xl font-medium tracking-tight">4</dd></div>
+        </dl>
+        <div class="mt-24"><p class="eyebrow">Werte</p>
+        <h2 class="h2">Wofür wir stehen.</h2>
+        <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="card reveal"><h3 class="h3">Klartext</h3><p class="mt-2 text-sm leading-relaxed text-muted">Wir sagen, was geht, was nicht geht und was es kostet.</p></article>
+          <article class="card reveal"><h3 class="h3">Einfachheit</h3><p class="mt-2 text-sm leading-relaxed text-muted">Die robuste Lösung gewinnt gegen die glänzende.</p></article>
+          <article class="card reveal"><h3 class="h3">Verantwortung</h3><p class="mt-2 text-sm leading-relaxed text-muted">Was wir ausliefern, betreuen wir auch.</p></article>
+        </div></div>
+      </div>
+    </section>
+    <section class="section border-t border-line">
+      <div class="wrap">
+        <p class="eyebrow">Geschichte</p>
+        <h2 class="h2">Unser Weg.</h2>
+        <ol class="mt-12 border-l border-line">
+          <li class="reveal relative pb-10 pl-8 last:pb-0"><span class="absolute -left-1.5 top-1.5 size-3 rounded-full bg-accent" aria-hidden="true"></span><p class="font-mono text-xs text-accent-text">2018</p><h3 class="h3 mt-1">Gründung</h3><p class="mt-1 max-w-xl text-sm text-muted">Zwei Personen, ein Besprechungsraum.</p></li>
+          <li class="reveal relative pb-10 pl-8 last:pb-0"><span class="absolute -left-1.5 top-1.5 size-3 rounded-full bg-accent" aria-hidden="true"></span><p class="font-mono text-xs text-accent-text">2020</p><h3 class="h3 mt-1">Cloud-Team</h3><p class="mt-1 max-w-xl text-sm text-muted">Erste große Migrationen.</p></li>
+          <li class="reveal relative pb-10 pl-8 last:pb-0"><span class="absolute -left-1.5 top-1.5 size-3 rounded-full bg-accent" aria-hidden="true"></span><p class="font-mono text-xs text-accent-text">2023</p><h3 class="h3 mt-1">Sicherheit</h3><p class="mt-1 max-w-xl text-sm text-muted">Eigener Bereich für Audits.</p></li>
+          <li class="reveal relative pb-10 pl-8 last:pb-0"><span class="absolute -left-1.5 top-1.5 size-3 rounded-full bg-accent" aria-hidden="true"></span><p class="font-mono text-xs text-accent-text">2026</p><h3 class="h3 mt-1">Heute</h3><p class="mt-1 max-w-xl text-sm text-muted">Zwölf Menschen, ein Anspruch.</p></li>
+        </ol>
+      </div>
+    </section>
+    <section class="section border-t border-line">
+      <div class="wrap">
+        <p class="eyebrow">Team</p>
+        <h2 class="h2">Die Menschen dahinter.</h2>
+        <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <article class="card reveal"><span class="avatar" style="background:#6d4aff" aria-hidden="true">GF</span><h3 class="h3 mt-5">Vorname Nachname</h3><p class="text-sm text-muted">Geschäftsführung</p></article>
+          <article class="card reveal"><span class="avatar" style="background:#2f7cf6" aria-hidden="true">PM</span><h3 class="h3 mt-5">Vorname Nachname</h3><p class="text-sm text-muted">Projektleitung</p></article>
+          <article class="card reveal"><span class="avatar" style="background:#1f63e0" aria-hidden="true">DEV</span><h3 class="h3 mt-5">Vorname Nachname</h3><p class="text-sm text-muted">Entwicklung</p></article>
+          <article class="card reveal"><span class="avatar" style="background:#0c7a70" aria-hidden="true">UX</span><h3 class="h3 mt-5">Vorname Nachname</h3><p class="text-sm text-muted">Design</p></article>
+          <article class="card reveal"><span class="avatar" style="background:#12796f" aria-hidden="true">OPS</span><h3 class="h3 mt-5">Vorname Nachname</h3><p class="text-sm text-muted">Cloud &amp; Betrieb</p></article>
+          <article class="card reveal"><span class="avatar" style="background:#c4401f" aria-hidden="true">SEC</span><h3 class="h3 mt-5">Vorname Nachname</h3><p class="text-sm text-muted">Sicherheit</p></article>
+          <article class="card reveal"><span class="avatar" style="background:#5a37e6" aria-hidden="true">DAT</span><h3 class="h3 mt-5">Vorname Nachname</h3><p class="text-sm text-muted">Daten</p></article>
+          <article class="card reveal"><span class="avatar" style="background:#a83a63" aria-hidden="true">SUP</span><h3 class="h3 mt-5">Vorname Nachname</h3><p class="text-sm text-muted">Support</p></article>
+        </div>
+      </div>
+    </section>
+    @@include('cta.html')
+  </main>
+  @@include('footer.html')
+</body>
+</html>

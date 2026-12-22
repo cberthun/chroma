@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('app-head.html', {"title": "Onboarding"})
+</head>
+<body data-page="onboarding">
+  @@include('app-sidebar.html')
+  <div class="min-w-0 lg:pl-64">
+    @@include('app-topbar.html')
+    <main id="inhalt" class="app-main mx-auto w-full max-w-7xl space-y-5 p-4 sm:p-6">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div><h1 class="text-2xl font-medium tracking-tight">Onboarding</h1><p class="mt-1 text-sm text-muted">Neue Person in vier Schritten anlegen</p></div>
+        <div class="flex flex-wrap gap-2"></div>
+      </div>
+      <div data-tabs>
+        <div class="tabs" role="tablist">
+          <button type="button" role="tab" class="tab" id="ob-t0" aria-controls="ob-p0" aria-selected="true" tabindex="0">1 · Person</button><button type="button" role="tab" class="tab" id="ob-t1" aria-controls="ob-p1" aria-selected="false" tabindex="-1">2 · Zugänge</button><button type="button" role="tab" class="tab" id="ob-t2" aria-controls="ob-p2" aria-selected="false" tabindex="-1">3 · Hardware</button><button type="button" role="tab" class="tab" id="ob-t3" aria-controls="ob-p3" aria-selected="false" tabindex="-1">4 · Prüfen</button>
+        </div>
+        <div role="tabpanel" id="ob-p0" aria-labelledby="ob-t0" class="mt-5 space-y-5"><div class="panel grid gap-4 sm:grid-cols-2"><label class="block text-sm font-medium">Vorname<input class="field" type="text" value="" ></label><label class="block text-sm font-medium">Nachname<input class="field" type="text" value="" ></label><label class="block text-sm font-medium">Startdatum<input class="field" type="date" value="2027-01-04" ></label><label class="block text-sm font-medium">Abteilung<select class="field"><option>Technik</option><option>Vertrieb</option><option>Verwaltung</option></select></label></div></div>
+        <div role="tabpanel" id="ob-p1" aria-labelledby="ob-t1" class="mt-5 space-y-5" hidden><div class="panel divide-y divide-line"><label class="flex items-center justify-between gap-4 py-3"><span class="text-sm"><strong class="block font-medium">E-Mail-Konto</strong><span class="text-muted">Postfach und Kalender</span></span><input type="checkbox" role="switch" class="switch" checked></label><label class="flex items-center justify-between gap-4 py-3"><span class="text-sm"><strong class="block font-medium">VPN</strong><span class="text-muted">Fernzugriff</span></span><input type="checkbox" role="switch" class="switch" checked></label><label class="flex items-center justify-between gap-4 py-3"><span class="text-sm"><strong class="block font-medium">Ticketsystem</strong><span class="text-muted">Rolle Techniker</span></span><input type="checkbox" role="switch" class="switch" ></label><label class="flex items-center justify-between gap-4 py-3"><span class="text-sm"><strong class="block font-medium">Adminrechte</strong><span class="text-muted">Nur mit Freigabe</span></span><input type="checkbox" role="switch" class="switch" ></label></div></div>
+        <div role="tabpanel" id="ob-p2" aria-labelledby="ob-t2" class="mt-5 space-y-5" hidden><div class="panel grid gap-4 sm:grid-cols-2"><label class="block text-sm font-medium">Gerät<select class="field"><option>Notebook 14 Zoll</option><option>Notebook 16 Zoll</option><option>Desktop</option></select></label><label class="block text-sm font-medium">Zubehör<select class="field"><option>Dock und Monitor</option><option>Nur Headset</option><option>Keines</option></select></label></div></div>
+        <div role="tabpanel" id="ob-p3" aria-labelledby="ob-t3" class="mt-5 space-y-5" hidden><div class="panel"><p class="text-sm text-muted">Prüft die Angaben in den Schritten davor.</p><button type="button" class="btn-primary mt-4" data-toast="Onboarding gestartet (Demo)">Onboarding starten</button></div></div>
+      </div>
+      <p class="pt-4 text-center text-xs text-muted">Demo – reines Design. Alle Daten sind erfunden, nichts wird gespeichert.</p>
+    </main>
+  </div>
+</body>
+</html>

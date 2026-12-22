@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Fallstudie Quantia – {{site.name}}", "description": "Vom Audit zum Notfallplan."})
+</head>
+<body data-page="projekte">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><a class="hover:text-ink" href="projekte.html">Projekte</a><span aria-hidden="true">/</span><span aria-current="page">Quantia</span></nav>
+        <p class="eyebrow mt-10">Fallstudie · Sicherheit</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Vom Audit zum Notfallplan.</h1>
+        <p class="lead">Priorisierte Maßnahmen statt eines Berichts für die Schublade.</p>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <img src="assets/img/covers/cover-3.svg" alt="" width="800" height="450" class="aspect-[21/9] w-full rounded-3xl object-cover">
+        <div class="mt-4"><dl class="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
+          <div class="bg-surface p-7"><dt class="text-sm text-muted">Offene kritische Befunde</dt><dd class="mt-2 text-4xl font-medium tracking-tight">0</dd></div>
+          <div class="bg-surface p-7"><dt class="text-sm text-muted">Konten mit MFA</dt><dd class="mt-2 text-4xl font-medium tracking-tight">100 %</dd></div>
+          <div class="bg-surface p-7"><dt class="text-sm text-muted">Wiederanlauf im Test</dt><dd class="mt-2 text-4xl font-medium tracking-tight">4 h</dd></div>
+          <div class="bg-surface p-7"><dt class="text-sm text-muted">Wochen Laufzeit</dt><dd class="mt-2 text-4xl font-medium tracking-tight">8</dd></div>
+        </dl></div>
+        <div class="prose-article mx-auto mt-16 max-w-2xl"><h2>Ausgangslage</h2><p>Gewachsene Berechtigungen und ungetestete Sicherungen.</p><h2>Lösung</h2><p>Rechte neu geordnet, unveränderliche Backups und eine Notfallübung.</p><h2>Ergebnis</h2><p>Klare Zuständigkeiten und ein Plan, der geübt wurde.</p></div>
+        <div class="mx-auto mt-12 max-w-2xl"><figure class="card reveal"><blockquote class="leading-relaxed">„Klar geplant, ruhig umgesetzt. Genau so hatten wir es uns gewünscht.“</blockquote><figcaption class="mt-6 flex items-center gap-3 text-sm"><span class="avatar" style="background:#6d4aff" aria-hidden="true">VN</span><span><strong class="block font-medium">Vorname Nachname</strong><span class="text-muted">Beispielzitat, Quantia</span></span></figcaption></figure></div>
+      </div>
+    </section>
+    <section class="section border-t border-line">
+      <div class="wrap">
+        <p class="eyebrow">Weitere Projekte</p>
+        <h2 class="h2">Mehr Beispiele.</h2>
+        <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <a data-item="cloud" href="projekt-nordwerk.html" class="group overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-1.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><span class="chip">Cloud</span><h3 class="h3 mt-4">Cloud-Umzug ohne Stillstand</h3><p class="mt-1 text-sm text-muted">Nordwerk · −38 % Infrastrukturkosten</p><p class="link mt-4">Fallstudie ansehen →</p></div>
+          </a>
+          <a data-item="software" href="projekt-feldmark.html" class="group overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-2.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><span class="chip">Software</span><h3 class="h3 mt-4">Auftragserfassung neu gedacht</h3><p class="mt-1 text-sm text-muted">Feldmark · 6× schneller erfasst</p><p class="link mt-4">Fallstudie ansehen →</p></div>
+          </a>
+          <a data-item="software" href="projekt-lumenco.html" class="group overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-4.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><span class="chip">Software</span><h3 class="h3 mt-4">Kundenportal in 12 Wochen</h3><p class="mt-1 text-sm text-muted">Lumen&amp;Co · 72 % weniger Rückfragen</p><p class="link mt-4">Fallstudie ansehen →</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+    @@include('cta.html')
+  </main>
+  @@include('footer.html')
+</body>
+</html>

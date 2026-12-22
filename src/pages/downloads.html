@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Downloads – {{site.name}}", "description": "Beispielhafte Unterlagen."})
+</head>
+<body data-page="ressourcen">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><span aria-current="page">Downloads</span></nav>
+        <p class="eyebrow mt-10">Ressourcen</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Unterlagen zum Mitnehmen.</h1>
+        <p class="lead">Platzhalter. Hängt hier eure eigenen Dateien an.</p>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="card"><h2 class="h3">Leistungsübersicht</h2><p class="mt-1 text-sm text-muted">PDF · 2 Seiten</p><button type="button" class="btn-ghost mt-6" data-toast="Platzhalter: noch keine Datei hinterlegt">Herunterladen</button></div>
+          <div class="card"><h2 class="h3">Notfallkarte</h2><p class="mt-1 text-sm text-muted">PDF · 1 Seite</p><button type="button" class="btn-ghost mt-6" data-toast="Platzhalter: noch keine Datei hinterlegt">Herunterladen</button></div>
+          <div class="card"><h2 class="h3">Onboarding-Checkliste</h2><p class="mt-1 text-sm text-muted">Tabelle</p><button type="button" class="btn-ghost mt-6" data-toast="Platzhalter: noch keine Datei hinterlegt">Herunterladen</button></div>
+          <div class="card"><h2 class="h3">Sicherheitsrichtlinie (Muster)</h2><p class="mt-1 text-sm text-muted">Dokument</p><button type="button" class="btn-ghost mt-6" data-toast="Platzhalter: noch keine Datei hinterlegt">Herunterladen</button></div>
+          <div class="card"><h2 class="h3">Pressemappe</h2><p class="mt-1 text-sm text-muted">Archiv</p><button type="button" class="btn-ghost mt-6" data-toast="Platzhalter: noch keine Datei hinterlegt">Herunterladen</button></div>
+          <div class="card"><h2 class="h3">Logo-Paket</h2><p class="mt-1 text-sm text-muted">SVG</p><a class="btn-ghost mt-6" href="assets/img/logo.svg" download>Logo laden</a></div>
+        </div>
+      </div>
+    </section>
+    <p data-toast-box role="status" hidden class="fixed bottom-6 left-1/2 z-50 -translate-x-1/2 rounded-full bg-ink px-5 py-3 text-sm text-bg"></p>
+  </main>
+  @@include('footer.html')
+</body>
+</html>

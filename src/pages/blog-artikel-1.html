@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Cloud-Kosten – {{site.name}}", "description": "Von vergessenen Testsystemen bis zu überdimensionierten Datenbanken."})
+</head>
+<body data-page="blog">
+  @@include('header.html')
+  <main id="inhalt">
+    <div class="spectrum fixed left-0 top-0 z-50 h-1" data-progress style="width:0"></div>
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><a class="hover:text-ink" href="blog.html">Blog</a><span aria-hidden="true">/</span><span aria-current="page">Cloud</span></nav>
+        <p class="eyebrow mt-10">Cloud · Praxis</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Cloud-Kosten: fünf Stellen, an denen Geld versickert</h1>
+        <p class="lead">Von vergessenen Testsystemen bis zu überdimensionierten Datenbanken.</p>
+        <p class="mt-8 flex items-center gap-3 text-sm"><span class="avatar" style="background:#1f63e0" aria-hidden="true">TB</span><span><strong class="block font-medium">Toni Beispiel</strong><span class="text-muted">Beispielautor:in</span></span></p>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <div class="grid grid-cols-1 gap-12 lg:grid-cols-[14rem_minmax(0,1fr)]">
+          <nav class="h-fit text-sm lg:sticky lg:top-24" aria-label="Inhalt"><p class="font-medium">Inhalt</p><ul class="footer-list"><li><a href="#a0">Vergessene Ressourcen</a></li><li><a href="#a1">Zu große Maschinen</a></li><li><a href="#a2">Daten ohne Lebenszyklus</a></li><li><a href="#a3">Datenverkehr</a></li><li><a href="#a4">Fehlende Budgets</a></li></ul></nav>
+          <article class="prose-article max-w-2xl">
+            <img src="assets/img/covers/cover-1.svg" alt="" width="800" height="450" class="rounded-2xl">
+            <h2 id="a0">Vergessene Ressourcen</h2><p>Testumgebungen, alte Snapshots und ungenutzte IP-Adressen laufen oft monatelang weiter. Ein Pflichtfeld für Verantwortliche und Ablaufdatum hilft.</p>
+            <h2 id="a1">Zu große Maschinen</h2><p>Viele Server werden nach Gefühl dimensioniert. Schaut auf die Auslastung mehrerer Wochen und verkleinert schrittweise.</p>
+            <h2 id="a2">Daten ohne Lebenszyklus</h2><p>Nicht jede Datei braucht den schnellsten Speicher. Regeln verschieben alte Daten automatisch in günstigere Klassen.</p>
+            <h2 id="a3">Datenverkehr</h2><p>Ausgehender Verkehr und Übertragungen zwischen Regionen tauchen selten in der Planung auf, dafür aber auf der Rechnung.</p>
+            <h2 id="a4">Fehlende Budgets</h2><p>Budgets mit Warnschwellen kosten wenig Aufwand und verhindern böse Überraschungen.</p><ul><li>Budget je Team</li><li>Warnung bei 50, 80 und 100 %</li><li>Monatlicher Kostentermin</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section border-t border-line">
+      <div class="wrap">
+        <p class="eyebrow">Weiterlesen</p>
+        <h2 class="h2">Ähnliche Artikel.</h2>
+        <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <a data-item="security" href="blog-artikel.html" class="overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-3.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><p class="flex items-center gap-3 text-xs text-muted"><span class="badge badge-accent">Sicherheit</span>6 Min. Lesezeit</p><h3 class="h3 mt-4">Backups, die im Ernstfall wirklich funktionieren</h3><p class="mt-2 text-sm text-muted">Warum ungetestete Sicherungen nur eine Hoffnung sind.</p></div>
+          </a>
+          <a data-item="software" href="blog-artikel-2.html" class="overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-2.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><p class="flex items-center gap-3 text-xs text-muted"><span class="badge badge-accent">Software</span>5 Min. Lesezeit</p><h3 class="h3 mt-4">Bauen oder kaufen? Eine ehrliche Checkliste</h3><p class="mt-2 text-sm text-muted">Wann sich Individualsoftware lohnt – und wann nicht.</p></div>
+          </a>
+          <a data-item="security" href="blog-artikel-6.html" class="overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-6.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><p class="flex items-center gap-3 text-xs text-muted"><span class="badge badge-accent">Sicherheit</span>4 Min. Lesezeit</p><h3 class="h3 mt-4">MFA einführen ohne Aufstand im Team</h3><p class="mt-2 text-sm text-muted">Ein Fahrplan in vier Wochen.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  @@include('footer.html')
+</body>
+</html>

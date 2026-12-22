@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Bauen oder kaufen? Eine ehrliche Checkliste – {{site.name}}", "description": "Wann sich Individualsoftware lohnt – und wann nicht."})
+</head>
+<body data-page="blog">
+  @@include('header.html')
+  <main id="inhalt">
+    <div class="spectrum fixed left-0 top-0 z-50 h-1" data-progress style="width:0"></div>
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><a class="hover:text-ink" href="blog.html">Blog</a><span aria-hidden="true">/</span><span aria-current="page">Software</span></nav>
+        <p class="eyebrow mt-10">Software · Praxis</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Bauen oder kaufen? Eine ehrliche Checkliste</h1>
+        <p class="lead">Wann sich Individualsoftware lohnt – und wann nicht.</p>
+        <p class="mt-8 flex items-center gap-3 text-sm"><span class="avatar" style="background:#1f63e0" aria-hidden="true">CM</span><span><strong class="block font-medium">Chris Muster</strong><span class="text-muted">Beispielautor:in</span></span></p>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <div class="grid grid-cols-1 gap-12 lg:grid-cols-[14rem_minmax(0,1fr)]">
+          <nav class="h-fit text-sm lg:sticky lg:top-24" aria-label="Inhalt"><p class="font-medium">Inhalt</p><ul class="footer-list"><li><a href="#a0">Die Grundfrage</a></li><li><a href="#a1">Für Kaufen spricht</a></li><li><a href="#a2">Für Bauen spricht</a></li><li><a href="#a3">Der Mittelweg</a></li></ul></nav>
+          <article class="prose-article max-w-2xl">
+            <img src="assets/img/covers/cover-2.svg" alt="" width="800" height="450" class="rounded-2xl">
+            <h2 id="a0">Die Grundfrage</h2><p>Unterscheidet euch der Ablauf vom Wettbewerb? Wenn nicht, ist Standardsoftware meist die bessere Wahl.</p>
+            <h2 id="a1">Für Kaufen spricht</h2><ul><li>Der Prozess ist branchenüblich</li><li>Ihr braucht schnell eine Lösung</li><li>Niemand soll den Betrieb übernehmen müssen</li></ul>
+            <h2 id="a2">Für Bauen spricht</h2><ul><li>Standardprodukte zwingen euch zu Umwegen</li><li>Mehrere Systeme müssen verbunden werden</li><li>Lizenzkosten wachsen mit jedem Nutzer stark</li></ul>
+            <h2 id="a3">Der Mittelweg</h2><p>Oft ist ein Standardprodukt mit einer kleinen, eigenen Ergänzung über Schnittstellen die vernünftigste Lösung.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section border-t border-line">
+      <div class="wrap">
+        <p class="eyebrow">Weiterlesen</p>
+        <h2 class="h2">Ähnliche Artikel.</h2>
+        <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <a data-item="security" href="blog-artikel.html" class="overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-3.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><p class="flex items-center gap-3 text-xs text-muted"><span class="badge badge-accent">Sicherheit</span>6 Min. Lesezeit</p><h3 class="h3 mt-4">Backups, die im Ernstfall wirklich funktionieren</h3><p class="mt-2 text-sm text-muted">Warum ungetestete Sicherungen nur eine Hoffnung sind.</p></div>
+          </a>
+          <a data-item="cloud" href="blog-artikel-1.html" class="overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-1.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><p class="flex items-center gap-3 text-xs text-muted"><span class="badge badge-accent">Cloud</span>8 Min. Lesezeit</p><h3 class="h3 mt-4">Cloud-Kosten: fünf Stellen, an denen Geld versickert</h3><p class="mt-2 text-sm text-muted">Von vergessenen Testsystemen bis zu überdimensionierten Datenbanken.</p></div>
+          </a>
+          <a data-item="security" href="blog-artikel-6.html" class="overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-6.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><p class="flex items-center gap-3 text-xs text-muted"><span class="badge badge-accent">Sicherheit</span>4 Min. Lesezeit</p><h3 class="h3 mt-4">MFA einführen ohne Aufstand im Team</h3><p class="mt-2 text-sm text-muted">Ein Fahrplan in vier Wochen.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  @@include('footer.html')
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "Chroma",
+  "legalName": "Musterfirma GmbH",
+  "url": "https://www.example.com",
+  "email": "hallo@example.com",
+  "phone": "+49 (0) 000 000000",
+  "street": "Musterstraße 1",
+  "zip": "12345",
+  "city": "Musterstadt",
+  "country": "DE",
+  "ogImage": "assets/img/og-image.png",
+  "cookieBanner": false
+}

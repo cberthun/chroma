@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Marketing – Komponenten – {{site.name}}", "description": "Hero, Bento, Karussell, Vergleich, Countdown und mehr."})
+</head>
+<body data-page="ressourcen">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><a class="hover:text-ink" href="komponenten.html">Komponenten</a><span aria-hidden="true">/</span><span aria-current="page">Marketing</span></nav>
+        <p class="eyebrow mt-10">UI-Bibliothek</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Marketing</h1>
+        <p class="lead">Hero, Bento, Karussell, Vergleich, Countdown und mehr.</p>
+        <div class="mt-8"><nav class="tabs" aria-label="Bibliothek"><a class="tab" href="komponenten.html">Grundlagen</a><a class="tab " href="komponenten-navigation.html">Navigation</a><a class="tab " href="komponenten-formulare.html">Formulare</a><a class="tab " href="komponenten-daten.html">Daten</a><a class="tab " href="komponenten-feedback.html">Feedback &amp; Overlays</a><a class="tab bg-ink text-bg!" href="komponenten-marketing.html" aria-current="page">Marketing</a></nav></div>
+      </div>
+    </section>
+    <div class="wrap py-10">
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c0">
+        <h2 id="c0" class="h3 scroll-mt-28">Bento-Raster</h2>
+        <p class="mt-1 text-sm text-muted">Funktionen mit Gewichtung.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><div class="grid gap-4 md:grid-cols-3"><div class="card md:col-span-2 md:row-span-2"><p class="eyebrow">Monitoring</p><p class="mt-3 text-3xl font-medium">Probleme sehen, bevor Anrufe kommen.</p><div class="spectrum mt-10 h-1 rounded-full"></div></div><div class="card"><p class="text-4xl font-medium">&lt; 4 h</p><p class="text-sm text-muted">Reaktionszeit</p></div><div class="card"><p class="text-4xl font-medium">24/7</p><p class="text-sm text-muted">Überwachung</p></div></div></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code0">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code0">&lt;div class="grid gap-4 md:grid-cols-3"&gt;
+  &lt;div class="card md:col-span-2 md:row-span-2"&gt;
+    &lt;p class="eyebrow"&gt;Monitoring&lt;/p&gt;
+    &lt;p class="mt-3 text-3xl font-medium"&gt;Probleme sehen, bevor Anrufe kommen.&lt;/p&gt;
+    &lt;div class="spectrum mt-10 h-1 rounded-full"&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class="card"&gt;
+    &lt;p class="text-4xl font-medium"&gt;&amp;lt; 4 h&lt;/p&gt;
+    &lt;p class="text-sm text-muted"&gt;Reaktionszeit&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class="card"&gt;
+    &lt;p class="text-4xl font-medium"&gt;24/7&lt;/p&gt;
+    &lt;p class="text-sm text-muted"&gt;Überwachung&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c1">
+        <h2 id="c1" class="h3 scroll-mt-28">Karussell</h2>
+        <p class="mt-1 text-sm text-muted">Mit Pfeilen oder Wischen.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><div data-carousel><div data-track class="flex snap-x snap-mandatory gap-4 overflow-x-auto pb-3" tabindex="0"><figure class="card w-full shrink-0 snap-center text-center"><blockquote class="text-xl font-medium">„Schnell eingerichtet.“</blockquote><figcaption class="mt-3 text-sm text-muted">Beispielstimme 1</figcaption></figure><figure class="card w-full shrink-0 snap-center text-center"><blockquote class="text-xl font-medium">„Verständlich erklärt.“</blockquote><figcaption class="mt-3 text-sm text-muted">Beispielstimme 2</figcaption></figure><figure class="card w-full shrink-0 snap-center text-center"><blockquote class="text-xl font-medium">„Zuverlässig betreut.“</blockquote><figcaption class="mt-3 text-sm text-muted">Beispielstimme 3</figcaption></figure></div><div class="mt-3 flex justify-center gap-3"><button type="button" data-prev class="icon-btn" aria-label="Zurück">←</button><button type="button" data-next-slide class="icon-btn" aria-label="Weiter">→</button></div></div></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code1">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code1">&lt;div data-carousel&gt;
+  &lt;div data-track class="flex snap-x snap-mandatory gap-4 overflow-x-auto pb-3" tabindex="0"&gt;
+    &lt;figure class="card w-full shrink-0 snap-center text-center"&gt;
+      &lt;blockquote class="text-xl font-medium"&gt;„Schnell eingerichtet.“&lt;/blockquote&gt;
+      &lt;figcaption class="mt-3 text-sm text-muted"&gt;Beispielstimme 1&lt;/figcaption&gt;
+    &lt;/figure&gt;
+    &lt;figure class="card w-full shrink-0 snap-center text-center"&gt;
+      &lt;blockquote class="text-xl font-medium"&gt;„Verständlich erklärt.“&lt;/blockquote&gt;
+      &lt;figcaption class="mt-3 text-sm text-muted"&gt;Beispielstimme 2&lt;/figcaption&gt;
+    &lt;/figure&gt;
+    &lt;figure class="card w-full shrink-0 snap-center text-center"&gt;
+      &lt;blockquote class="text-xl font-medium"&gt;„Zuverlässig betreut.“&lt;/blockquote&gt;
+      &lt;figcaption class="mt-3 text-sm text-muted"&gt;Beispielstimme 3&lt;/figcaption&gt;
+    &lt;/figure&gt;
+  &lt;/div&gt;
+  &lt;div class="mt-3 flex justify-center gap-3"&gt;
+    &lt;button type="button" data-prev class="icon-btn" aria-label="Zurück"&gt;←&lt;/button&gt;
+    &lt;button type="button" data-next-slide class="icon-btn" aria-label="Weiter"&gt;→&lt;/button&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c2">
+        <h2 id="c2" class="h3 scroll-mt-28">Vorher/Nachher</h2>
+        <p class="mt-1 text-sm text-muted">Regler ziehen.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><div data-compare><div class="relative h-48 overflow-hidden rounded-2xl border border-line"><div class="absolute inset-0 grid place-items-center bg-surface text-lg text-muted">Nachher: ein klares Dashboard</div><div data-compare-top class="absolute inset-0 grid place-items-center bg-accent text-lg text-white" style="clip-path:inset(0 50% 0 0)">Vorher: zehn Tabellen</div></div><input type="range" value="50" class="mt-3 w-full accent-accent" aria-label="Vergleich"></div></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code2">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code2">&lt;div data-compare&gt;
+  &lt;div class="relative h-48 overflow-hidden rounded-2xl border border-line"&gt;
+    &lt;div class="absolute inset-0 grid place-items-center bg-surface text-lg text-muted"&gt;Nachher: ein klares Dashboard&lt;/div&gt;
+    &lt;div data-compare-top class="absolute inset-0 grid place-items-center bg-accent text-lg text-white" style="clip-path:inset(0 50% 0 0)"&gt;Vorher: zehn Tabellen&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;input type="range" value="50" class="mt-3 w-full accent-accent" aria-label="Vergleich"&gt;
+&lt;/div&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c3">
+        <h2 id="c3" class="h3 scroll-mt-28">Countdown</h2>
+        <p class="mt-1 text-sm text-muted">Für Aktionen und Starts.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><div data-countdown="12" class="flex gap-3 text-center"><div class="card min-w-16 p-4!"><p data-unit class="font-mono text-2xl">00</p><p class="text-xs text-muted">Tage</p></div><div class="card min-w-16 p-4!"><p data-unit class="font-mono text-2xl">00</p><p class="text-xs text-muted">Std.</p></div><div class="card min-w-16 p-4!"><p data-unit class="font-mono text-2xl">00</p><p class="text-xs text-muted">Min.</p></div><div class="card min-w-16 p-4!"><p data-unit class="font-mono text-2xl">00</p><p class="text-xs text-muted">Sek.</p></div></div></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code3">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code3">&lt;div data-countdown="12" class="flex gap-3 text-center"&gt;
+  &lt;div class="card min-w-16 p-4!"&gt;
+    &lt;p data-unit class="font-mono text-2xl"&gt;00&lt;/p&gt;
+    &lt;p class="text-xs text-muted"&gt;Tage&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class="card min-w-16 p-4!"&gt;
+    &lt;p data-unit class="font-mono text-2xl"&gt;00&lt;/p&gt;
+    &lt;p class="text-xs text-muted"&gt;Std.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class="card min-w-16 p-4!"&gt;
+    &lt;p data-unit class="font-mono text-2xl"&gt;00&lt;/p&gt;
+    &lt;p class="text-xs text-muted"&gt;Min.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class="card min-w-16 p-4!"&gt;
+    &lt;p data-unit class="font-mono text-2xl"&gt;00&lt;/p&gt;
+    &lt;p class="text-xs text-muted"&gt;Sek.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c4">
+        <h2 id="c4" class="h3 scroll-mt-28">Preisrechner</h2>
+        <p class="mt-1 text-sm text-muted">Beispielformel, Werte anpassen.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><div data-calculator class="max-w-lg"><label class="block text-sm font-medium">Arbeitsplätze: <span data-out="users"></span><input type="range" name="users" min="5" max="200" value="30" class="w-full accent-accent"></label><label class="mt-4 block text-sm font-medium">Server: <span data-out="servers"></span><input type="range" name="servers" min="0" max="30" value="4" class="w-full accent-accent"></label><p class="mt-6 text-sm text-muted">Unverbindliches Beispiel pro Monat</p><p class="text-4xl font-medium" data-out="total"></p></div></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code4">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code4">&lt;div data-calculator class="max-w-lg"&gt;
+  &lt;label class="block text-sm font-medium"&gt;Arbeitsplätze: &lt;span data-out="users"&gt;
+  &lt;/span&gt;
+  &lt;input type="range" name="users" min="5" max="200" value="30" class="w-full accent-accent"&gt;
+&lt;/label&gt;
+&lt;label class="mt-4 block text-sm font-medium"&gt;Server: &lt;span data-out="servers"&gt;
+&lt;/span&gt;
+&lt;input type="range" name="servers" min="0" max="30" value="4" class="w-full accent-accent"&gt;
+&lt;/label&gt;
+&lt;p class="mt-6 text-sm text-muted"&gt;Unverbindliches Beispiel pro Monat&lt;/p&gt;
+&lt;p class="text-4xl font-medium" data-out="total"&gt;
+&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c5">
+        <h2 id="c5" class="h3 scroll-mt-28">Galerie</h2>
+        <p class="mt-1 text-sm text-muted">Klick vergrößert.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><div><div class="grid grid-cols-3 gap-3"><button type="button" data-lightbox="zoom" aria-label="Bild 1 vergrößern"><img src="assets/img/covers/cover-1.svg" alt="" class="rounded-xl"></button><button type="button" data-lightbox="zoom" aria-label="Bild 2 vergrößern"><img src="assets/img/covers/cover-2.svg" alt="" class="rounded-xl"></button><button type="button" data-lightbox="zoom" aria-label="Bild 3 vergrößern"><img src="assets/img/covers/cover-3.svg" alt="" class="rounded-xl"></button></div><dialog id="zoom" class="modal w-[min(94vw,60rem)]!"><img src="assets/img/covers/cover-1.svg" alt="Vergrößerte Ansicht" class="rounded-xl"><form method="dialog" class="mt-4 text-right"><button class="btn-ghost">Schließen</button></form></dialog></div></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code5">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code5">&lt;div&gt;
+  &lt;div class="grid grid-cols-3 gap-3"&gt;
+    &lt;button type="button" data-lightbox="zoom" aria-label="Bild 1 vergrößern"&gt;
+      &lt;img src="assets/img/covers/cover-1.svg" alt="" class="rounded-xl"&gt;
+    &lt;/button&gt;
+    &lt;button type="button" data-lightbox="zoom" aria-label="Bild 2 vergrößern"&gt;
+      &lt;img src="assets/img/covers/cover-2.svg" alt="" class="rounded-xl"&gt;
+    &lt;/button&gt;
+    &lt;button type="button" data-lightbox="zoom" aria-label="Bild 3 vergrößern"&gt;
+      &lt;img src="assets/img/covers/cover-3.svg" alt="" class="rounded-xl"&gt;
+    &lt;/button&gt;
+  &lt;/div&gt;
+  &lt;dialog id="zoom" class="modal w-[min(94vw,60rem)]!"&gt;
+    &lt;img src="assets/img/covers/cover-1.svg" alt="Vergrößerte Ansicht" class="rounded-xl"&gt;
+    &lt;form method="dialog" class="mt-4 text-right"&gt;
+      &lt;button class="btn-ghost"&gt;Schließen&lt;/button&gt;
+    &lt;/form&gt;
+  &lt;/dialog&gt;
+&lt;/div&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c6">
+        <h2 id="c6" class="h3 scroll-mt-28">Newsletter-Box</h2>
+        <p class="mt-1 text-sm text-muted">Demo-Formular.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><form data-demo-form class="card text-center"><h3 class="h3">Updates erhalten</h3><div class="mx-auto mt-4 flex max-w-md flex-col gap-3 sm:flex-row"><input type="email" class="field mt-0" placeholder="name@firma.de" aria-label="E-Mail" required><button class="btn-primary">Anmelden</button></div><p data-form-status role="status" class="mt-3 text-sm text-muted"></p></form></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code6">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code6">&lt;form data-demo-form class="card text-center"&gt;
+  &lt;h3 class="h3"&gt;Updates erhalten&lt;/h3&gt;
+  &lt;div class="mx-auto mt-4 flex max-w-md flex-col gap-3 sm:flex-row"&gt;
+    &lt;input type="email" class="field mt-0" placeholder="name@firma.de" aria-label="E-Mail" required&gt;
+    &lt;button class="btn-primary"&gt;Anmelden&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;p data-form-status role="status" class="mt-3 text-sm text-muted"&gt;
+  &lt;/p&gt;
+&lt;/form&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c7">
+        <h2 id="c7" class="h3 scroll-mt-28">Ankündigung</h2>
+        <p class="mt-1 text-sm text-muted">Schmale Leiste.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><div class="flex flex-wrap items-center justify-center gap-3 rounded-full border border-line bg-surface px-5 py-2 text-sm"><span class="badge badge-accent">Neu</span>Unser Status-Portal ist da.<a class="link" href="#inhalt">Ansehen →</a></div></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code7">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code7">&lt;div class="flex flex-wrap items-center justify-center gap-3 rounded-full border border-line bg-surface px-5 py-2 text-sm"&gt;
+  &lt;span class="badge badge-accent"&gt;Neu&lt;/span&gt;Unser Status-Portal ist da.&lt;a class="link" href="#inhalt"&gt;Ansehen →&lt;/a&gt;
+&lt;/div&gt;</code></pre>
+        </details>
+      </section>
+    </div>
+    <p data-toast-box role="status" hidden class="fixed bottom-6 left-1/2 z-50 -translate-x-1/2 rounded-full bg-ink px-5 py-3 text-sm text-bg shadow-xl"></p>
+  </main>
+  @@include('footer.html')
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Navigation – Komponenten – {{site.name}}", "description": "Brotkrumen, Menüs, Schritte, Seitenwechsel und Suche."})
+</head>
+<body data-page="ressourcen">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><a class="hover:text-ink" href="komponenten.html">Komponenten</a><span aria-hidden="true">/</span><span aria-current="page">Navigation</span></nav>
+        <p class="eyebrow mt-10">UI-Bibliothek</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Navigation</h1>
+        <p class="lead">Brotkrumen, Menüs, Schritte, Seitenwechsel und Suche.</p>
+        <div class="mt-8"><nav class="tabs" aria-label="Bibliothek"><a class="tab" href="komponenten.html">Grundlagen</a><a class="tab bg-ink text-bg!" href="komponenten-navigation.html" aria-current="page">Navigation</a><a class="tab " href="komponenten-formulare.html">Formulare</a><a class="tab " href="komponenten-daten.html">Daten</a><a class="tab " href="komponenten-feedback.html">Feedback &amp; Overlays</a><a class="tab " href="komponenten-marketing.html">Marketing</a></nav></div>
+      </div>
+    </section>
+    <div class="wrap py-10">
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c0">
+        <h2 id="c0" class="h3 scroll-mt-28">Brotkrumen</h2>
+        <p class="mt-1 text-sm text-muted">Zeigt den Pfad zur Seite.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><nav class="crumbs" aria-label="Pfad"><a href="#inhalt">Start</a><span>/</span><a href="#inhalt">Projekte</a><span>/</span><span aria-current="page">Nordwerk</span></nav></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code0">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code0">&lt;nav class="crumbs" aria-label="Pfad"&gt;
+  &lt;a href="#inhalt"&gt;Start&lt;/a&gt;
+  &lt;span&gt;/&lt;/span&gt;
+  &lt;a href="#inhalt"&gt;Projekte&lt;/a&gt;
+  &lt;span&gt;/&lt;/span&gt;
+  &lt;span aria-current="page"&gt;Nordwerk&lt;/span&gt;
+&lt;/nav&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c1">
+        <h2 id="c1" class="h3 scroll-mt-28">Segmentauswahl</h2>
+        <p class="mt-1 text-sm text-muted">Nur CSS, mit echten Optionsfeldern.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><fieldset class="tabs"><legend class="sr-only">Ansicht</legend><label class="tab cursor-pointer has-checked:bg-ink has-checked:text-bg has-focus-visible:outline-2 has-focus-visible:outline-accent"><input type="radio" name="view" class="sr-only">Tag</label><label class="tab cursor-pointer has-checked:bg-ink has-checked:text-bg has-focus-visible:outline-2 has-focus-visible:outline-accent"><input type="radio" name="view" class="sr-only" checked>Woche</label><label class="tab cursor-pointer has-checked:bg-ink has-checked:text-bg has-focus-visible:outline-2 has-focus-visible:outline-accent"><input type="radio" name="view" class="sr-only">Monat</label></fieldset></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code1">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code1">&lt;fieldset class="tabs"&gt;
+  &lt;legend class="sr-only"&gt;Ansicht&lt;/legend&gt;
+  &lt;label class="tab cursor-pointer has-checked:bg-ink has-checked:text-bg has-focus-visible:outline-2 has-focus-visible:outline-accent"&gt;
+    &lt;input type="radio" name="view" class="sr-only"&gt;Tag&lt;/label&gt;
+    &lt;label class="tab cursor-pointer has-checked:bg-ink has-checked:text-bg has-focus-visible:outline-2 has-focus-visible:outline-accent"&gt;
+      &lt;input type="radio" name="view" class="sr-only" checked&gt;Woche&lt;/label&gt;
+      &lt;label class="tab cursor-pointer has-checked:bg-ink has-checked:text-bg has-focus-visible:outline-2 has-focus-visible:outline-accent"&gt;
+        &lt;input type="radio" name="view" class="sr-only"&gt;Monat&lt;/label&gt;
+      &lt;/fieldset&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c2">
+        <h2 id="c2" class="h3 scroll-mt-28">Seitenleiste mit Gruppen</h2>
+        <p class="mt-1 text-sm text-muted">Ausklappbar ohne JavaScript.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><nav class="max-w-xs text-sm" aria-label="Beispiel"><details class="border-b border-line py-2" open><summary class="cursor-pointer font-medium">Produkt</summary><ul class="mt-2 space-y-1 pl-4 text-muted"><li><a href="#inhalt">Funktionen</a></li><li><a href="#inhalt">Preise</a></li></ul></details><details class="border-b border-line py-2"><summary class="cursor-pointer font-medium">Hilfe</summary><ul class="mt-2 space-y-1 pl-4 text-muted"><li><a href="#inhalt">Anleitungen</a></li><li><a href="#inhalt">Kontakt</a></li></ul></details></nav></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code2">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code2">&lt;nav class="max-w-xs text-sm" aria-label="Beispiel"&gt;
+  &lt;details class="border-b border-line py-2" open&gt;
+    &lt;summary class="cursor-pointer font-medium"&gt;Produkt&lt;/summary&gt;
+    &lt;ul class="mt-2 space-y-1 pl-4 text-muted"&gt;
+      &lt;li&gt;
+        &lt;a href="#inhalt"&gt;Funktionen&lt;/a&gt;
+      &lt;/li&gt;
+      &lt;li&gt;
+        &lt;a href="#inhalt"&gt;Preise&lt;/a&gt;
+      &lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/details&gt;
+  &lt;details class="border-b border-line py-2"&gt;
+    &lt;summary class="cursor-pointer font-medium"&gt;Hilfe&lt;/summary&gt;
+    &lt;ul class="mt-2 space-y-1 pl-4 text-muted"&gt;
+      &lt;li&gt;
+        &lt;a href="#inhalt"&gt;Anleitungen&lt;/a&gt;
+      &lt;/li&gt;
+      &lt;li&gt;
+        &lt;a href="#inhalt"&gt;Kontakt&lt;/a&gt;
+      &lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/details&gt;
+&lt;/nav&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c3">
+        <h2 id="c3" class="h3 scroll-mt-28">Baumansicht</h2>
+        <p class="mt-1 text-sm text-muted">Verschachtelte Ordner.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><ul class="font-mono text-sm"><li><details open><summary class="cursor-pointer">infrastruktur/</summary><ul class="ml-5 text-muted"><li><details><summary class="cursor-pointer">module/</summary><ul class="ml-5"><li>netzwerk.tf</li><li>datenbank.tf</li></ul></details></li><li>main.tf</li></ul></details></li></ul></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code3">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code3">&lt;ul class="font-mono text-sm"&gt;
+  &lt;li&gt;
+    &lt;details open&gt;
+      &lt;summary class="cursor-pointer"&gt;infrastruktur/&lt;/summary&gt;
+      &lt;ul class="ml-5 text-muted"&gt;
+        &lt;li&gt;
+          &lt;details&gt;
+            &lt;summary class="cursor-pointer"&gt;module/&lt;/summary&gt;
+            &lt;ul class="ml-5"&gt;
+              &lt;li&gt;netzwerk.tf&lt;/li&gt;
+              &lt;li&gt;datenbank.tf&lt;/li&gt;
+            &lt;/ul&gt;
+          &lt;/details&gt;
+        &lt;/li&gt;
+        &lt;li&gt;main.tf&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/details&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c4">
+        <h2 id="c4" class="h3 scroll-mt-28">Schrittanzeige</h2>
+        <p class="mt-1 text-sm text-muted">Für mehrstufige Abläufe.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><ol class="grid gap-3 sm:grid-cols-4"><li><div class="h-1.5 rounded-full bg-accent"></div><p class="mt-2 text-sm ">1. Konto</p></li><li><div class="h-1.5 rounded-full bg-accent"></div><p class="mt-2 text-sm ">2. Team</p></li><li><div class="h-1.5 rounded-full bg-ink/10"></div><p class="mt-2 text-sm text-muted">3. Zahlung</p></li><li><div class="h-1.5 rounded-full bg-ink/10"></div><p class="mt-2 text-sm text-muted">4. Fertig</p></li></ol></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code4">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code4">&lt;ol class="grid gap-3 sm:grid-cols-4"&gt;
+  &lt;li&gt;
+    &lt;div class="h-1.5 rounded-full bg-accent"&gt;
+    &lt;/div&gt;
+    &lt;p class="mt-2 text-sm "&gt;1. Konto&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;div class="h-1.5 rounded-full bg-accent"&gt;
+    &lt;/div&gt;
+    &lt;p class="mt-2 text-sm "&gt;2. Team&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;div class="h-1.5 rounded-full bg-ink/10"&gt;
+    &lt;/div&gt;
+    &lt;p class="mt-2 text-sm text-muted"&gt;3. Zahlung&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;div class="h-1.5 rounded-full bg-ink/10"&gt;
+    &lt;/div&gt;
+    &lt;p class="mt-2 text-sm text-muted"&gt;4. Fertig&lt;/p&gt;
+  &lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c5">
+        <h2 id="c5" class="h3 scroll-mt-28">Untere Navigation</h2>
+        <p class="mt-1 text-sm text-muted">Für mobile Oberflächen.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><nav class="mx-auto grid max-w-sm grid-cols-4 rounded-2xl border border-line bg-surface p-2 text-center text-xs" aria-label="Mobil"><a href="#inhalt" class="rounded-xl py-2 bg-accent/10 text-accent-text"><span class="block text-base" aria-hidden="true">⌂</span>Start</a><a href="#inhalt" class="rounded-xl py-2 text-muted"><span class="block text-base" aria-hidden="true">☰</span>Tickets</a><a href="#inhalt" class="rounded-xl py-2 text-muted"><span class="block text-base" aria-hidden="true">＋</span>Neu</a><a href="#inhalt" class="rounded-xl py-2 text-muted"><span class="block text-base" aria-hidden="true">☺</span>Profil</a></nav></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code5">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code5">&lt;nav class="mx-auto grid max-w-sm grid-cols-4 rounded-2xl border border-line bg-surface p-2 text-center text-xs" aria-label="Mobil"&gt;
+  &lt;a href="#inhalt" class="rounded-xl py-2 bg-accent/10 text-accent-text"&gt;
+    &lt;span class="block text-base" aria-hidden="true"&gt;⌂&lt;/span&gt;Start&lt;/a&gt;
+    &lt;a href="#inhalt" class="rounded-xl py-2 text-muted"&gt;
+      &lt;span class="block text-base" aria-hidden="true"&gt;☰&lt;/span&gt;Tickets&lt;/a&gt;
+      &lt;a href="#inhalt" class="rounded-xl py-2 text-muted"&gt;
+        &lt;span class="block text-base" aria-hidden="true"&gt;＋&lt;/span&gt;Neu&lt;/a&gt;
+        &lt;a href="#inhalt" class="rounded-xl py-2 text-muted"&gt;
+          &lt;span class="block text-base" aria-hidden="true"&gt;☺&lt;/span&gt;Profil&lt;/a&gt;
+        &lt;/nav&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c6">
+        <h2 id="c6" class="h3 scroll-mt-28">Befehlssuche</h2>
+        <p class="mt-1 text-sm text-muted">Auf jeder Seite auch mit Strg+K.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><button type="button" class="btn-ghost" data-open-modal="site-search">Suche öffnen <span class="kbd">Strg K</span></button></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code6">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code6">&lt;button type="button" class="btn-ghost" data-open-modal="site-search"&gt;Suche öffnen &lt;span class="kbd"&gt;Strg K&lt;/span&gt;
+&lt;/button&gt;</code></pre>
+        </details>
+      </section>
+    </div>
+    <p data-toast-box role="status" hidden class="fixed bottom-6 left-1/2 z-50 -translate-x-1/2 rounded-full bg-ink px-5 py-3 text-sm text-bg shadow-xl"></p>
+  </main>
+  @@include('footer.html')
+</body>
+</html>

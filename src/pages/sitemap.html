@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Sitemap – {{site.name}}", "description": "Alle Seiten im Überblick."})
+</head>
+<body data-page="ressourcen">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><span aria-current="page">Sitemap</span></nav>
+        <p class="eyebrow mt-10">Übersicht</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Alle Seiten.</h1>
+        <p class="lead">Schnell zum Ziel.</p>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="card"><h2 class="h3">Start &amp; Leistungen</h2><ul class="footer-list"><li><a href="index.html">Start</a></li><li><a href="leistungen.html">Leistungen</a></li><li><a href="leistung-software.html">Software</a></li><li><a href="leistung-cloud.html">Cloud</a></li><li><a href="leistung-sicherheit.html">Sicherheit</a></li><li><a href="leistung-daten.html">Daten</a></li><li><a href="leistung-automatisierung.html">Automatisierung</a></li><li><a href="leistung-support.html">Support</a></li><li><a href="branchen.html">Branchen</a></li><li><a href="preise.html">Preise</a></li></ul></div>
+          <div class="card"><h2 class="h3">Unternehmen</h2><ul class="footer-list"><li><a href="ueber-uns.html">Über uns</a></li><li><a href="projekte.html">Projekte</a></li><li><a href="karriere.html">Karriere</a></li><li><a href="kontakt.html">Kontakt</a></li></ul></div>
+          <div class="card"><h2 class="h3">Ressourcen</h2><ul class="footer-list"><li><a href="blog.html">Blog</a></li><li><a href="glossar.html">Glossar</a></li><li><a href="checklisten.html">Checklisten</a></li><li><a href="partner.html">Technologien</a></li><li><a href="faq.html">FAQ</a></li><li><a href="status.html">Status</a></li><li><a href="changelog.html">Changelog</a></li><li><a href="komponenten.html">Komponenten</a></li><li><a href="app/login.html">Dashboard</a></li></ul></div>
+          <div class="card"><h2 class="h3">Vorlagen</h2><ul class="footer-list"><li><a href="vorlagen.html">Übersicht</a></li><li><a href="start-saas.html">Software-Produkt</a></li><li><a href="start-msp.html">Systemhaus</a></li><li><a href="start-security.html">IT-Sicherheit</a></li><li><a href="start-agentur.html">Agentur</a></li><li><a href="start-freelancer.html">Freelancer</a></li></ul></div>
+          <div class="card"><h2 class="h3">Branchen</h2><ul class="footer-list"><li><a href="branche-industrie.html">Industrie</a></li><li><a href="branche-handel.html">Handel</a></li><li><a href="branche-gesundheit.html">Gesundheit</a></li><li><a href="branche-logistik.html">Logistik</a></li><li><a href="branche-kanzlei.html">Kanzleien</a></li><li><a href="branche-bildung.html">Bildung</a></li></ul></div>
+          <div class="card"><h2 class="h3">Komponenten</h2><ul class="footer-list"><li><a href="komponenten-navigation.html">Navigation</a></li><li><a href="komponenten-formulare.html">Formulare</a></li><li><a href="komponenten-daten.html">Daten</a></li><li><a href="komponenten-feedback.html">Feedback</a></li><li><a href="komponenten-marketing.html">Marketing</a></li></ul></div>
+          <div class="card"><h2 class="h3">Mehr</h2><ul class="footer-list"><li><a href="rechner.html">Kostenrechner</a></li><li><a href="events.html">Events</a></li><li><a href="kundenstimmen.html">Kundenstimmen</a></li><li><a href="downloads.html">Downloads</a></li></ul></div>
+          <div class="card"><h2 class="h3">Rechtliches</h2><ul class="footer-list"><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li></ul></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  @@include('footer.html')
+</body>
+</html>

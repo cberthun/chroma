@@ -1,0 +1,76 @@
+<footer class="border-t border-line bg-surface">
+  <div class="wrap grid gap-8 border-b border-line py-12 lg:grid-cols-2 lg:items-center">
+    <div>
+      <p class="text-xl font-medium tracking-tight">IT-Wissen, einmal im Monat.</p>
+      <p class="mt-2 text-sm text-muted">Kurz, praktisch und ohne Werbung.</p>
+    </div>
+    <form data-demo-form class="flex flex-col gap-3 sm:flex-row sm:flex-wrap lg:justify-end">
+      <label class="sr-only" for="newsletter-mail">E-Mail-Adresse</label>
+      <input id="newsletter-mail" class="field mt-0 sm:w-72" type="email" placeholder="name@firma.de" autocomplete="email" required>
+      <button type="submit" class="btn-primary">Abonnieren</button>
+      <p data-form-status role="status" class="w-full text-sm text-muted lg:text-right"></p>
+    </form>
+  </div>
+  <div class="wrap grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-5">
+    <div>
+      @@include('logo.html')
+      <p class="mt-4 max-w-xs text-sm leading-relaxed text-muted">IT, die klar bleibt. Software, Cloud und Sicherheit für den Mittelstand.</p>
+    </div>
+    <div>
+      <p class="text-sm font-medium">Leistungen</p>
+      <ul class="footer-list">
+        <li><a href="leistung-software.html">Software</a></li>
+        <li><a href="leistung-cloud.html">Cloud</a></li>
+        <li><a href="leistung-sicherheit.html">Sicherheit</a></li>
+        <li><a href="branchen.html">Branchen</a></li>
+        <li><a href="preise.html">Preise</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="text-sm font-medium">Unternehmen</p>
+      <ul class="footer-list">
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="projekte.html">Projekte</a></li>
+        <li><a href="karriere.html">Karriere</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="text-sm font-medium">Hilfe &amp; Rechtliches</p>
+      <ul class="footer-list">
+        <li data-demo-only><a href="https://cberthun.de/chroma/download/">Vorlage herunterladen</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="vorlagen.html">Vorlagen</a></li>
+        <li><a href="downloads.html">Downloads</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="glossar.html">Glossar</a></li>
+        <li><a href="checklisten.html">Checklisten</a></li>
+        <li><a href="changelog.html">Changelog</a></li>
+        <li><a href="sitemap.html">Sitemap</a></li>
+        <li><a href="app/login.html">Dashboard-Demo</a></li>
+        <li><a href="status.html">Systemstatus</a></li>
+        <li><a href="komponenten.html">Komponenten</a></li>
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+        <li hidden><button type="button" class="cursor-pointer hover:text-ink" data-consent-open>Cookie-Einstellungen</button></li>
+        
+      </ul>
+    </div>
+    <div>
+      <p class="text-sm font-medium">Akzentfarbe</p>
+      <div class="mt-4 flex gap-3">
+        <button type="button" data-set-accent="violet" class="swatch bg-[#6d4aff]" aria-label="Violett"></button>
+        <button type="button" data-set-accent="blue" class="swatch bg-[#1f63e0]" aria-label="Blau"></button>
+        <button type="button" data-set-accent="teal" class="swatch bg-[#0c7a70]" aria-label="Türkis"></button>
+        <button type="button" data-set-accent="coral" class="swatch bg-[#c4401f]" aria-label="Koralle"></button>
+      </div>
+      <a href="status.html" class="chip mt-6 inline-flex items-center gap-2"><span class="size-1.5 rounded-full bg-emerald-500"></span>Alle Systeme laufen</a>
+    </div>
+  </div>
+  <div class="wrap flex flex-col justify-between gap-2 border-t border-line py-6 text-xs text-muted sm:flex-row">
+    <p>© <span data-year>2026</span> {{site.name}}</p>
+    <p>Demo-Vorlage – alle Firmen, Personen, Zahlen und Zitate sind Platzhalter.</p>
+  </div>
+</footer>
+<button type="button" data-to-top class="icon-btn fixed bottom-5 right-5 z-30 bg-surface shadow-lg" aria-label="Nach oben" hidden>↑</button>

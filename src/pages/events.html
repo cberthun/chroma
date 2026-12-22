@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Events und Webinare – {{site.name}}", "description": "Beispieltermine."})
+</head>
+<body data-page="ressourcen">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><span aria-current="page">Events</span></nav>
+        <p class="eyebrow mt-10">Termine</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Webinare und Treffen.</h1>
+        <p class="lead">Kurze Formate mit Zeit für Fragen.</p>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <div class="grid gap-3"><div class="card flex flex-wrap items-center gap-5"><p class="w-20 font-mono text-accent-text">14. Jan</p><div class="min-w-0 flex-1"><span class="chip">Webinar</span><h2 class="h3 mt-2">Backups richtig testen</h2><p class="text-sm text-muted">45 Min. · online</p></div><a href="kontakt.html" class="btn-ghost">Anmelden</a></div><div class="card flex flex-wrap items-center gap-5"><p class="w-20 font-mono text-accent-text">11. Feb</p><div class="min-w-0 flex-1"><span class="chip">Workshop</span><h2 class="h3 mt-2">MFA im Team einführen</h2><p class="text-sm text-muted">3 Std. · vor Ort</p></div><a href="kontakt.html" class="btn-ghost">Anmelden</a></div><div class="card flex flex-wrap items-center gap-5"><p class="w-20 font-mono text-accent-text">11. Mär</p><div class="min-w-0 flex-1"><span class="chip">Webinar</span><h2 class="h3 mt-2">Cloud-Kosten verstehen</h2><p class="text-sm text-muted">45 Min. · online</p></div><a href="kontakt.html" class="btn-ghost">Anmelden</a></div></div>
+      </div>
+    </section>
+    @@include('cta.html')
+  </main>
+  @@include('footer.html')
+</body>
+</html>

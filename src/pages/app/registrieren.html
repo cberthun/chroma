@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('app-head.html', {"title": "Konto erstellen"})
+</head>
+<body data-page="auth">
+  <main class="relative grid min-h-screen place-items-center overflow-hidden px-4 py-10">
+    <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+    <div class="app-main relative w-full max-w-sm">
+      <a href="../index.html" class="flex justify-center" aria-label="{{site.name}} – zur Website">@@include('logo.html')</a>
+      <div class="panel mt-8 p-7!">
+        <h1 class="text-xl font-medium">Konto erstellen</h1>
+        <p class="mt-1 text-sm text-muted">14 Tage testen (Beispieltext).</p>
+        <form data-next="2fa.html" method="post" class="mt-6 space-y-4"><label class="block text-sm font-medium">Name<input class="field" type="text" value="" autocomplete="off"></label><label class="block text-sm font-medium">E-Mail<input class="field" type="email" value="" autocomplete="off"></label><label class="block text-sm font-medium">Passwort<input class="field" type="password" value="" autocomplete="off"></label><label class="flex gap-2 text-sm text-muted"><input type="checkbox" class="mt-1 accent-accent"><span>Ich habe die <a class="link" href="../datenschutz.html">Datenschutzerklärung</a> gelesen.</span></label><button class="btn-primary w-full">Registrieren</button></form><p class="mt-5 text-center text-sm text-muted"><a class="link" href="login.html">Ich habe schon ein Konto</a></p>
+      </div>
+      <p class="mt-5 text-center text-xs text-muted">Demo – reines Design. Bitte keine echten Zugangsdaten eingeben.</p>
+    </div>
+    <p data-toast-box role="status" hidden class="fixed bottom-6 left-1/2 -translate-x-1/2 rounded-full bg-ink px-5 py-3 text-sm text-bg"></p>
+  </main>
+</body>
+</html>

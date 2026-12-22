@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Seite nicht gefunden – {{site.name}}", "description": "Diese Adresse gibt es nicht oder nicht mehr."})
+</head>
+<body data-page="other">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-32 text-center">
+        <p class="eyebrow">Fehler 404</p>
+        <h1 class="mt-5 text-4xl font-medium tracking-tight sm:text-6xl">Seite nicht gefunden</h1>
+        <p class="mx-auto mt-5 max-w-md text-muted">Diese Adresse gibt es nicht oder nicht mehr.</p>
+        <a href="index.html" class="btn-primary mt-10">Zur Startseite</a>
+      </div>
+    </section>
+  </main>
+  @@include('footer.html')
+</body>
+</html>

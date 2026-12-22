@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Vielen Dank – {{site.name}}", "description": "Eure Nachricht ist angekommen. Diese Seite könnt ihr nach dem Formularversand anzeigen."})
+</head>
+<body data-page="other">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-32 text-center">
+        <p class="eyebrow">Geschafft</p>
+        <h1 class="mt-5 text-4xl font-medium tracking-tight sm:text-6xl">Vielen Dank</h1>
+        <p class="mx-auto mt-5 max-w-md text-muted">Eure Nachricht ist angekommen. Diese Seite könnt ihr nach dem Formularversand anzeigen.</p>
+        <a href="index.html" class="btn-primary mt-10">Zur Startseite</a>
+      </div>
+    </section>
+  </main>
+  @@include('footer.html')
+</body>
+</html>

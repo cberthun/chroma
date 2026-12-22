@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Formulare – Komponenten – {{site.name}}", "description": "Eingaben, Auswahl, Dateien, Bewertung und Assistent."})
+</head>
+<body data-page="ressourcen">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><a class="hover:text-ink" href="komponenten.html">Komponenten</a><span aria-hidden="true">/</span><span aria-current="page">Formulare</span></nav>
+        <p class="eyebrow mt-10">UI-Bibliothek</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Formulare</h1>
+        <p class="lead">Eingaben, Auswahl, Dateien, Bewertung und Assistent.</p>
+        <div class="mt-8"><nav class="tabs" aria-label="Bibliothek"><a class="tab" href="komponenten.html">Grundlagen</a><a class="tab " href="komponenten-navigation.html">Navigation</a><a class="tab bg-ink text-bg!" href="komponenten-formulare.html" aria-current="page">Formulare</a><a class="tab " href="komponenten-daten.html">Daten</a><a class="tab " href="komponenten-feedback.html">Feedback &amp; Overlays</a><a class="tab " href="komponenten-marketing.html">Marketing</a></nav></div>
+      </div>
+    </section>
+    <div class="wrap py-10">
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c0">
+        <h2 id="c0" class="h3 scroll-mt-28">Passwortfeld mit Stärke</h2>
+        <p class="mt-1 text-sm text-muted">Reine Anzeige, bitte kein echtes Passwort eingeben.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><div data-password class="max-w-sm"><label class="text-sm font-medium" for="pw">Beispielpasswort</label><div class="flex items-end gap-2"><input id="pw" type="password" class="field" autocomplete="off"><button type="button" class="btn-ghost">Anzeigen</button></div><progress class="mt-3 h-2 w-full accent-accent" max="4" value="0"></progress><p class="text-xs text-muted">Stärke: <span data-strength>–</span></p></div></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code0">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code0">&lt;div data-password class="max-w-sm"&gt;
+  &lt;label class="text-sm font-medium" for="pw"&gt;Beispielpasswort&lt;/label&gt;
+  &lt;div class="flex items-end gap-2"&gt;
+    &lt;input id="pw" type="password" class="field" autocomplete="off"&gt;
+    &lt;button type="button" class="btn-ghost"&gt;Anzeigen&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;progress class="mt-3 h-2 w-full accent-accent" max="4" value="0"&gt;
+  &lt;/progress&gt;
+  &lt;p class="text-xs text-muted"&gt;Stärke: &lt;span data-strength&gt;–&lt;/span&gt;
+&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c1">
+        <h2 id="c1" class="h3 scroll-mt-28">Suchfeld mit Vorschlägen</h2>
+        <p class="mt-1 text-sm text-muted">Native datalist, ohne JavaScript.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><label class="block max-w-sm text-sm font-medium">Kunde<input class="field" list="kunden-liste" placeholder="Tippen …"><datalist id="kunden-liste"><option value="Nordwerk"></option><option value="Feldmark"></option><option value="Quantia"></option></datalist></label></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code1">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code1">&lt;label class="block max-w-sm text-sm font-medium"&gt;Kunde&lt;input class="field" list="kunden-liste" placeholder="Tippen …"&gt;
+  &lt;datalist id="kunden-liste"&gt;
+    &lt;option value="Nordwerk"&gt;
+    &lt;/option&gt;
+    &lt;option value="Feldmark"&gt;
+    &lt;/option&gt;
+    &lt;option value="Quantia"&gt;
+    &lt;/option&gt;
+  &lt;/datalist&gt;
+&lt;/label&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c2">
+        <h2 id="c2" class="h3 scroll-mt-28">Schlagworte</h2>
+        <p class="mt-1 text-sm text-muted">Mit Enter hinzufügen, per Klick entfernen.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><div data-tags class="flex max-w-lg flex-wrap items-center gap-2 rounded-xl border border-line bg-surface p-2"><button type="button" data-tag class="chip">netzwerk ✕</button><button type="button" data-tag class="chip">vpn ✕</button><input class="min-w-32 flex-1 bg-transparent px-2 text-sm outline-none" placeholder="Schlagwort …" aria-label="Neues Schlagwort"></div></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code2">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code2">&lt;div data-tags class="flex max-w-lg flex-wrap items-center gap-2 rounded-xl border border-line bg-surface p-2"&gt;
+  &lt;button type="button" data-tag class="chip"&gt;netzwerk ✕&lt;/button&gt;
+  &lt;button type="button" data-tag class="chip"&gt;vpn ✕&lt;/button&gt;
+  &lt;input class="min-w-32 flex-1 bg-transparent px-2 text-sm outline-none" placeholder="Schlagwort …" aria-label="Neues Schlagwort"&gt;
+&lt;/div&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c3">
+        <h2 id="c3" class="h3 scroll-mt-28">Dateiablage</h2>
+        <p class="mt-1 text-sm text-muted">Ziehen oder auswählen. Es wird nichts hochgeladen.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><div><label data-dropzone class="block cursor-pointer rounded-2xl border-2 border-dashed border-line p-10 text-center text-sm text-muted">Dateien hierher ziehen oder <span class="link">auswählen</span><input type="file" multiple class="sr-only"></label><ul data-files class="mt-3 space-y-1 text-sm"></ul></div></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code3">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code3">&lt;div&gt;
+  &lt;label data-dropzone class="block cursor-pointer rounded-2xl border-2 border-dashed border-line p-10 text-center text-sm text-muted"&gt;Dateien hierher ziehen oder &lt;span class="link"&gt;auswählen&lt;/span&gt;
+  &lt;input type="file" multiple class="sr-only"&gt;
+&lt;/label&gt;
+&lt;ul data-files class="mt-3 space-y-1 text-sm"&gt;
+&lt;/ul&gt;
+&lt;/div&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c4">
+        <h2 id="c4" class="h3 scroll-mt-28">Sternebewertung</h2>
+        <p class="mt-1 text-sm text-muted">Anklickbar.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><div data-rating class="flex gap-1 text-3xl" role="group" aria-label="Bewertung"><button type="button" class="text-ink/20" aria-label="1 Sterne" aria-pressed="false">★</button><button type="button" class="text-ink/20" aria-label="2 Sterne" aria-pressed="false">★</button><button type="button" class="text-ink/20" aria-label="3 Sterne" aria-pressed="false">★</button><button type="button" class="text-ink/20" aria-label="4 Sterne" aria-pressed="false">★</button><button type="button" class="text-ink/20" aria-label="5 Sterne" aria-pressed="false">★</button></div></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code4">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code4">&lt;div data-rating class="flex gap-1 text-3xl" role="group" aria-label="Bewertung"&gt;
+  &lt;button type="button" class="text-ink/20" aria-label="1 Sterne" aria-pressed="false"&gt;★&lt;/button&gt;
+  &lt;button type="button" class="text-ink/20" aria-label="2 Sterne" aria-pressed="false"&gt;★&lt;/button&gt;
+  &lt;button type="button" class="text-ink/20" aria-label="3 Sterne" aria-pressed="false"&gt;★&lt;/button&gt;
+  &lt;button type="button" class="text-ink/20" aria-label="4 Sterne" aria-pressed="false"&gt;★&lt;/button&gt;
+  &lt;button type="button" class="text-ink/20" aria-label="5 Sterne" aria-pressed="false"&gt;★&lt;/button&gt;
+&lt;/div&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c5">
+        <h2 id="c5" class="h3 scroll-mt-28">Textfeld mit Zähler</h2>
+        <p class="mt-1 text-sm text-muted">Begrenzte Länge.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><div data-counter class="max-w-lg"><label class="text-sm font-medium">Kurzbeschreibung<textarea class="field" rows="3" maxlength="160"></textarea></label><output class="text-xs text-muted">0 / 160</output></div></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code5">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code5">&lt;div data-counter class="max-w-lg"&gt;
+  &lt;label class="text-sm font-medium"&gt;Kurzbeschreibung&lt;textarea class="field" rows="3" maxlength="160"&gt;
+  &lt;/textarea&gt;
+&lt;/label&gt;
+&lt;output class="text-xs text-muted"&gt;0 / 160&lt;/output&gt;
+&lt;/div&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c6">
+        <h2 id="c6" class="h3 scroll-mt-28">Auswahlkarten</h2>
+        <p class="mt-1 text-sm text-muted">Optionsfelder als Karten.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><fieldset class="grid gap-3 sm:grid-cols-3"><legend class="sr-only">Paket</legend><label class="card cursor-pointer has-checked:border-accent has-checked:ring-1 has-checked:ring-accent"><input type="radio" name="plan" class="accent-accent"><span class="ml-2 font-medium">Basis</span></label><label class="card cursor-pointer has-checked:border-accent has-checked:ring-1 has-checked:ring-accent"><input type="radio" name="plan" class="accent-accent" checked><span class="ml-2 font-medium">Wachstum</span></label><label class="card cursor-pointer has-checked:border-accent has-checked:ring-1 has-checked:ring-accent"><input type="radio" name="plan" class="accent-accent"><span class="ml-2 font-medium">Individuell</span></label></fieldset></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code6">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code6">&lt;fieldset class="grid gap-3 sm:grid-cols-3"&gt;
+  &lt;legend class="sr-only"&gt;Paket&lt;/legend&gt;
+  &lt;label class="card cursor-pointer has-checked:border-accent has-checked:ring-1 has-checked:ring-accent"&gt;
+    &lt;input type="radio" name="plan" class="accent-accent"&gt;
+    &lt;span class="ml-2 font-medium"&gt;Basis&lt;/span&gt;
+  &lt;/label&gt;
+  &lt;label class="card cursor-pointer has-checked:border-accent has-checked:ring-1 has-checked:ring-accent"&gt;
+    &lt;input type="radio" name="plan" class="accent-accent" checked&gt;
+    &lt;span class="ml-2 font-medium"&gt;Wachstum&lt;/span&gt;
+  &lt;/label&gt;
+  &lt;label class="card cursor-pointer has-checked:border-accent has-checked:ring-1 has-checked:ring-accent"&gt;
+    &lt;input type="radio" name="plan" class="accent-accent"&gt;
+    &lt;span class="ml-2 font-medium"&gt;Individuell&lt;/span&gt;
+  &lt;/label&gt;
+&lt;/fieldset&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c7">
+        <h2 id="c7" class="h3 scroll-mt-28">Eingabe mit Zusatz</h2>
+        <p class="mt-1 text-sm text-muted">Präfix, Suffix und Fehlermeldung.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><div class="grid gap-5 sm:grid-cols-2"><label class="text-sm font-medium">Domain<span class="mt-2 flex overflow-hidden rounded-xl border border-line"><span class="bg-ink/5 px-3 py-3 text-muted">https://</span><input class="min-w-0 flex-1 bg-bg px-3 outline-none" value="example.com"></span></label><label class="text-sm font-medium">E-Mail<input class="field border-red-500!" value="name@" aria-invalid="true" aria-describedby="err"><span id="err" class="mt-1 block text-xs text-red-600 dark:text-red-400">✕ Bitte eine vollständige Adresse eingeben.</span></label></div></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code7">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code7">&lt;div class="grid gap-5 sm:grid-cols-2"&gt;
+  &lt;label class="text-sm font-medium"&gt;Domain&lt;span class="mt-2 flex overflow-hidden rounded-xl border border-line"&gt;
+    &lt;span class="bg-ink/5 px-3 py-3 text-muted"&gt;https://&lt;/span&gt;
+    &lt;input class="min-w-0 flex-1 bg-bg px-3 outline-none" value="example.com"&gt;
+  &lt;/span&gt;
+&lt;/label&gt;
+&lt;label class="text-sm font-medium"&gt;E-Mail&lt;input class="field border-red-500!" value="name@" aria-invalid="true" aria-describedby="err"&gt;
+  &lt;span id="err" class="mt-1 block text-xs text-red-600 dark:text-red-400"&gt;✕ Bitte eine vollständige Adresse eingeben.&lt;/span&gt;
+&lt;/label&gt;
+&lt;/div&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c8">
+        <h2 id="c8" class="h3 scroll-mt-28">Datum, Zeit und Farbe</h2>
+        <p class="mt-1 text-sm text-muted">Native Steuerelemente.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><div class="grid gap-5 sm:grid-cols-3"><label class="text-sm font-medium">Datum<input type="date" class="field"></label><label class="text-sm font-medium">Zeit<input type="time" class="field"></label><label class="text-sm font-medium">Farbe<input type="color" class="field h-12" value="#6d4aff"></label></div></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code8">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code8">&lt;div class="grid gap-5 sm:grid-cols-3"&gt;
+  &lt;label class="text-sm font-medium"&gt;Datum&lt;input type="date" class="field"&gt;
+  &lt;/label&gt;
+  &lt;label class="text-sm font-medium"&gt;Zeit&lt;input type="time" class="field"&gt;
+  &lt;/label&gt;
+  &lt;label class="text-sm font-medium"&gt;Farbe&lt;input type="color" class="field h-12" value="#6d4aff"&gt;
+  &lt;/label&gt;
+&lt;/div&gt;</code></pre>
+        </details>
+      </section>
+      <section class="border-t border-line py-10 first:border-0" aria-labelledby="c9">
+        <h2 id="c9" class="h3 scroll-mt-28">Assistent</h2>
+        <p class="mt-1 text-sm text-muted">Schritt für Schritt.</p>
+        <div class="mt-5 min-w-0 rounded-2xl border border-line bg-bg p-5 sm:p-8"><div data-stepper class="max-w-lg"><div class="flex gap-2"><span data-step-mark class="h-1.5 flex-1 rounded-full bg-ink/10"></span><span data-step-mark class="h-1.5 flex-1 rounded-full bg-ink/10"></span><span data-step-mark class="h-1.5 flex-1 rounded-full bg-ink/10"></span></div><div data-step class="mt-5"><label class="text-sm font-medium">Firmenname<input class="field"></label></div><div data-step class="mt-5" hidden><label class="text-sm font-medium">Teamgröße<select class="field"><option>1–10</option><option>11–50</option><option>über 50</option></select></label></div><div data-step class="mt-5" hidden><p class="alert alert-success">Alles ausgefüllt. In der Vorlage wird nichts gesendet.</p></div><div class="mt-5 flex justify-between"><button type="button" data-back class="btn-ghost">Zurück</button><button type="button" data-forward class="btn-primary">Weiter</button></div></div></div>
+        <details class="mt-3">
+          <summary class="link cursor-pointer">Code anzeigen</summary>
+          <div class="mt-3 flex justify-end"><button type="button" class="link" data-copy="code9">Kopieren</button></div>
+          <pre class="code mt-2 max-h-80" tabindex="0"><code id="code9">&lt;div data-stepper class="max-w-lg"&gt;
+  &lt;div class="flex gap-2"&gt;
+    &lt;span data-step-mark class="h-1.5 flex-1 rounded-full bg-ink/10"&gt;
+    &lt;/span&gt;
+    &lt;span data-step-mark class="h-1.5 flex-1 rounded-full bg-ink/10"&gt;
+    &lt;/span&gt;
+    &lt;span data-step-mark class="h-1.5 flex-1 rounded-full bg-ink/10"&gt;
+    &lt;/span&gt;
+  &lt;/div&gt;
+  &lt;div data-step class="mt-5"&gt;
+    &lt;label class="text-sm font-medium"&gt;Firmenname&lt;input class="field"&gt;
+    &lt;/label&gt;
+  &lt;/div&gt;
+  &lt;div data-step class="mt-5" hidden&gt;
+    &lt;label class="text-sm font-medium"&gt;Teamgröße&lt;select class="field"&gt;
+      &lt;option&gt;1–10&lt;/option&gt;
+      &lt;option&gt;11–50&lt;/option&gt;
+      &lt;option&gt;über 50&lt;/option&gt;
+    &lt;/select&gt;
+  &lt;/label&gt;
+&lt;/div&gt;
+&lt;div data-step class="mt-5" hidden&gt;
+  &lt;p class="alert alert-success"&gt;Alles ausgefüllt. In der Vorlage wird nichts gesendet.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="mt-5 flex justify-between"&gt;
+  &lt;button type="button" data-back class="btn-ghost"&gt;Zurück&lt;/button&gt;
+  &lt;button type="button" data-forward class="btn-primary"&gt;Weiter&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+        </details>
+      </section>
+    </div>
+    <p data-toast-box role="status" hidden class="fixed bottom-6 left-1/2 z-50 -translate-x-1/2 rounded-full bg-ink px-5 py-3 text-sm text-bg shadow-xl"></p>
+  </main>
+  @@include('footer.html')
+</body>
+</html>

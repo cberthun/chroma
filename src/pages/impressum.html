@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Impressum – {{site.name}}", "description": "Impressum"})
+</head>
+<body data-page="other">
+  @@include('header.html')
+  <main id="inhalt">
+    <article class="wrap prose-legal max-w-3xl py-20">
+      <h1 class="text-4xl font-medium tracking-tight">Impressum</h1>
+      <p class="alert alert-warning">Platzhalter: Vor der Veröffentlichung durch eigene, rechtlich geprüfte Angaben ersetzen.</p>
+      <h2>Angaben gemäß § 5 DDG</h2><p>{{site.legalName}}<br>{{site.street}}<br>{{site.zip}} {{site.city}}</p>
+      <h2>Vertreten durch</h2><p>Vorname Nachname</p>
+      <h2>Kontakt</h2><p>E-Mail: {{site.email}}<br>Telefon: {{site.phone}}</p>
+      <h2>Registereintrag</h2><p>Amtsgericht Musterstadt, HRB 00000</p>
+      <h2>Umsatzsteuer-ID</h2><p>DE000000000</p>
+    </article>
+  </main>
+  @@include('footer.html')
+</body>
+</html>

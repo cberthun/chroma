@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Checklisten – {{site.name}}", "description": "Praktische IT-Checklisten."})
+</head>
+<body data-page="ressourcen">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><span aria-current="page">Checklisten</span></nav>
+        <p class="eyebrow mt-10">Ressourcen</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Checklisten zum Abhaken.</h1>
+        <p class="lead">Direkt im Browser nutzen oder ausdrucken.</p>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="card"><h2 class="h3">Neuer Arbeitsplatz</h2><ul class="mt-5 space-y-3 text-sm"><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Konto angelegt</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">MFA eingerichtet</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Gerät verschlüsselt</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Rechte nach Rolle vergeben</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Einweisung erledigt</label></li></ul></article>
+          <article class="card"><h2 class="h3">Austritt</h2><ul class="mt-5 space-y-3 text-sm"><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Konten gesperrt</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Sitzungen beendet</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Geräte zurückgegeben</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Daten übergeben</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Lizenzen freigegeben</label></li></ul></article>
+          <article class="card"><h2 class="h3">Backup-Prüfung</h2><ul class="mt-5 space-y-3 text-sm"><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Letzter Lauf erfolgreich</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Kopie außer Haus</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Unveränderliche Kopie</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Wiederherstellung getestet</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Ergebnis dokumentiert</label></li></ul></article>
+          <article class="card"><h2 class="h3">Server-Härtung</h2><ul class="mt-5 space-y-3 text-sm"><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Updates aktiv</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Unnötige Dienste aus</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Nur nötige Ports offen</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Protokolle zentral</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Adminzugang geschützt</label></li></ul></article>
+          <article class="card"><h2 class="h3">Notfallplan</h2><ul class="mt-5 space-y-3 text-sm"><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Ansprechpartner benannt</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Kontaktliste offline</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Meldewege geklärt</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Prioritäten festgelegt</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Übung terminiert</label></li></ul></article>
+          <article class="card"><h2 class="h3">Website-Start</h2><ul class="mt-5 space-y-3 text-sm"><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">HTTPS aktiv</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Impressum geprüft</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Datenschutz geprüft</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">Formulare getestet</label></li><li><label class="flex gap-3 has-checked:text-muted has-checked:line-through"><input type="checkbox" class="mt-0.5 accent-accent">404-Seite vorhanden</label></li></ul></article>
+        </div>
+      </div>
+    </section>
+    @@include('cta.html')
+  </main>
+  @@include('footer.html')
+</body>
+</html>

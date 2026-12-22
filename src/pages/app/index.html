@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('app-head.html', {"title": "Übersicht"})
+</head>
+<body data-page="index">
+  @@include('app-sidebar.html')
+  <div class="min-w-0 lg:pl-64">
+    @@include('app-topbar.html')
+    <main id="inhalt" class="app-main mx-auto w-full max-w-7xl space-y-5 p-4 sm:p-6">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div><h1 class="text-2xl font-medium tracking-tight">Übersicht</h1><p class="mt-1 text-sm text-muted">Guten Morgen, Alex. Hier ist der Stand von heute.</p></div>
+        <div class="flex flex-wrap gap-2"><button type="button" class="btn-ghost" data-toast="Export ist in der Demo nicht aktiv">Exportieren</button><a class="btn-primary" href="tickets.html">Neues Ticket</a></div>
+      </div>
+      <div class="alert alert-warning"><p><strong class="font-medium">srv-db-02:</strong> Speicher zu 91 % belegt. <a class="link" href="monitoring.html">Zum Monitoring</a></p><button type="button" data-dismiss aria-label="Schließen">✕</button></div>
+      <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
+      <article class="panel"><p class="text-sm text-muted">Offene Tickets</p><p class="mt-1 flex items-baseline gap-2"><span class="text-3xl font-medium tracking-tight" data-count>12</span><span class="text-xs text-emerald-600 dark:text-emerald-400">−3 zur Vorwoche</span></p><svg class="mt-3 h-8 w-full" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><polyline class="line-series" pathLength="1" fill="none" stroke="var(--series-1)" stroke-width="2" vector-effect="non-scaling-stroke" points="0,10 16.666666666666664,8 33.33333333333333,12 50,11 66.66666666666666,16 83.33333333333334,14 100,19"/></svg></article>
+      <article class="panel"><p class="text-sm text-muted">Ø Lösungszeit (Std.)</p><p class="mt-1 flex items-baseline gap-2"><span class="text-3xl font-medium tracking-tight" data-count>3,4</span><span class="text-xs text-emerald-600 dark:text-emerald-400">−0,6</span></p><svg class="mt-3 h-8 w-full" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><polyline class="line-series" pathLength="1" fill="none" stroke="var(--series-1)" stroke-width="2" vector-effect="non-scaling-stroke" points="0,6 16.666666666666664,9 33.33333333333333,8 50,13 66.66666666666666,14 83.33333333333334,16 100,18"/></svg></article>
+      <article class="panel"><p class="text-sm text-muted">Verfügbarkeit (%)</p><p class="mt-1 flex items-baseline gap-2"><span class="text-3xl font-medium tracking-tight" data-count>99,98</span><span class="text-xs text-emerald-600 dark:text-emerald-400">+0,02</span></p><svg class="mt-3 h-8 w-full" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><polyline class="line-series" pathLength="1" fill="none" stroke="var(--series-1)" stroke-width="2" vector-effect="non-scaling-stroke" points="0,14 16.666666666666664,13 33.33333333333333,13 50,20 66.66666666666666,10 83.33333333333334,8 100,7"/></svg></article>
+      <article class="panel"><p class="text-sm text-muted">Kritische Alarme</p><p class="mt-1 flex items-baseline gap-2"><span class="text-3xl font-medium tracking-tight" data-count>2</span><span class="text-xs text-red-600 dark:text-red-400">+1</span></p><svg class="mt-3 h-8 w-full" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><polyline class="line-series" pathLength="1" fill="none" stroke="var(--series-1)" stroke-width="2" vector-effect="non-scaling-stroke" points="0,24 16.666666666666664,24 33.33333333333333,20 50,24 66.66666666666666,18 83.33333333333334,20 100,12"/></svg></article>
+      </div>
+      <div class="grid grid-cols-1 gap-5 lg:grid-cols-3">
+      <section class="panel lg:col-span-2">
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-2"><h2 class="panel-title">Tickets der letzten 14 Tage</h2><ul class="flex gap-4 text-xs text-muted"><li class="flex items-center gap-1.5"><i class="h-0.5 w-4" style="background:var(--series-1)"></i>Neu</li><li class="flex items-center gap-1.5"><i class="h-0.5 w-4" style="background:var(--series-2)"></i>Gelöst</li></ul></div>
+        <div class="flex gap-2">
+          <div class="flex h-56 flex-col justify-between text-right text-[0.65rem] tabular-nums text-muted" aria-hidden="true"><span>20</span><span>15</span><span>10</span><span>5</span><span>0</span></div>
+          <div class="min-w-0 flex-1">
+            <div class="relative h-56" data-chart='[["9. Dez",8,6],["10. Dez",11,9],["11. Dez",9,12],["12. Dez",14,10],["13. Dez",12,13],["14. Dez",5,6],["15. Dez",4,3],["16. Dez",13,9],["17. Dez",16,14],["18. Dez",12,15],["19. Dez",15,13],["20. Dez",10,14],["21. Dez",7,5],["22. Dez",9,11]]' tabindex="0" role="img" aria-label="Neue und gelöste Tickets vom 9. bis 22. Dezember. Werte stehen in der Tabelle darunter.">
+              <svg class="size-full overflow-visible" viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0 0H1000M0 50H1000M0 100H1000M0 150H1000M0 200H1000" stroke="var(--line)" fill="none" vector-effect="non-scaling-stroke"/>
+                <polyline class="line-series" pathLength="1" fill="none" stroke="var(--series-1)" stroke-width="2" stroke-linejoin="round" vector-effect="non-scaling-stroke" points="0,120 76.92307692307693,90 153.84615384615387,110 230.76923076923077,60 307.69230769230774,80 384.61538461538464,150 461.53846153846155,160 538.4615384615385,70 615.3846153846155,40 692.3076923076923,80 769.2307692307693,50 846.1538461538462,100 923.0769230769231,130 1000,110"/>
+                <polyline class="line-series" pathLength="1" fill="none" stroke="var(--series-2)" stroke-width="2" stroke-linejoin="round" vector-effect="non-scaling-stroke" points="0,140 76.92307692307693,110 153.84615384615387,80 230.76923076923077,100 307.69230769230774,70 384.61538461538464,140 461.53846153846155,170 538.4615384615385,110 615.3846153846155,60 692.3076923076923,50 769.2307692307693,70 846.1538461538462,60 923.0769230769231,150 1000,90"/>
+              </svg>
+              <i data-cross hidden class="pointer-events-none absolute inset-y-0 w-px bg-muted"></i>
+              <div data-tip hidden class="pointer-events-none absolute top-0 whitespace-nowrap rounded-lg border border-line bg-surface px-3 py-2 text-xs shadow-lg"></div>
+            </div>
+            <div class="mt-2 flex justify-between text-[0.65rem] text-muted" aria-hidden="true"><span>9. Dez</span><span>15. Dez</span><span>22. Dez</span></div>
+          </div>
+        </div>
+        <details class="mt-3 text-sm"><summary class="link cursor-pointer">Als Tabelle anzeigen</summary><div class="table-wrap mt-3"><table class="table">
+          <thead><tr><th scope="col">Tag</th><th scope="col">Neu</th><th scope="col">Gelöst</th></tr></thead>
+          <tbody>
+            <tr><td>9. Dez</td><td>8</td><td>6</td></tr>
+            <tr><td>10. Dez</td><td>11</td><td>9</td></tr>
+            <tr><td>11. Dez</td><td>9</td><td>12</td></tr>
+            <tr><td>12. Dez</td><td>14</td><td>10</td></tr>
+            <tr><td>13. Dez</td><td>12</td><td>13</td></tr>
+            <tr><td>14. Dez</td><td>5</td><td>6</td></tr>
+            <tr><td>15. Dez</td><td>4</td><td>3</td></tr>
+            <tr><td>16. Dez</td><td>13</td><td>9</td></tr>
+            <tr><td>17. Dez</td><td>16</td><td>14</td></tr>
+            <tr><td>18. Dez</td><td>12</td><td>15</td></tr>
+            <tr><td>19. Dez</td><td>15</td><td>13</td></tr>
+            <tr><td>20. Dez</td><td>10</td><td>14</td></tr>
+            <tr><td>21. Dez</td><td>7</td><td>5</td></tr>
+            <tr><td>22. Dez</td><td>9</td><td>11</td></tr>
+          </tbody>
+        </table></div></details>
+      </section>
+      <section class="panel ">
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-2"><h2 class="panel-title">Tickets nach Kategorie</h2></div>
+        <ul class="space-y-4"><li title="Zugänge &amp; Konten: 34 Tickets"><p class="mb-1 flex justify-between text-sm"><span>Zugänge &amp; Konten</span><span class="tabular-nums text-muted">34</span></p><div class="hbar"><i style="width:100%"></i></div></li><li title="Hardware: 27 Tickets"><p class="mb-1 flex justify-between text-sm"><span>Hardware</span><span class="tabular-nums text-muted">27</span></p><div class="hbar"><i style="width:79.41176470588235%"></i></div></li><li title="Netzwerk: 18 Tickets"><p class="mb-1 flex justify-between text-sm"><span>Netzwerk</span><span class="tabular-nums text-muted">18</span></p><div class="hbar"><i style="width:52.94117647058824%"></i></div></li><li title="Software: 14 Tickets"><p class="mb-1 flex justify-between text-sm"><span>Software</span><span class="tabular-nums text-muted">14</span></p><div class="hbar"><i style="width:41.17647058823529%"></i></div></li><li title="Sonstiges: 7 Tickets"><p class="mb-1 flex justify-between text-sm"><span>Sonstiges</span><span class="tabular-nums text-muted">7</span></p><div class="hbar"><i style="width:20.588235294117645%"></i></div></li></ul>
+      </section>
+      </div>
+      <div class="grid grid-cols-1 gap-5 lg:grid-cols-3">
+      <section class="panel lg:col-span-2">
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-2"><h2 class="panel-title">Neueste Tickets</h2><a class="link" href="tickets.html">Alle →</a></div>
+        <div class="table-wrap "><table class="table min-w-0!">
+          <thead><tr><th scope="col">Nr.</th><th scope="col">Betreff</th><th scope="col">Status</th></tr></thead>
+          <tbody>
+            <tr><td>#1044</td><td><a class="font-medium text-ink hover:text-accent-text" href="ticket.html">Mailserver prüfen</a></td><td><span class="badge badge-danger">✕ Offen</span></td></tr>
+            <tr><td>#1043</td><td><a class="font-medium text-ink hover:text-accent-text" href="ticket.html">Drucker nicht erreichbar</a></td><td><span class="badge badge-warning">! In Arbeit</span></td></tr>
+            <tr><td>#1042</td><td><a class="font-medium text-ink hover:text-accent-text" href="ticket.html">VPN-Zugang einrichten</a></td><td><span class="badge badge-success">✓ Gelöst</span></td></tr>
+            <tr><td>#1041</td><td><a class="font-medium text-ink hover:text-accent-text" href="ticket.html">Neues Notebook bereitstellen</a></td><td><span class="badge badge-warning">! In Arbeit</span></td></tr>
+          </tbody>
+        </table></div>
+      </section>
+      <section class="panel ">
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-2"><h2 class="panel-title">Aktivität</h2></div>
+        <ul class="divide-y divide-line"><li class="flex gap-3 py-3 text-sm"><span class="avatar size-8!" style="background:#1f63e0" aria-hidden="true">JB</span><p class="min-w-0 flex-1">Jona hat #1044 übernommen<span class="block text-xs text-muted">vor 4 Min.</span></p></li><li class="flex gap-3 py-3 text-sm"><span class="avatar size-8!" style="background:#0c7a70" aria-hidden="true">KV</span><p class="min-w-0 flex-1">Kim hat ein Gerät inventarisiert<span class="block text-xs text-muted">vor 32 Min.</span></p></li><li class="flex gap-3 py-3 text-sm"><span class="avatar size-8!" style="background:#c4401f" aria-hidden="true">SB</span><p class="min-w-0 flex-1">Sam hat eine Rolle geändert<span class="block text-xs text-muted">vor 2 Std.</span></p></li></ul>
+      </section>
+      </div>
+      <p class="pt-4 text-center text-xs text-muted">Demo – reines Design. Alle Daten sind erfunden, nichts wird gespeichert.</p>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "IT-Glossar – {{site.name}}", "description": "Fachbegriffe verständlich erklärt."})
+</head>
+<body data-page="ressourcen">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><span aria-current="page">Glossar</span></nav>
+        <p class="eyebrow mt-10">Ressourcen</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">IT-Begriffe in Klartext.</h1>
+        <p class="lead">Sucht nach einem Begriff.</p>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <div data-filterable>
+          <label><span class="sr-only">Begriff suchen</span><input data-search type="search" class="field mt-0 max-w-md" placeholder="Begriff suchen …"></label>
+          <dl class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <div data-item="term" class="card"><dt class="h3">API</dt><dd class="mt-2 text-sm text-muted">Schnittstelle, über die Programme miteinander sprechen.</dd></div>
+            <div data-item="term" class="card"><dt class="h3">Backup</dt><dd class="mt-2 text-sm text-muted">Kopie von Daten zur Wiederherstellung.</dd></div>
+            <div data-item="term" class="card"><dt class="h3">CI/CD</dt><dd class="mt-2 text-sm text-muted">Änderungen automatisch testen und ausliefern.</dd></div>
+            <div data-item="term" class="card"><dt class="h3">Cloud</dt><dd class="mt-2 text-sm text-muted">Rechenleistung und Speicher als Dienst.</dd></div>
+            <div data-item="term" class="card"><dt class="h3">Container</dt><dd class="mt-2 text-sm text-muted">Anwendung samt Abhängigkeiten in einer isolierten Einheit.</dd></div>
+            <div data-item="term" class="card"><dt class="h3">DNS</dt><dd class="mt-2 text-sm text-muted">Übersetzt Namen in IP-Adressen.</dd></div>
+            <div data-item="term" class="card"><dt class="h3">EDR</dt><dd class="mt-2 text-sm text-muted">Erkennt und untersucht Angriffe auf Endgeräten.</dd></div>
+            <div data-item="term" class="card"><dt class="h3">Firewall</dt><dd class="mt-2 text-sm text-muted">Regelt, welcher Netzwerkverkehr erlaubt ist.</dd></div>
+            <div data-item="term" class="card"><dt class="h3">IaC</dt><dd class="mt-2 text-sm text-muted">Infrastruktur wird als Code beschrieben.</dd></div>
+            <div data-item="term" class="card"><dt class="h3">Incident</dt><dd class="mt-2 text-sm text-muted">Ungeplante Störung eines Dienstes.</dd></div>
+            <div data-item="term" class="card"><dt class="h3">Kubernetes</dt><dd class="mt-2 text-sm text-muted">Verwaltet viele Container.</dd></div>
+            <div data-item="term" class="card"><dt class="h3">MDM</dt><dd class="mt-2 text-sm text-muted">Zentrale Verwaltung von Mobilgeräten.</dd></div>
+            <div data-item="term" class="card"><dt class="h3">MFA</dt><dd class="mt-2 text-sm text-muted">Anmeldung mit mindestens zwei Faktoren.</dd></div>
+            <div data-item="term" class="card"><dt class="h3">Passkey</dt><dd class="mt-2 text-sm text-muted">Passwortlose Anmeldung mit Schlüsselpaar.</dd></div>
+            <div data-item="term" class="card"><dt class="h3">Patch</dt><dd class="mt-2 text-sm text-muted">Korrektur für Software.</dd></div>
+            <div data-item="term" class="card"><dt class="h3">RPO</dt><dd class="mt-2 text-sm text-muted">Maximal tolerierter Datenverlust, als Zeitraum.</dd></div>
+            <div data-item="term" class="card"><dt class="h3">RTO</dt><dd class="mt-2 text-sm text-muted">Maximal tolerierte Ausfallzeit.</dd></div>
+            <div data-item="term" class="card"><dt class="h3">SIEM</dt><dd class="mt-2 text-sm text-muted">Sammelt und bewertet Sicherheitsereignisse.</dd></div>
+            <div data-item="term" class="card"><dt class="h3">SLA</dt><dd class="mt-2 text-sm text-muted">Vereinbarung über Leistung und Reaktionszeit.</dd></div>
+            <div data-item="term" class="card"><dt class="h3">SSO</dt><dd class="mt-2 text-sm text-muted">Einmal anmelden, mehrere Dienste nutzen.</dd></div>
+            <div data-item="term" class="card"><dt class="h3">VPN</dt><dd class="mt-2 text-sm text-muted">Verschlüsselter Tunnel in ein Netz.</dd></div>
+          </dl>
+          <p data-empty hidden class="mt-6 rounded-2xl border border-dashed border-line p-10 text-center text-muted">Kein Begriff gefunden.</p>
+        </div>
+      </div>
+    </section>
+    @@include('cta.html')
+  </main>
+  @@include('footer.html')
+</body>
+</html>

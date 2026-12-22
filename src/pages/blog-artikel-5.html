@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Infrastructure as Code für kleine Teams – {{site.name}}", "description": "So wenig wie nötig, so sauber wie möglich."})
+</head>
+<body data-page="blog">
+  @@include('header.html')
+  <main id="inhalt">
+    <div class="spectrum fixed left-0 top-0 z-50 h-1" data-progress style="width:0"></div>
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><a class="hover:text-ink" href="blog.html">Blog</a><span aria-hidden="true">/</span><span aria-current="page">Cloud</span></nav>
+        <p class="eyebrow mt-10">Cloud · Praxis</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Infrastructure as Code für kleine Teams</h1>
+        <p class="lead">So wenig wie nötig, so sauber wie möglich.</p>
+        <p class="mt-8 flex items-center gap-3 text-sm"><span class="avatar" style="background:#1f63e0" aria-hidden="true">TB</span><span><strong class="block font-medium">Toni Beispiel</strong><span class="text-muted">Beispielautor:in</span></span></p>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <div class="grid grid-cols-1 gap-12 lg:grid-cols-[14rem_minmax(0,1fr)]">
+          <nav class="h-fit text-sm lg:sticky lg:top-24" aria-label="Inhalt"><p class="font-medium">Inhalt</p><ul class="footer-list"><li><a href="#a0">Warum überhaupt</a></li><li><a href="#a1">Klein anfangen</a></li><li><a href="#a2">Zustand schützen</a></li><li><a href="#a3">Regeln</a></li></ul></nav>
+          <article class="prose-article max-w-2xl">
+            <img src="assets/img/covers/cover-5.svg" alt="" width="800" height="450" class="rounded-2xl">
+            <h2 id="a0">Warum überhaupt</h2><p>Was als Code beschrieben ist, lässt sich prüfen, wiederholen und erklären.</p>
+            <h2 id="a1">Klein anfangen</h2><p>Beginnt mit einer neuen Umgebung statt alles Bestehende zu importieren.</p>
+            <h2 id="a2">Zustand schützen</h2><p>Zustandsdateien können vertrauliche Werte enthalten. Sie gehören verschlüsselt und mit Zugriffsschutz abgelegt.</p>
+            <h2 id="a3">Regeln</h2><ul><li>Änderungen nur per Review</li><li>Geheimnisse nie ins Repository</li><li>Module erst bei echter Wiederholung</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section border-t border-line">
+      <div class="wrap">
+        <p class="eyebrow">Weiterlesen</p>
+        <h2 class="h2">Ähnliche Artikel.</h2>
+        <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <a data-item="security" href="blog-artikel.html" class="overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-3.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><p class="flex items-center gap-3 text-xs text-muted"><span class="badge badge-accent">Sicherheit</span>6 Min. Lesezeit</p><h3 class="h3 mt-4">Backups, die im Ernstfall wirklich funktionieren</h3><p class="mt-2 text-sm text-muted">Warum ungetestete Sicherungen nur eine Hoffnung sind.</p></div>
+          </a>
+          <a data-item="cloud" href="blog-artikel-1.html" class="overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-1.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><p class="flex items-center gap-3 text-xs text-muted"><span class="badge badge-accent">Cloud</span>8 Min. Lesezeit</p><h3 class="h3 mt-4">Cloud-Kosten: fünf Stellen, an denen Geld versickert</h3><p class="mt-2 text-sm text-muted">Von vergessenen Testsystemen bis zu überdimensionierten Datenbanken.</p></div>
+          </a>
+          <a data-item="software" href="blog-artikel-2.html" class="overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-2.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><p class="flex items-center gap-3 text-xs text-muted"><span class="badge badge-accent">Software</span>5 Min. Lesezeit</p><h3 class="h3 mt-4">Bauen oder kaufen? Eine ehrliche Checkliste</h3><p class="mt-2 text-sm text-muted">Wann sich Individualsoftware lohnt – und wann nicht.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  @@include('footer.html')
+</body>
+</html>

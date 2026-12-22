@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Komponenten – {{site.name}}", "description": "Alle UI-Bausteine der Vorlage."})
+</head>
+<body data-page="ueber">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><span aria-current="page">Komponenten</span></nav>
+        <p class="eyebrow mt-10">UI-Bibliothek</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Alle Bausteine auf einen Blick.</h1>
+        <p class="lead">Kopiert, was ihr braucht. Alles reagiert auf Dunkelmodus und Akzentfarbe.</p>
+        <div class="mt-8 flex flex-wrap gap-2"><a class="btn-ghost" href="komponenten-navigation.html">Navigation</a><a class="btn-ghost" href="komponenten-formulare.html">Formulare</a><a class="btn-ghost" href="komponenten-daten.html">Daten</a><a class="btn-ghost" href="komponenten-feedback.html">Feedback</a><a class="btn-ghost" href="komponenten-marketing.html">Marketing</a></div>
+      </div>
+    </section>
+    <div class="wrap py-8">
+<div class="grid grid-cols-1 gap-6 border-t border-line py-12 lg:grid-cols-[12rem_minmax(0,1fr)]"><h2 class="h3">Buttons</h2><div><div class="flex flex-wrap items-center gap-3"><button type="button" class="btn-primary">Primär</button><button type="button" class="btn-ghost">Sekundär</button><button type="button" class="btn-primary opacity-50" disabled>Deaktiviert</button><a href="#inhalt" class="link">Textlink →</a><span class="tooltip"><button type="button" class="icon-btn" aria-describedby="tip">?</button><span role="tooltip" id="tip">Kurzer Hinweis</span></span></div></div></div>
+<div class="grid grid-cols-1 gap-6 border-t border-line py-12 lg:grid-cols-[12rem_minmax(0,1fr)]"><h2 class="h3">Badges</h2><div><div class="flex flex-wrap gap-2"><span class="badge badge-neutral">Neutral</span><span class="badge badge-accent">Akzent</span><span class="badge badge-success">Erfolg</span><span class="badge badge-warning">Warnung</span><span class="badge badge-danger">Fehler</span></div></div></div>
+<div class="grid grid-cols-1 gap-6 border-t border-line py-12 lg:grid-cols-[12rem_minmax(0,1fr)]"><h2 class="h3">Hinweise</h2><div><div class="space-y-3"><div class="alert alert-info"><p>Neue Version verfügbar.</p><button type="button" data-dismiss aria-label="Schließen">✕</button></div><div class="alert alert-success"><p>Änderungen gespeichert.</p><button type="button" data-dismiss aria-label="Schließen">✕</button></div><div class="alert alert-warning"><p>Speicherplatz fast voll.</p><button type="button" data-dismiss aria-label="Schließen">✕</button></div><div class="alert alert-danger"><p>Verbindung fehlgeschlagen.</p><button type="button" data-dismiss aria-label="Schließen">✕</button></div></div></div></div>
+<div class="grid grid-cols-1 gap-6 border-t border-line py-12 lg:grid-cols-[12rem_minmax(0,1fr)]"><h2 class="h3">Formulare</h2><div><div class="grid gap-5 sm:grid-cols-2"><label class="text-sm font-medium">Textfeld<input class="field" placeholder="Platzhalter"></label><label class="text-sm font-medium">Auswahl<select class="field"><option>Option A</option><option>Option B</option></select></label><label class="text-sm font-medium sm:col-span-2">Mehrzeilig<textarea class="field" rows="3"></textarea></label><label class="flex items-center gap-3 text-sm"><input type="checkbox" class="accent-accent" checked>Kontrollkästchen</label><label class="flex items-center gap-3 text-sm"><input type="radio" name="r" class="accent-accent" checked>Optionsfeld</label><label class="flex items-center gap-3 text-sm"><input type="checkbox" role="switch" class="switch" checked>Schalter</label><label class="text-sm font-medium">Regler<input type="range" class="mt-2 w-full accent-accent"></label></div></div></div>
+<div class="grid grid-cols-1 gap-6 border-t border-line py-12 lg:grid-cols-[12rem_minmax(0,1fr)]"><h2 class="h3">Tabs</h2><div><div data-tabs class="mt-0">
+          <div class="tabs" role="tablist">
+            <button type="button" role="tab" class="tab" id="demo-t0" aria-controls="demo-p0" aria-selected="true" tabindex="0">Übersicht</button>
+            <button type="button" role="tab" class="tab" id="demo-t1" aria-controls="demo-p1" aria-selected="false" tabindex="-1">Details</button>
+            <button type="button" role="tab" class="tab" id="demo-t2" aria-controls="demo-p2" aria-selected="false" tabindex="-1">Verlauf</button>
+          </div>
+          <div role="tabpanel" id="demo-p0" aria-labelledby="demo-t0" class="mt-6"><p class="card text-sm text-muted">Inhalt der Übersicht.</p></div>
+          <div role="tabpanel" id="demo-p1" aria-labelledby="demo-t1" class="mt-6" hidden><p class="card text-sm text-muted">Inhalt der Details.</p></div>
+          <div role="tabpanel" id="demo-p2" aria-labelledby="demo-t2" class="mt-6" hidden><p class="card text-sm text-muted">Inhalt des Verlaufs.</p></div>
+        </div></div></div>
+<div class="grid grid-cols-1 gap-6 border-t border-line py-12 lg:grid-cols-[12rem_minmax(0,1fr)]"><h2 class="h3">Akkordeon</h2><div><div class="divide-y divide-line border-y border-line">
+          <details class="group py-5">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-medium">Wie klappt das?<span class="text-xl text-muted transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+            <p class="mt-3 text-sm leading-relaxed text-muted">Mit dem nativen details-Element, ganz ohne JavaScript.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-medium">Ist es barrierefrei?<span class="text-xl text-muted transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+            <p class="mt-3 text-sm leading-relaxed text-muted">Ja, per Tastatur bedienbar.</p>
+          </details>
+        </div></div></div>
+<div class="grid grid-cols-1 gap-6 border-t border-line py-12 lg:grid-cols-[12rem_minmax(0,1fr)]"><h2 class="h3">Dialog &amp; Toast</h2><div><div class="flex flex-wrap gap-3"><button type="button" class="btn-primary" data-open-modal="demo-modal">Dialog öffnen</button><button type="button" class="btn-ghost" data-toast="Erfolgreich gespeichert ✓">Toast zeigen</button></div>
+<dialog id="demo-modal" class="modal" aria-labelledby="modal-title"><h3 id="modal-title" class="h3">Änderungen verwerfen?</h3><p class="mt-2 text-sm text-muted">Nicht gespeicherte Eingaben gehen verloren.</p><form method="dialog" class="mt-6 flex justify-end gap-3"><button class="btn-ghost">Abbrechen</button><button class="btn-primary">Verwerfen</button></form></dialog></div></div>
+<div class="grid grid-cols-1 gap-6 border-t border-line py-12 lg:grid-cols-[12rem_minmax(0,1fr)]"><h2 class="h3">Tabelle</h2><div><div class="table-wrap"><table class="table">
+          <thead><tr><th scope="col">Ticket</th><th scope="col">Betreff</th><th scope="col">Status</th><th scope="col">Priorität</th></tr></thead>
+          <tbody>
+            <tr><td>#1042</td><td>VPN-Zugang einrichten</td><td><span class="badge badge-success">Erledigt</span></td><td>Normal</td></tr>
+            <tr><td>#1043</td><td>Drucker nicht erreichbar</td><td><span class="badge badge-warning">In Arbeit</span></td><td>Niedrig</td></tr>
+            <tr><td>#1044</td><td>Mailserver prüfen</td><td><span class="badge badge-danger">Offen</span></td><td>Hoch</td></tr>
+          </tbody>
+        </table></div></div></div>
+<div class="grid grid-cols-1 gap-6 border-t border-line py-12 lg:grid-cols-[12rem_minmax(0,1fr)]"><h2 class="h3">Paginierung</h2><div><nav aria-label="Seiten" class="tabs"><a class="tab" href="#inhalt">←</a><a class="tab bg-ink text-bg!" aria-current="page" href="#inhalt">1</a><a class="tab" href="#inhalt">2</a><a class="tab" href="#inhalt">3</a><a class="tab" href="#inhalt">→</a></nav></div></div>
+<div class="grid grid-cols-1 gap-6 border-t border-line py-12 lg:grid-cols-[12rem_minmax(0,1fr)]"><h2 class="h3">Fortschritt</h2><div><div class="space-y-5"><label class="block text-sm"><span class="mb-2 flex justify-between"><span>Migration</span><span class="text-muted">80 %</span></span><progress class="h-2 w-full accent-accent" max="100" value="80">80 %</progress></label><label class="block text-sm"><span class="mb-2 flex justify-between"><span>Tests</span><span class="text-muted">55 %</span></span><progress class="h-2 w-full accent-accent" max="100" value="55">55 %</progress></label><label class="block text-sm"><span class="mb-2 flex justify-between"><span>Schulung</span><span class="text-muted">20 %</span></span><progress class="h-2 w-full accent-accent" max="100" value="20">20 %</progress></label></div></div></div>
+<div class="grid grid-cols-1 gap-6 border-t border-line py-12 lg:grid-cols-[12rem_minmax(0,1fr)]"><h2 class="h3">Kennzahlen</h2><div><dl class="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 xl:grid-cols-4">
+          <div class="bg-surface p-7"><dt class="text-sm text-muted">Offene Tickets</dt><dd class="mt-2 text-4xl font-medium tracking-tight">24</dd></div>
+          <div class="bg-surface p-7"><dt class="text-sm text-muted">Ø Lösungszeit</dt><dd class="mt-2 text-4xl font-medium tracking-tight">3 h</dd></div>
+          <div class="bg-surface p-7"><dt class="text-sm text-muted">Zufriedenheit</dt><dd class="mt-2 text-4xl font-medium tracking-tight">98 %</dd></div>
+          <div class="bg-surface p-7"><dt class="text-sm text-muted">Server</dt><dd class="mt-2 text-4xl font-medium tracking-tight">12</dd></div>
+        </dl></div></div>
+<div class="grid grid-cols-1 gap-6 border-t border-line py-12 lg:grid-cols-[12rem_minmax(0,1fr)]"><h2 class="h3">Avatare</h2><div><div class="flex -space-x-2"><span class="avatar" style="background:#6d4aff" aria-hidden="true">AB</span><span class="avatar" style="background:#1f63e0" aria-hidden="true">CD</span><span class="avatar" style="background:#0c7a70" aria-hidden="true">EF</span><span class="avatar" style="background:#c4401f" aria-hidden="true">GH</span></div></div></div>
+<div class="grid grid-cols-1 gap-6 border-t border-line py-12 lg:grid-cols-[12rem_minmax(0,1fr)]"><h2 class="h3">Zeitleiste</h2><div><ol class="mt-0 border-l border-line">
+          <li class="reveal relative pb-10 pl-8 last:pb-0"><span class="absolute -left-1.5 top-1.5 size-3 rounded-full bg-accent" aria-hidden="true"></span><p class="font-mono text-xs text-accent-text">Heute</p><h3 class="h3 mt-1">Deployment</h3><p class="mt-1 max-w-xl text-sm text-muted">Version 2.4 ausgerollt.</p></li>
+          <li class="reveal relative pb-10 pl-8 last:pb-0"><span class="absolute -left-1.5 top-1.5 size-3 rounded-full bg-accent" aria-hidden="true"></span><p class="font-mono text-xs text-accent-text">Gestern</p><h3 class="h3 mt-1">Review</h3><p class="mt-1 max-w-xl text-sm text-muted">Änderungen freigegeben.</p></li>
+        </ol></div></div>
+<div class="grid grid-cols-1 gap-6 border-t border-line py-12 lg:grid-cols-[12rem_minmax(0,1fr)]"><h2 class="h3">Zustände</h2><div><div class="grid gap-4 sm:grid-cols-2"><div class="card" aria-label="Wird geladen"><div class="skeleton h-4 w-1/2"></div><div class="skeleton mt-4 h-3 w-full"></div><div class="skeleton mt-2 h-3 w-4/5"></div></div><div class="rounded-2xl border border-dashed border-line p-7 text-center"><p class="font-medium">Noch keine Einträge</p><p class="mt-1 text-sm text-muted">Legt den ersten an.</p></div></div></div></div>
+    </div>
+    <p data-toast-box role="status" hidden class="fixed bottom-6 left-1/2 z-50 -translate-x-1/2 rounded-full bg-ink px-5 py-3 text-sm text-bg shadow-xl"></p>
+  </main>
+  @@include('footer.html')
+</body>
+</html>

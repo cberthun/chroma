@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('app-head.html', {"title": "Vorfälle"})
+</head>
+<body data-page="vorfaelle">
+  @@include('app-sidebar.html')
+  <div class="min-w-0 lg:pl-64">
+    @@include('app-topbar.html')
+    <main id="inhalt" class="app-main mx-auto w-full max-w-7xl space-y-5 p-4 sm:p-6">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div><h1 class="text-2xl font-medium tracking-tight">Vorfälle</h1><p class="mt-1 text-sm text-muted">Störungen von der Meldung bis zur Nachbetrachtung</p></div>
+        <div class="flex flex-wrap gap-2"><button type="button" class="btn-ghost" data-toast="Aktualisiert (Demo)">Status-Seite aktualisieren</button></div>
+      </div>
+      <div class="alert alert-danger"><p><strong class="font-medium">Aktiv: srv-test-03 nicht erreichbar.</strong> Verantwortlich: Jona Beispiel</p><span class="badge badge-danger">✕ Kritisch</span></div>
+      <div class="grid grid-cols-1 gap-5 lg:grid-cols-3">
+      <section class="panel lg:col-span-2">
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-2"><h2 class="panel-title">Zeitverlauf</h2></div>
+        <ol class="space-y-4 border-l border-line pl-5 text-sm"><li><p class="font-mono text-xs text-accent-text">10:42</p><p>Alarm ausgelöst</p></li><li><p class="font-mono text-xs text-accent-text">10:45</p><p>Jona übernimmt</p></li><li><p class="font-mono text-xs text-accent-text">10:58</p><p>Netzwerkport als Ursache vermutet</p></li><li><p class="font-mono text-xs text-accent-text">11:10</p><p>Techniker vor Ort</p></li></ol><form data-save="Update hinzugefügt (Demo)" method="post" class="mt-5 space-y-3"><textarea class="field" rows="3" aria-label="Neues Update" placeholder="Neues Update …" required></textarea><button class="btn-primary">Hinzufügen</button></form>
+      </section>
+      <section class="panel ">
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-2"><h2 class="panel-title">Checkliste</h2></div>
+        <ul class="space-y-3 text-sm"><li><label class="flex gap-3"><input type="checkbox" class="accent-accent" checked>Betroffene informiert</label></li><li><label class="flex gap-3"><input type="checkbox" class="accent-accent" checked>Status-Seite aktualisiert</label></li><li><label class="flex gap-3"><input type="checkbox" class="accent-accent" >Ursache bestätigt</label></li><li><label class="flex gap-3"><input type="checkbox" class="accent-accent" >Nachbetrachtung geplant</label></li></ul>
+      </section>
+      </div>
+      <section class="panel ">
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-2"><h2 class="panel-title">Frühere Vorfälle</h2></div>
+        <div class="table-wrap "><table class="table">
+          <thead><tr><th scope="col">Datum</th><th scope="col">Titel</th><th scope="col">Dauer</th><th scope="col">Status</th></tr></thead>
+          <tbody>
+            <tr><td>08.12.</td><td>Langsame API-Antworten</td><td>22 Min.</td><td><span class="badge badge-success">✓ Behoben</span></td></tr>
+            <tr><td>09.11.</td><td>Kundenportal nicht erreichbar</td><td>35 Min.</td><td><span class="badge badge-success">✓ Behoben</span></td></tr>
+          </tbody>
+        </table></div>
+      </section>
+      <p class="pt-4 text-center text-xs text-muted">Demo – reines Design. Alle Daten sind erfunden, nichts wird gespeichert.</p>
+    </main>
+  </div>
+</body>
+</html>

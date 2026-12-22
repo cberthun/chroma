@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Karriere – {{site.name}}", "description": "Offene Beispielstellen und Benefits."})
+</head>
+<body data-page="ueber">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><span aria-current="page">Karriere</span></nav>
+        <p class="eyebrow mt-10">Karriere</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Gute Arbeit braucht gute Bedingungen.</h1>
+        <p class="lead">Ruhige Projekte, ehrliches Feedback und Zeit zum Lernen.</p>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <p class="eyebrow">Benefits</p>
+        <h2 class="h2">Was wir bieten.</h2>
+        <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="card reveal"><h3 class="h3">30 Tage Urlaub</h3><p class="mt-2 text-sm leading-relaxed text-muted">Plus Heiligabend und Silvester frei.</p></article>
+          <article class="card reveal"><h3 class="h3">Remote zuerst</h3><p class="mt-2 text-sm leading-relaxed text-muted">Arbeitet, wo ihr gut arbeitet.</p></article>
+          <article class="card reveal"><h3 class="h3">Lernbudget</h3><p class="mt-2 text-sm leading-relaxed text-muted">2.000 € und fünf Lerntage im Jahr.</p></article>
+          <article class="card reveal"><h3 class="h3">Moderne Hardware</h3><p class="mt-2 text-sm leading-relaxed text-muted">Frei wählbar, alle drei Jahre neu.</p></article>
+          <article class="card reveal"><h3 class="h3">4-Tage-Option</h3><p class="mt-2 text-sm leading-relaxed text-muted">Nach der Probezeit möglich.</p></article>
+          <article class="card reveal"><h3 class="h3">Keine Dauerbereitschaft</h3><p class="mt-2 text-sm leading-relaxed text-muted">Fair verteilt und vergütet.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section border-t border-line">
+      <div class="wrap">
+        <div data-filterable><p class="eyebrow">Stellen</p>
+        <h2 class="h2">Offene Positionen.</h2>
+          <div class="mt-8"><div class="tabs" role="group" aria-label="Filter">
+            <button type="button" class="tab" data-filter="all" aria-pressed="true">Alle</button>
+            <button type="button" class="tab" data-filter="dev" aria-pressed="false">Entwicklung</button>
+            <button type="button" class="tab" data-filter="ops" aria-pressed="false">Cloud</button>
+            <button type="button" class="tab" data-filter="security" aria-pressed="false">Sicherheit</button>
+          </div></div>
+          <div class="mt-6 grid gap-3">
+            <a data-item="dev" href="stelle.html" class="card flex flex-wrap items-center justify-between gap-3 hover:border-accent"><div><h3 class="h3">Fullstack-Entwickler:in</h3><p class="text-sm text-muted">Remote · Vollzeit</p></div><span class="badge badge-accent">Entwicklung</span></a>
+            <a data-item="ops" href="stelle-cloud.html" class="card flex flex-wrap items-center justify-between gap-3 hover:border-accent"><div><h3 class="h3">Cloud Engineer</h3><p class="text-sm text-muted">Hybrid · Vollzeit</p></div><span class="badge badge-accent">Cloud</span></a>
+            <a data-item="security" href="stelle-security.html" class="card flex flex-wrap items-center justify-between gap-3 hover:border-accent"><div><h3 class="h3">Security Consultant</h3><p class="text-sm text-muted">Remote · Teilzeit möglich</p></div><span class="badge badge-accent">Sicherheit</span></a>
+            <a data-item="dev" href="stelle-werkstudent.html" class="card flex flex-wrap items-center justify-between gap-3 hover:border-accent"><div><h3 class="h3">Werkstudent:in Frontend</h3><p class="text-sm text-muted">Hybrid · 20 h</p></div><span class="badge badge-accent">Entwicklung</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    @@include('cta.html')
+  </main>
+  @@include('footer.html')
+</body>
+</html>

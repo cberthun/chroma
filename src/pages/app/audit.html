@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('app-head.html', {"title": "Audit-Log"})
+</head>
+<body data-page="audit">
+  @@include('app-sidebar.html')
+  <div class="min-w-0 lg:pl-64">
+    @@include('app-topbar.html')
+    <main id="inhalt" class="app-main mx-auto w-full max-w-7xl space-y-5 p-4 sm:p-6">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div><h1 class="text-2xl font-medium tracking-tight">Audit-Log</h1><p class="mt-1 text-sm text-muted">Nachvollziehbar, wer was wann geändert hat</p></div>
+        <div class="flex flex-wrap gap-2"><button type="button" class="btn-ghost" data-toast="Export ist in der Demo nicht aktiv">CSV exportieren</button></div>
+      </div>
+      <div data-filterable>
+        <div class="mb-4 flex flex-wrap justify-between gap-3">
+          <div class="tabs" role="group" aria-label="Art"><button type="button" class="tab" data-filter="all" aria-pressed="true">Alle</button><button type="button" class="tab" data-filter="auth" aria-pressed="false">Anmeldung</button><button type="button" class="tab" data-filter="role" aria-pressed="false">Rechte</button><button type="button" class="tab" data-filter="data" aria-pressed="false">Daten</button></div>
+          <input data-search type="search" class="field mt-0 sm:w-64" placeholder="Log durchsuchen …" aria-label="Log durchsuchen">
+        </div>
+        <div class="table-wrap"><table class="table"><thead><tr><th>Zeit</th><th>Benutzer</th><th>Aktion</th><th>IP (Beispiel)</th></tr></thead><tbody>
+          <tr data-item="auth"><td>22.12. 10:31</td><td>Alex Muster</td><td>Anmeldung mit 2FA</td><td>198.51.100.4</td></tr>
+          <tr data-item="role"><td>22.12. 09:12</td><td>Sam Beispiel</td><td>Rolle „Techniker“ geändert</td><td>198.51.100.9</td></tr>
+          <tr data-item="data"><td>21.12. 17:40</td><td>Kim Vorlage</td><td>Asset NB-0143 angelegt</td><td>198.51.100.7</td></tr>
+          <tr data-item="auth"><td>21.12. 08:02</td><td>Unbekannt</td><td>Fehlgeschlagene Anmeldung</td><td>203.0.113.50</td></tr>
+          <tr data-item="data"><td>20.12. 14:18</td><td>Jona Beispiel</td><td>Ticket #1039 gelöst</td><td>198.51.100.5</td></tr>
+        </tbody></table></div>
+        <p data-empty hidden class="mt-4 rounded-2xl border border-dashed border-line p-10 text-center text-muted">Keine Einträge.</p>
+      </div>
+      <p class="pt-4 text-center text-xs text-muted">Demo – reines Design. Alle Daten sind erfunden, nichts wird gespeichert.</p>
+    </main>
+  </div>
+</body>
+</html>

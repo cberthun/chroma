@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Software-Produkt – {{site.name}} Vorlage", "description": "Für Anbieter von Software als Dienst."})
+</head>
+<body data-page="vorlagen">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-20 text-center sm:py-28">
+        <p class="chip inline-block">Vorlage: Software-Produkt</p>
+        <h1 class="h1 mx-auto mt-7 max-w-4xl">Ein Werkzeug, das Teams gern öffnen.</h1>
+        <p class="lead mx-auto">Für Anbieter von Software als Dienst.</p>
+        <div class="mt-9 flex flex-wrap justify-center gap-3"><a href="kontakt.html" class="btn-primary">Kostenlos testen</a><a href="#mehr" class="btn-ghost">Funktionen ansehen</a></div>
+        <img src="assets/img/covers/cover-2.svg" alt="" width="800" height="450" class="mx-auto mt-16 aspect-[21/9] w-full rounded-3xl object-cover">
+      </div>
+    </section>
+    <section class="border-b border-line" aria-label="Beispielkunden">
+      <div class="wrap flex flex-wrap items-center justify-between gap-x-10 gap-y-4 py-8 font-mono text-sm uppercase tracking-widest text-muted overflow-hidden"><div data-marquee class="flex flex-wrap justify-between gap-y-4">
+        <span class="px-10">Nordwerk</span><span class="px-10">Lumen&amp;Co</span><span class="px-10">Feldmark</span><span class="px-10">Quantia</span><span class="px-10">Hafenlabs</span></div>
+      </div>
+    </section>
+    <section id="mehr" class="section scroll-mt-16"><div class="wrap">
+        <p class="eyebrow">Angebot</p>
+        <h2 class="h2">Was ihr bekommt.</h2>
+        <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="card reveal"><p class="mb-8 font-mono text-sm text-accent-text">01</p><h3 class="h3">Schnell startklar</h3><p class="mt-2 text-sm leading-relaxed text-muted">Einrichtung in Minuten statt Tagen.</p></article>
+          <article class="card reveal"><p class="mb-8 font-mono text-sm text-accent-text">02</p><h3 class="h3">Integrationen</h3><p class="mt-2 text-sm leading-relaxed text-muted">Verbindet eure vorhandenen Werkzeuge.</p></article>
+          <article class="card reveal"><p class="mb-8 font-mono text-sm text-accent-text">03</p><h3 class="h3">Rollen und Rechte</h3><p class="mt-2 text-sm leading-relaxed text-muted">Jede Person sieht, was sie braucht.</p></article>
+        </div>
+      </div></section>
+    <section class="section border-t border-line">
+      <div class="wrap">
+        <dl class="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
+          <div class="bg-surface p-7"><dt class="text-sm text-muted">Projekte</dt><dd class="mt-2 text-4xl font-medium tracking-tight">40+</dd></div>
+          <div class="bg-surface p-7"><dt class="text-sm text-muted">Zufriedenheit</dt><dd class="mt-2 text-4xl font-medium tracking-tight">98 %</dd></div>
+          <div class="bg-surface p-7"><dt class="text-sm text-muted">Bis zur Antwort</dt><dd class="mt-2 text-4xl font-medium tracking-tight">1 Tag</dd></div>
+          <div class="bg-surface p-7"><dt class="text-sm text-muted">Erfahrung</dt><dd class="mt-2 text-4xl font-medium tracking-tight">5 J.</dd></div>
+        </dl>
+        <p class="mt-3 text-xs text-muted">Beispielwerte, durch eigene Zahlen ersetzen.</p>
+      </div>
+    </section>
+    <section class="section border-t border-line">
+      <div class="wrap">
+        <p class="eyebrow">Preise</p>
+        <h2 class="h2">Klar kalkuliert.</h2>
+        <div class="mt-10 grid gap-4 lg:grid-cols-3">
+          <article class="card flex flex-col ">
+            <div class="flex items-center justify-between"><h3 class="h3">Basis</h3></div>
+            <p class="mt-5 text-4xl font-medium tracking-tight"><span data-monthly="490 €" data-yearly="415 €">490 €</span> <span class="text-sm font-normal text-muted">/ Monat</span></p>
+            <p class="mt-3 text-sm text-muted">Für kleine Teams mit überschaubarer IT.</p>
+            <div class="my-8"><ul class="check-list"><li>Monitoring &amp; Updates</li><li>Support an Werktagen</li><li>Monatlicher Bericht</li></ul></div>
+            <a href="kontakt.html" class="btn-ghost mt-auto">Anfragen</a>
+          </article>
+          <article class="card flex flex-col border-accent ring-1 ring-accent">
+            <div class="flex items-center justify-between"><h3 class="h3">Wachstum</h3><span class="badge badge-accent">Beliebt</span></div>
+            <p class="mt-5 text-4xl font-medium tracking-tight"><span data-monthly="1.290 €" data-yearly="1.095 €">1.290 €</span> <span class="text-sm font-normal text-muted">/ Monat</span></p>
+            <p class="mt-3 text-sm text-muted">Für Unternehmen, die weiterentwickeln wollen.</p>
+            <div class="my-8"><ul class="check-list"><li>Alles aus Basis</li><li>Reaktion in 4 Stunden</li><li>16 Entwicklungsstunden</li><li>Quartalsplanung</li></ul></div>
+            <a href="kontakt.html" class="btn-primary mt-auto">Anfragen</a>
+          </article>
+          <article class="card flex flex-col ">
+            <div class="flex items-center justify-between"><h3 class="h3">Individuell</h3></div>
+            <p class="mt-5 text-4xl font-medium tracking-tight"><span data-monthly="Auf Anfrage" data-yearly="Auf Anfrage">Auf Anfrage</span></p>
+            <p class="mt-3 text-sm text-muted">Für komplexe Systeme und Projekte.</p>
+            <div class="my-8"><ul class="check-list"><li>Eigenes Team</li><li>24/7-Bereitschaft</li><li>Sicherheitsaudits</li></ul></div>
+            <a href="kontakt.html" class="btn-ghost mt-auto">Anfragen</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section border-t border-line">
+      <div class="wrap">
+        <div class="mx-auto max-w-3xl"><p class="eyebrow">Fragen</p>
+        <h2 class="h2">Kurz beantwortet.</h2><div class="mt-10"><div class="divide-y divide-line border-y border-line">
+          <details class="group py-5">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-medium">Wie beginnt die Zusammenarbeit?<span class="text-xl text-muted transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+            <p class="mt-3 text-sm leading-relaxed text-muted">Mit einem kurzen Gespräch über Ziele und Rahmen.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-medium">Wie wird abgerechnet?<span class="text-xl text-muted transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+            <p class="mt-3 text-sm leading-relaxed text-muted">Monatlich oder projektbezogen.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-medium">Kann ich jederzeit kündigen?<span class="text-xl text-muted transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+            <p class="mt-3 text-sm leading-relaxed text-muted">Das hängt vom gewählten Paket ab.</p>
+          </details>
+        </div></div></div>
+      </div>
+    </section>
+    @@include('cta.html')
+  </main>
+  @@include('footer.html')
+</body>
+</html>

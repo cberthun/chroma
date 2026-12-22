@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('app-head.html', {"title": "Profil"})
+</head>
+<body data-page="profil">
+  @@include('app-sidebar.html')
+  <div class="min-w-0 lg:pl-64">
+    @@include('app-topbar.html')
+    <main id="inhalt" class="app-main mx-auto w-full max-w-7xl space-y-5 p-4 sm:p-6">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div><h1 class="text-2xl font-medium tracking-tight">Profil</h1><p class="mt-1 text-sm text-muted">Deine persönlichen Angaben</p></div>
+        <div class="flex flex-wrap gap-2"></div>
+      </div>
+      <div class="grid grid-cols-1 gap-5 lg:grid-cols-3">
+      <section class="panel ">
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-2"><h2 class="panel-title">Konto</h2></div>
+        <div class="text-center"><span class="avatar mx-auto size-24! text-xl!" style="background:#6d4aff">AM</span><p class="mt-4 font-medium">Alex Muster</p><p class="text-sm text-muted">Administrator</p><button type="button" class="btn-ghost mt-4" data-toast="Upload ist in der Demo nicht aktiv">Bild ändern</button></div><div class="mt-6"><div><p class="mb-1 flex justify-between text-sm"><span>Profil vollständig</span><span class="text-muted">80 %</span></p><div class="hbar"><i style="width:80%"></i></div></div></div>
+      </section>
+      <div class="min-w-0 space-y-5 lg:col-span-2">
+        <form data-save="Profil gespeichert (Demo)" method="post" class="panel grid gap-4 sm:grid-cols-2"><h2 class="panel-title sm:col-span-2">Angaben</h2><label class="block text-sm font-medium">Vorname<input class="field" type="text" value="Alex" ></label><label class="block text-sm font-medium">Nachname<input class="field" type="text" value="Muster" ></label><label class="block text-sm font-medium">E-Mail<input class="field" type="email" value="alex@example.com" ></label><label class="block text-sm font-medium">Telefon<input class="field" type="tel" value="+49 000 000000" ></label><label class="text-sm font-medium sm:col-span-2">Über mich<textarea class="field" rows="3">Verantwortlich für Infrastruktur und Sicherheit.</textarea></label><div><button class="btn-primary">Speichern</button></div></form>
+        <section class="panel ">
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-2"><h2 class="panel-title">Darstellung</h2></div>
+        <p class="text-sm text-muted">Akzentfarbe</p><div class="mt-3 flex gap-3"><button type="button" data-set-accent="violet" class="swatch" style="background:#6d4aff" aria-label="Violett"></button><button type="button" data-set-accent="blue" class="swatch" style="background:#1f63e0" aria-label="Blau"></button><button type="button" data-set-accent="teal" class="swatch" style="background:#0c7a70" aria-label="Türkis"></button><button type="button" data-set-accent="coral" class="swatch" style="background:#c4401f" aria-label="Koralle"></button></div>
+      </section>
+      </div>
+      </div>
+      <p class="pt-4 text-center text-xs text-muted">Demo – reines Design. Alle Daten sind erfunden, nichts wird gespeichert.</p>
+    </main>
+  </div>
+</body>
+</html>

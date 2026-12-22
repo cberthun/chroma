@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Blog – {{site.name}}", "description": "Praxiswissen zu Cloud, Software und Sicherheit."})
+</head>
+<body data-page="blog">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><span aria-current="page">Blog</span></nav>
+        <p class="eyebrow mt-10">Blog</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Wissen aus der Praxis.</h1>
+        <p class="lead">Verständlich geschrieben, direkt anwendbar.</p>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <div data-filterable>
+          <div class="flex flex-col justify-between gap-4 md:flex-row md:items-center">
+            <div class="tabs" role="group" aria-label="Filter">
+            <button type="button" class="tab" data-filter="all" aria-pressed="true">Alle</button>
+            <button type="button" class="tab" data-filter="software" aria-pressed="false">Software</button>
+            <button type="button" class="tab" data-filter="cloud" aria-pressed="false">Cloud</button>
+            <button type="button" class="tab" data-filter="security" aria-pressed="false">Sicherheit</button>
+          </div>
+            <label class="md:w-72"><span class="sr-only">Artikel suchen</span><input data-search type="search" class="field mt-0" placeholder="Artikel suchen …"></label>
+          </div>
+          <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <a data-item="security" href="blog-artikel.html" class="overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-3.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><p class="flex items-center gap-3 text-xs text-muted"><span class="badge badge-accent">Sicherheit</span>6 Min. Lesezeit</p><h3 class="h3 mt-4">Backups, die im Ernstfall wirklich funktionieren</h3><p class="mt-2 text-sm text-muted">Warum ungetestete Sicherungen nur eine Hoffnung sind.</p></div>
+          </a>
+          <a data-item="cloud" href="blog-artikel-1.html" class="overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-1.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><p class="flex items-center gap-3 text-xs text-muted"><span class="badge badge-accent">Cloud</span>8 Min. Lesezeit</p><h3 class="h3 mt-4">Cloud-Kosten: fünf Stellen, an denen Geld versickert</h3><p class="mt-2 text-sm text-muted">Von vergessenen Testsystemen bis zu überdimensionierten Datenbanken.</p></div>
+          </a>
+          <a data-item="software" href="blog-artikel-2.html" class="overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-2.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><p class="flex items-center gap-3 text-xs text-muted"><span class="badge badge-accent">Software</span>5 Min. Lesezeit</p><h3 class="h3 mt-4">Bauen oder kaufen? Eine ehrliche Checkliste</h3><p class="mt-2 text-sm text-muted">Wann sich Individualsoftware lohnt – und wann nicht.</p></div>
+          </a>
+          <a data-item="security" href="blog-artikel-6.html" class="overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-6.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><p class="flex items-center gap-3 text-xs text-muted"><span class="badge badge-accent">Sicherheit</span>4 Min. Lesezeit</p><h3 class="h3 mt-4">MFA einführen ohne Aufstand im Team</h3><p class="mt-2 text-sm text-muted">Ein Fahrplan in vier Wochen.</p></div>
+          </a>
+          <a data-item="cloud" href="blog-artikel-5.html" class="overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-5.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><p class="flex items-center gap-3 text-xs text-muted"><span class="badge badge-accent">Cloud</span>7 Min. Lesezeit</p><h3 class="h3 mt-4">Infrastructure as Code für kleine Teams</h3><p class="mt-2 text-sm text-muted">So wenig wie nötig, so sauber wie möglich.</p></div>
+          </a>
+          <a data-item="software" href="blog-artikel-4.html" class="overflow-hidden rounded-2xl border border-line bg-surface transition hover:border-accent">
+            <img src="assets/img/covers/cover-4.svg" alt="" width="800" height="450" class="aspect-video w-full object-cover" loading="lazy">
+            <div class="p-6"><p class="flex items-center gap-3 text-xs text-muted"><span class="badge badge-accent">Software</span>5 Min. Lesezeit</p><h3 class="h3 mt-4">Gute Schnittstellen sind langweilig</h3><p class="mt-2 text-sm text-muted">Und genau das ist ihr Vorteil.</p></div>
+          </a>
+        </div>
+          <p data-empty hidden class="mt-6 rounded-2xl border border-dashed border-line p-10 text-center text-muted">Keine Artikel gefunden.</p>
+        </div>
+      </div>
+    </section>
+    @@include('cta.html')
+  </main>
+  @@include('footer.html')
+</body>
+</html>

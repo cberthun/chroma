@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('app-head.html', {"title": "Zwei-Faktor-Code"})
+</head>
+<body data-page="auth">
+  <main class="relative grid min-h-screen place-items-center overflow-hidden px-4 py-10">
+    <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+    <div class="app-main relative w-full max-w-sm">
+      <a href="../index.html" class="flex justify-center" aria-label="{{site.name}} – zur Website">@@include('logo.html')</a>
+      <div class="panel mt-8 p-7!">
+        <h1 class="text-xl font-medium">Zwei-Faktor-Code</h1>
+        <p class="mt-1 text-sm text-muted">Gib den Code aus deiner Authenticator-App ein.</p>
+        <form data-next="index.html" method="post" class="mt-6 space-y-4"><div data-otp class="flex gap-2" role="group" aria-label="6-stelliger Code"><input class="otp max-sm:size-10" inputmode="numeric" maxlength="1" aria-label="Ziffer 1" autocomplete="one-time-code"><input class="otp max-sm:size-10" inputmode="numeric" maxlength="1" aria-label="Ziffer 2"><input class="otp max-sm:size-10" inputmode="numeric" maxlength="1" aria-label="Ziffer 3"><input class="otp max-sm:size-10" inputmode="numeric" maxlength="1" aria-label="Ziffer 4"><input class="otp max-sm:size-10" inputmode="numeric" maxlength="1" aria-label="Ziffer 5"><input class="otp max-sm:size-10" inputmode="numeric" maxlength="1" aria-label="Ziffer 6"></div><button class="btn-primary w-full">Bestätigen</button></form><p class="mt-5 text-center text-sm text-muted"><a class="link" href="login.html">Zurück</a> · <button type="button" class="link" data-toast="Demo: Backup-Code-Eingabe">Backup-Code nutzen</button></p>
+      </div>
+      <p class="mt-5 text-center text-xs text-muted">Demo – reines Design. Bitte keine echten Zugangsdaten eingeben.</p>
+    </div>
+    <p data-toast-box role="status" hidden class="fixed bottom-6 left-1/2 -translate-x-1/2 rounded-full bg-ink px-5 py-3 text-sm text-bg"></p>
+  </main>
+</body>
+</html>

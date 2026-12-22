@@ -1,0 +1,15 @@
+name: Fehler melden
+description: Etwas funktioniert nicht wie erwartet
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes: { label: Version }
+    validations: { required: true }
+  - type: input
+    id: environment
+    attributes: { label: Browser und Betriebssystem }
+  - type: textarea
+    id: description
+    attributes: { label: Was ist passiert, was hast du erwartet und wie lässt es sich nachstellen? }
+    validations: { required: true }

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Kontakt – {{site.name}}", "description": "Kontakt aufnehmen und Erstgespräch vereinbaren."})
+</head>
+<body data-page="kontakt">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><span aria-current="page">Kontakt</span></nav>
+        <p class="eyebrow mt-10">Kontakt</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Erzählt uns, was ihr vorhabt.</h1>
+        <p class="lead">Wir melden uns innerhalb von zwei Werktagen.</p>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <div class="grid gap-12 lg:grid-cols-[1fr_1.4fr]">
+          <div class="space-y-4">
+            <div class="card"><p class="eyebrow">E-Mail</p><p class="mt-2 text-sm"><a class="hover:underline" href="mailto:{{site.email}}">{{site.email}}</a></p></div>
+            <div class="card"><p class="eyebrow">Telefon</p><p class="mt-2 text-sm">{{site.phone}}</p></div>
+            <div class="card"><p class="eyebrow">Adresse</p><p class="mt-2 text-sm">{{site.street}}, {{site.zip}} {{site.city}}</p></div>
+            <div class="card"><p class="eyebrow">Erreichbar</p><p class="mt-2 text-sm">Montag–Freitag, 9–17 Uhr</p></div>
+          </div>
+          <form data-demo-form class="card grid h-fit gap-5 sm:grid-cols-2">
+            <label class="text-sm font-medium">Name<input class="field" name="name" autocomplete="name" required></label>
+            <label class="text-sm font-medium">E-Mail<input class="field" type="email" name="email" autocomplete="email" required></label>
+            <label class="text-sm font-medium">Firma<input class="field" name="company" autocomplete="organization"></label>
+            <label class="text-sm font-medium">Budget<select class="field" name="budget"><option>Noch offen</option><option>bis 10.000 €</option><option>10.000–50.000 €</option><option>über 50.000 €</option></select></label>
+            <label class="text-sm font-medium sm:col-span-2">Thema<select class="field" name="topic"><option>Softwareentwicklung</option><option>Cloud &amp; Infrastruktur</option><option>IT-Sicherheit</option><option>Support</option></select></label>
+            <label class="text-sm font-medium sm:col-span-2">Nachricht<textarea class="field" name="message" rows="5" required></textarea></label>
+            <label class="flex gap-3 text-sm text-muted sm:col-span-2"><input class="mt-1 accent-accent" type="checkbox" required><span>Ich habe die <a class="link" href="datenschutz.html">Datenschutzerklärung</a> gelesen.</span></label>
+            <div class="flex flex-wrap items-center gap-4 sm:col-span-2"><button type="submit" class="btn-primary">Nachricht senden</button><p data-form-status role="status" class="text-sm text-muted"></p></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  @@include('footer.html')
+</body>
+</html>

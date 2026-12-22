@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Branchen – {{site.name}}", "description": "Lösungen für verschiedene Branchen."})
+</head>
+<body data-page="leistungen">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><a class="hover:text-ink" href="leistungen.html">Leistungen</a><span aria-hidden="true">/</span><span aria-current="page">Branchen</span></nav>
+        <p class="eyebrow mt-10">Branchen</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Wir kennen euren Alltag.</h1>
+        <p class="lead">Jede Branche hat eigene Regeln, Systeme und Engpässe.</p>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <a href="branche-industrie.html" class="card block hover:border-accent"><div class="spectrum mb-8 h-1 w-10 rounded-full"></div><h2 class="h3">Industrie</h2><p class="mt-2 text-sm text-muted">Maschinendaten, Wartungsplanung und getrennte Netze.</p></a>
+          <a href="branche-handel.html" class="card block hover:border-accent"><div class="spectrum mb-8 h-1 w-10 rounded-full"></div><h2 class="h3">Handel</h2><p class="mt-2 text-sm text-muted">Warenwirtschaft, Shop-Anbindung und Kassensysteme.</p></a>
+          <a href="branche-gesundheit.html" class="card block hover:border-accent"><div class="spectrum mb-8 h-1 w-10 rounded-full"></div><h2 class="h3">Gesundheit</h2><p class="mt-2 text-sm text-muted">Datenschutz, Verfügbarkeit und saubere Zugriffsrechte.</p></a>
+          <a href="branche-logistik.html" class="card block hover:border-accent"><div class="spectrum mb-8 h-1 w-10 rounded-full"></div><h2 class="h3">Logistik</h2><p class="mt-2 text-sm text-muted">Echtzeit-Status und Schnittstellen zu Partnern.</p></a>
+          <a href="branche-kanzlei.html" class="card block hover:border-accent"><div class="spectrum mb-8 h-1 w-10 rounded-full"></div><h2 class="h3">Kanzleien</h2><p class="mt-2 text-sm text-muted">Vertrauliche Dokumente und sichere Mandantenportale.</p></a>
+          <a href="branche-bildung.html" class="card block hover:border-accent"><div class="spectrum mb-8 h-1 w-10 rounded-full"></div><h2 class="h3">Bildung</h2><p class="mt-2 text-sm text-muted">Kontenverwaltung und verlässliche Lernplattformen.</p></a>
+        </div>
+      </div>
+    </section>
+    @@include('cta.html')
+  </main>
+  @@include('footer.html')
+</body>
+</html>

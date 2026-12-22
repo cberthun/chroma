@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  @@include('head.html', {"title": "Fullstack-Entwicklung – {{site.name}}", "description": "Beispiel einer Stellenanzeige."})
+</head>
+<body data-page="ueber">
+  @@include('header.html')
+  <main id="inhalt">
+    <section class="relative overflow-hidden border-b border-line">
+      <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="wrap relative py-14 sm:py-20">
+        <nav class="crumbs" aria-label="Brotkrumen"><a class="hover:text-ink" href="index.html">Start</a><span aria-hidden="true">/</span><a class="hover:text-ink" href="karriere.html">Karriere</a><span aria-hidden="true">/</span><span aria-current="page">Fullstack-Entwickler:in</span></nav>
+        <p class="eyebrow mt-10">Remote · Vollzeit</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-medium tracking-tight sm:text-6xl">Fullstack-Entwickler:in</h1>
+        <p class="lead">Baue mit uns Anwendungen, die Menschen gern benutzen.</p>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="wrap">
+        <div class="grid gap-12 lg:grid-cols-[1.4fr_1fr]">
+          <div class="prose-article [&>h2:first-child]:mt-0">
+            <h2>Deine Aufgaben</h2><ul><li>Web-Anwendungen von der Idee bis zum Betrieb entwickeln</li><li>Schnittstellen entwerfen und dokumentieren</li><li>Code-Reviews geben und bekommen</li></ul>
+            <h2>Das bringst du mit</h2><ul><li>Erfahrung mit TypeScript oder C#</li><li>Sicherer Umgang mit SQL und Git</li><li>Gutes Deutsch in Wort und Schrift</li></ul>
+            <h2>So läuft die Bewerbung</h2><p>Kurzes Kennenlernen, gemeinsames Fachgespräch ohne Fangfragen, Entscheidung innerhalb einer Woche.</p>
+          </div>
+          <form data-demo-form class="card h-fit space-y-5 lg:sticky lg:top-24">
+            <h2 class="h3">Jetzt bewerben</h2>
+            <label class="block text-sm font-medium">Name<input class="field" autocomplete="name" required></label>
+            <label class="block text-sm font-medium">E-Mail<input class="field" type="email" autocomplete="email" required></label>
+            <label class="block text-sm font-medium">Kurz über dich<textarea class="field" rows="4" required></textarea></label>
+            <label class="flex gap-3 text-sm text-muted"><input type="checkbox" class="mt-1 accent-accent" required><span>Ich habe die <a class="link" href="datenschutz.html">Datenschutzerklärung</a> gelesen.</span></label>
+            <button type="submit" class="btn-primary w-full">Bewerbung senden</button>
+            <p data-form-status role="status" class="text-sm text-muted"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  @@include('footer.html')
+</body>
+</html>
