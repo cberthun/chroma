@@ -28,7 +28,6 @@ const paths = {
 
 export const clean = () => rm(paths.dist, { recursive: true, force: true });
 
-// ── ZIP der Vorlage zum Weitergeben: npm run release ──
 const version = readFileSync('VERSION', 'utf8').trim();
 
 export function release() {
@@ -48,7 +47,6 @@ export function release() {
     .pipe(dest('release'));
 }
 
-// Hinweiskasten auf jeder Seite der eigenen Demo, ebenfalls nicht im ZIP
 const demoNotice = () => each((file) => {
   if (!existsSync('demo/hinweis.snippet')) return;
   const notice = readFileSync('demo/hinweis.snippet', 'utf8');

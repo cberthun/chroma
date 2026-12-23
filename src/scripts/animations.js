@@ -2,7 +2,6 @@
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const $$ = (s, root = document) => [...root.querySelectorAll(s)];
 
-  // Karten ohne eigene Markierung ebenfalls einblenden, gestaffelt pro Raster
   $$('main:not(.app-main) .grid > a, main:not(.app-main) .grid > article').forEach((el) => el.classList.add('reveal'));
   $$('main .grid').forEach((grid) => {
     $$(':scope > .reveal', grid).forEach((el, i) => el.style.setProperty('--delay', `${(i % 4) * 90}ms`));
@@ -16,7 +15,6 @@
   }), { threshold: 0.15 });
   $$('.reveal').forEach((el) => seen.observe(el));
 
-  // Zahlen hochzählen (deutsches Format: 1.290 / 99,98)
   function countUp(el) {
     const text = el.textContent;
     const match = text.match(/\d[\d.]*(,\d+)?/);
@@ -42,7 +40,6 @@
     .filter((el) => !el.children.length && !/^\s*(19|20)\d\d\s*$/.test(el.textContent))
     .forEach((el) => seen.observe(el));
 
-  // Kundenlogos als Laufband
   const marquee = document.querySelector('[data-marquee]');
   if (marquee) {
     [...marquee.children].forEach((child) => {

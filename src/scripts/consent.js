@@ -28,7 +28,6 @@
     else if (choice === 'all') activate();
   }));
 
-  // „Cookie-Einstellungen“ im Footer öffnet den Hinweis erneut
   document.querySelectorAll('[data-consent-open]').forEach((button) => {
     button.closest('[hidden]')?.removeAttribute('hidden');
     button.addEventListener('click', () => { banner.hidden = false; });

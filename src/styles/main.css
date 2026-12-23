@@ -102,7 +102,6 @@
   .prose-legal p { @apply mt-3 leading-relaxed text-muted; }
 }
 
-/* Einblend-Animation nur mit JavaScript und ohne „reduzierte Bewegung“ */
 @media (prefers-reduced-motion: no-preference) {
   .js .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
   .js .reveal.is-visible { opacity: 1; transform: none; }
@@ -111,7 +110,6 @@
   html { scroll-behavior: auto; }
 }
 
-/* ── Komponenten ── */
 @layer components {
   .icon-btn { @apply grid size-9 place-items-center rounded-full border border-line text-muted transition hover:text-ink; }
   .swatch { @apply size-6 rounded-full ring-offset-2 ring-offset-surface aria-pressed:ring-2 aria-pressed:ring-ink; }
@@ -164,16 +162,14 @@
   .prose-article p, .prose-article ul { @apply mt-4 leading-relaxed text-muted; }
   .prose-article ul { @apply list-disc space-y-2 pl-5; }
   .prose-article .code { @apply mt-6; }
-  dialog.modal { @apply m-auto w-[min(92vw,28rem)] rounded-2xl border border-line bg-surface p-7 text-ink shadow-2xl; }
+  dialog.modal { @apply m-auto! w-[min(92vw,28rem)] rounded-2xl border border-line bg-surface p-7 text-ink shadow-2xl; }
   dialog.drawer { @apply fixed inset-y-0 right-0 left-auto m-0 h-full max-h-none w-[min(85vw,22rem)] border-l border-line bg-surface p-7 text-ink shadow-2xl; }
   dialog.drawer::backdrop { background: rgb(0 0 0 / .5); }
   .kbd { @apply rounded border border-line bg-bg px-1.5 font-mono text-[0.65rem]; }
   dialog.modal::backdrop { background: rgb(0 0 0 / .5); backdrop-filter: blur(3px); }
 }
 
-/* ── Drucken / als PDF speichern ── */
 @media print {
-  /* Immer helle Farben, auch im Dunkelmodus */
   :root, .dark { --bg: #fff; --surface: #fff; --line: #d8dade; --ink: #000; --muted: #444; --accent-text: #000; color-scheme: light; }
   body > aside, body > dialog, header, footer, .btn-primary, .btn-ghost, [data-to-top], [data-toast-box], #consent, #demo-hinweis { display: none !important; }
   .lg\:pl-64 { padding-left: 0 !important; }
@@ -184,14 +180,16 @@
   tr, li { break-inside: avoid; }
 }
 
-/* ── Dashboard ── */
 /* Diagrammfarben: auf Farbfehlsichtigkeit und Kontrast geprüft */
 :root { --series-1: #6d4aff; --series-2: #12a594; }
 .dark { --series-1: #7c5cff; --series-2: #0f9e8e; }
 
 @layer components {
   .side-link { @apply flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-muted transition hover:bg-bg hover:text-ink aria-[current=page]:bg-accent/10 aria-[current=page]:font-medium aria-[current=page]:text-accent-text; }
-  .side-title { @apply px-3 pb-1 pt-5 font-mono text-[0.65rem] uppercase tracking-widest text-muted; }
+  .side-title { @apply flex cursor-pointer list-none items-center justify-between rounded-lg px-3 pb-1 pt-5 font-mono text-[0.65rem] uppercase tracking-widest text-muted hover:text-ink; }
+  .side-title::-webkit-details-marker { display: none; }
+  .side-title::after { content: "▾"; }
+  details:not([open]) > .side-title::after { content: "▸"; }
   .panel { @apply min-w-0 rounded-2xl border border-line bg-surface p-5; }
   .panel-title { @apply text-sm font-medium; }
   .kbd { @apply rounded border border-line bg-bg px-1.5 font-mono text-[0.65rem]; }

@@ -2,7 +2,8 @@
 <aside data-sidebar id="sidebar" class="fixed inset-y-0 left-0 z-40 flex w-64 flex-col border-r border-line bg-surface transition-all max-lg:invisible max-lg:-translate-x-full">
   <a href="index.html" class="flex h-16 shrink-0 items-center gap-2 border-b border-line px-5" aria-label="{{site.name}} Desk – Übersicht">@@include('logo.html')<span class="badge badge-accent">Desk</span></a>
   <nav class="flex-1 overflow-y-auto px-3 pb-4" aria-label="Dashboard">
-    <p class="side-title">Arbeit</p>
+    <details data-side-group="Arbeit" open>
+    <summary class="side-title">Arbeit</summary>
     <a class="side-link" data-side="index" href="index.html"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg><span class="flex-1">Übersicht</span></a>
     <a class="side-link" data-side="tickets" href="tickets.html"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4Z"/></svg><span class="flex-1">Tickets</span><span class="badge badge-neutral">12</span></a>
     <a class="side-link" data-side="projekte" href="projekte.html"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h4v16H4zM10 4h4v10h-4zM16 4h4v13h-4z"/></svg><span class="flex-1">Projekte</span></a>
@@ -12,26 +13,35 @@
     <a class="side-link" data-side="chat" href="chat.html"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7M10 20a2 2 0 0 0 4 0"/></svg><span class="flex-1">Chat</span></a>
     <a class="side-link" data-side="dateien" href="dateien.html"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span class="flex-1">Dateien</span></a>
     <a class="side-link" data-side="widgets" href="widgets.html"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h4v16H4zM10 4h4v10h-4zM16 4h4v13h-4z"/></svg><span class="flex-1">Widgets</span></a>
-    <p class="side-title">Kunden</p>
+    </details>
+    <details data-side-group="Kunden" open>
+    <summary class="side-title">Kunden</summary>
     <a class="side-link" data-side="kunden" href="kunden.html"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20a6 6 0 0 1 12 0M16 5a3.5 3.5 0 0 1 0 7M18 15a6 6 0 0 1 3 5"/></svg><span class="flex-1">Kunden</span></a>
     <a class="side-link" data-side="angebote" href="angebote.html"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l5 5v13H6zM14 3v5h5M9 13h7M9 17h7"/></svg><span class="flex-1">Angebote</span></a>
     <a class="side-link" data-side="rechnungen" href="rechnungen.html"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4Z"/></svg><span class="flex-1">Rechnungen</span></a>
     <a class="side-link" data-side="berichte" href="berichte.html"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h4v16H4zM10 4h4v10h-4zM16 4h4v13h-4z"/></svg><span class="flex-1">Berichte</span></a>
     <a class="side-link" data-side="onboarding" href="onboarding.html"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span class="flex-1">Onboarding</span></a>
-    <p class="side-title">Infrastruktur</p>
+    </details>
+    <details data-side-group="Infrastruktur" open>
+    <summary class="side-title">Infrastruktur</summary>
     <a class="side-link" data-side="assets" href="assets.html"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg><span class="flex-1">Assets</span></a>
     <a class="side-link" data-side="monitoring" href="monitoring.html"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><span class="flex-1">Monitoring</span><span class="badge badge-neutral">2</span></a>
     <a class="side-link" data-side="vorfaelle" href="vorfaelle.html"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7M10 20a2 2 0 0 0 4 0"/></svg><span class="flex-1">Vorfälle</span><span class="badge badge-neutral">1</span></a>
     <a class="side-link" data-side="changes" href="changes.html"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9 7 7M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><span class="flex-1">Changes</span></a>
-    <p class="side-title">Administration</p>
+    </details>
+    <details data-side-group="Administration" open>
+    <summary class="side-title">Administration</summary>
     <a class="side-link" data-side="benutzer" href="benutzer.html"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20a6 6 0 0 1 12 0M16 5a3.5 3.5 0 0 1 0 7M18 15a6 6 0 0 1 3 5"/></svg><span class="flex-1">Benutzer</span></a>
     <a class="side-link" data-side="rollen" href="rollen.html"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3M14 9l2 2"/></svg><span class="flex-1">Rollen &amp; Rechte</span></a>
     <a class="side-link" data-side="einstellungen" href="einstellungen.html"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9 7 7M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><span class="flex-1">Einstellungen</span></a>
     <a class="side-link" data-side="audit" href="audit.html"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span class="flex-1">Audit-Log</span></a>
-    <p class="side-title">Konto</p>
+    </details>
+    <details data-side-group="Konto" open>
+    <summary class="side-title">Konto</summary>
     <a class="side-link" data-side="profil" href="profil.html"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span class="flex-1">Profil</span></a>
     <a class="side-link" data-side="sicherheit" href="sicherheit.html"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 5 3 8 7 10 4-2 7-5 7-10V6Z"/><path d="m9 12 2 2 4-4"/></svg><span class="flex-1">Sicherheit &amp; 2FA</span></a>
     <a class="side-link" data-side="benachrichtigungen" href="benachrichtigungen.html"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7M10 20a2 2 0 0 0 4 0"/></svg><span class="flex-1">Benachrichtigungen</span></a>
+    </details>
   </nav>
   <div class="border-t border-line p-3">
     <a class="side-link" href="../index.html">← Zur Website</a>

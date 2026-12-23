@@ -1,7 +1,6 @@
 (() => {
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 
-  // Dropdown-Menüs
   const dropdowns = $$('[data-dropdown]');
   const closeDropdowns = (except) => dropdowns.forEach((button) => {
     if (button === except) return;
@@ -21,7 +20,6 @@
     if (e.key === 'Escape') closeDropdowns();
   });
 
-  // Tabs (mit Pfeiltasten)
   $$('[data-tabs]').forEach((group) => {
     const tabs = $$('[role="tab"]', group);
     const select = (tab) => tabs.forEach((other) => {
@@ -42,7 +40,6 @@
     });
   });
 
-  // Filter und Suche für Karten und Listen
   $$('[data-filterable]').forEach((scope) => {
     const buttons = $$('[data-filter]', scope);
     const search = scope.querySelector('[data-search]');
@@ -68,24 +65,23 @@
     search?.addEventListener('input', apply);
   });
 
-  // Preise monatlich / jährlich
   document.querySelector('[data-billing]')?.addEventListener('change', (e) => {
     $$('[data-monthly]').forEach((el) => {
       el.textContent = e.target.checked ? el.dataset.yearly : el.dataset.monthly;
     });
   });
 
-  // Modale Dialoge
   $$('[data-open-modal]').forEach((button) => button.addEventListener('click', () => {
     document.getElementById(button.dataset.openModal).showModal();
   }));
 
-  // Hinweise schließen
+  const linked = document.getElementById(window.location.hash.slice(1));
+  if (linked?.matches('dialog')) linked.showModal();
+
   $$('[data-dismiss]').forEach((button) => button.addEventListener('click', () => {
     button.closest('.alert').remove();
   }));
 
-  // Toast
   let timer;
   $$('[data-toast]').forEach((button) => button.addEventListener('click', () => {
     const toast = document.querySelector('[data-toast-box]');
@@ -95,7 +91,6 @@
     timer = setTimeout(() => { toast.hidden = true; }, 3000);
   }));
 
-  // Code kopieren
   $$('[data-copy]').forEach((button) => button.addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText(document.getElementById(button.dataset.copy).textContent);
@@ -105,7 +100,6 @@
     }
   }));
 
-  // Nach oben + Lesefortschritt
   const toTop = document.querySelector('[data-to-top]');
   const progress = document.querySelector('[data-progress]');
   const onScroll = () => {

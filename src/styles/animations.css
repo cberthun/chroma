@@ -1,4 +1,3 @@
-/* ── Animationen (nur ohne „reduzierte Bewegung“) ── */
 @media (prefers-reduced-motion: no-preference) {
   @view-transition { navigation: auto; }
 
@@ -12,7 +11,6 @@
   @keyframes marquee { to { translate: -50% 0; } }
   @keyframes wipe { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
 
-  /* Einstieg der ersten Sektion */
   .js main > section:first-of-type :is(.chip, .crumbs, .eyebrow, h1, .lead, h1 ~ div) { animation: rise .7s cubic-bezier(.2,.7,.2,1) backwards; }
   .js main > section:first-of-type h1 { animation-delay: .08s; }
   .js main > section:first-of-type .lead { animation-delay: .16s; }
@@ -43,7 +41,6 @@
   [role="tabpanel"]:not([hidden]), details[open] > p { animation: fade-in .3s ease-out; }
   dialog[open] { animation: pop .2s ease-out; }
 
-  /* Dashboard */
   .js .app-main > * { animation: rise .5s cubic-bezier(.2,.7,.2,1) backwards; }
   .js .app-main > :nth-child(2) { animation-delay: .06s; }
   .js .app-main > :nth-child(3) { animation-delay: .12s; }

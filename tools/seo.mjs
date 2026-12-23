@@ -1,7 +1,3 @@
-// Link-Vorschau (Open Graph), Canonical, strukturierte Daten, sitemap.xml und robots.txt.
-// Alles wird aus den fertigen Seiten gelesen – neue Seiten brauchen nichts Zusätzliches.
-
-// Diese Seiten gehören nicht in Suchmaschinen
 const hidden = new Set(['404.html', 'danke.html', 'wartung.html']);
 const months = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'];
 
@@ -13,7 +9,7 @@ const decode = (text) => text
   .replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&')
   .replace(/\s+/g, ' ').trim();
 const attr = (text) => text.replace(/&(?!\w+;|#\d+;)/g, '&amp;').replace(/"/g, '&quot;');
-// "<" maskieren, damit Inhalte das script-Element nicht beenden können
+
 const jsonLd = (data) => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', ...data }).replace(/</g, '\\u003c')}</script>`;
 
 function structured(html, name, config) {

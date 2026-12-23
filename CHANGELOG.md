@@ -5,6 +5,13 @@ die Versionen folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ## [Unveröffentlicht]
 
+## [1.2.0]
+
+### Geändert
+- **Dashboard:** Die Akzentfarbe lässt sich jetzt in der Kopfleiste wählen, und die Gruppen der Seitenleiste sind einklappbar.
+- **Neues Ticket:** Der Knopf auf der Übersicht öffnet direkt den Dialog.
+- **Dialoge:** Dialoge im Dashboard werden wieder mittig angezeigt.
+
 ## [1.1.0]
 
 ### Hinzugefügt

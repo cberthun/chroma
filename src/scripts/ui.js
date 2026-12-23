@@ -1,9 +1,7 @@
-// Zusätzliche Komponenten. Alles läuft nur im Browser, nichts wird gesendet.
 (() => {
   const $$ = (s, root = document) => [...root.querySelectorAll(s)];
   const euro = new Intl.NumberFormat('de-DE', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
 
-  // Seitensuche mit Strg/Cmd + K
   const search = document.getElementById('site-search');
   document.addEventListener('keydown', (e) => {
     if (search && (e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
@@ -12,7 +10,6 @@
     }
   });
 
-  // Karussell
   $$('[data-carousel]').forEach((root) => {
     const track = root.querySelector('[data-track]');
     const move = (dir) => track.scrollBy({ left: dir * track.clientWidth, behavior: 'smooth' });
@@ -20,7 +17,6 @@
     root.querySelector('[data-next-slide]').addEventListener('click', () => move(1));
   });
 
-  // Schritt-für-Schritt-Assistent
   $$('[data-stepper]').forEach((root) => {
     const panels = $$('[data-step]', root);
     const marks = $$('[data-step-mark]', root);
@@ -41,7 +37,6 @@
     show();
   });
 
-  // Schlagworte
   $$('[data-tags]').forEach((root) => {
     const input = root.querySelector('input');
     root.addEventListener('click', (e) => e.target.closest('[data-tag]')?.remove());
@@ -60,7 +55,6 @@
     });
   });
 
-  // Dateiablage (zeigt nur die Namen an)
   $$('[data-dropzone]').forEach((zone) => {
     const input = zone.querySelector('input[type="file"]');
     const list = zone.parentElement.querySelector('[data-files]');
@@ -83,7 +77,6 @@
     }));
   });
 
-  // Sternebewertung
   $$('[data-rating]').forEach((root) => {
     const stars = $$('button', root);
     stars.forEach((star, i) => star.addEventListener('click', () => {
@@ -95,7 +88,6 @@
     }));
   });
 
-  // Countdown
   $$('[data-countdown]').forEach((root) => {
     const end = Date.now() + Number(root.dataset.countdown) * 86400000;
     const tick = () => {
@@ -107,7 +99,6 @@
     setInterval(tick, 1000);
   });
 
-  // Vorher/Nachher-Regler
   $$('[data-compare]').forEach((root) => {
     const top = root.querySelector('[data-compare-top]');
     root.querySelector('input').addEventListener('input', (e) => {
@@ -115,7 +106,6 @@
     });
   });
 
-  // Preisrechner (Beispielwerte)
   $$('[data-calculator]').forEach((root) => {
     const users = root.querySelector('[name="users"]');
     const servers = root.querySelector('[name="servers"]');
@@ -128,7 +118,6 @@
     update();
   });
 
-  // Passwort anzeigen und Stärke schätzen (nur Anzeige)
   $$('[data-password]').forEach((root) => {
     const input = root.querySelector('input');
     const button = root.querySelector('button');
@@ -147,14 +136,12 @@
     });
   });
 
-  // Zeichenzähler
   $$('[data-counter]').forEach((root) => {
     const field = root.querySelector('textarea');
     const out = root.querySelector('output');
     field.addEventListener('input', () => { out.textContent = `${field.value.length} / ${field.maxLength}`; });
   });
 
-  // Sortierbare Tabellen
   $$('[data-sortable]').forEach((table) => {
     const body = table.querySelector('tbody');
     $$('th button', table).forEach((button) => button.addEventListener('click', () => {
@@ -169,14 +156,12 @@
     }));
   });
 
-  // Bildergalerie mit Vergrößerung
   $$('[data-lightbox]').forEach((button) => button.addEventListener('click', () => {
     const dialog = document.getElementById(button.dataset.lightbox);
     dialog.querySelector('img').src = button.querySelector('img').src;
     dialog.showModal();
   }));
 
-  // Cookie-Hinweis (Vorschau, setzt keine Cookies)
   $$('[data-show]').forEach((button) => button.addEventListener('click', () => {
     document.getElementById(button.dataset.show).hidden = false;
   }));

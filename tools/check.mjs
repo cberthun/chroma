@@ -1,6 +1,3 @@
-// Prüft die fertigen Seiten in dist/: npm run check
-// Gefunden werden: tote Links und Anker, fehlende Dateien, doppelte IDs, offene Platzhalter
-// und häufige Fehler bei der Barrierefreiheit. Kein vollständiger HTML- oder WCAG-Test.
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { dirname, join, relative, resolve } from 'node:path';
 
@@ -14,7 +11,6 @@ const pages = new Map(readdirSync(root, { recursive: true })
   .filter((name) => name.endsWith('.html'))
   .map((name) => {
     const path = join(root, name);
-    // Kommentare und Skriptinhalte sind kein Markup
     const html = readFileSync(path, 'utf8')
       .replace(/<!--[\s\S]*?-->/g, '')
       .replace(/(<(script|style)\b[^>]*>)[\s\S]*?(<\/\2>)/g, '$1$3');

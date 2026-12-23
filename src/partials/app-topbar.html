@@ -4,6 +4,15 @@
   <div class="ml-auto flex items-center gap-2">
     <button type="button" data-theme-toggle class="icon-btn" aria-label="Hell- und Dunkelmodus wechseln">◐</button>
     <div class="relative">
+      <button type="button" class="icon-btn" data-dropdown="menu-accent" aria-expanded="false" aria-label="Akzentfarbe wählen"><span class="size-4 rounded-full bg-accent" aria-hidden="true"></span></button>
+      <div id="menu-accent" class="menu left-auto! right-0 flex! gap-3 p-3!" hidden>
+        <button type="button" data-set-accent="violet" class="swatch" style="background:#6d4aff" aria-label="Violett"></button>
+        <button type="button" data-set-accent="blue" class="swatch" style="background:#1f63e0" aria-label="Blau"></button>
+        <button type="button" data-set-accent="teal" class="swatch" style="background:#0c7a70" aria-label="Türkis"></button>
+        <button type="button" data-set-accent="coral" class="swatch" style="background:#c4401f" aria-label="Koralle"></button>
+      </div>
+    </div>
+    <div class="relative">
       <button type="button" class="icon-btn" data-dropdown="menu-bell" aria-expanded="false" aria-label="Benachrichtigungen, 3 neu"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7M10 20a2 2 0 0 0 4 0"/></svg><span class="absolute right-0.5 top-0.5 size-2 rounded-full bg-red-500"></span></button>
       <div id="menu-bell" class="menu left-auto! right-0 w-72" hidden>
         <a class="menu-item" href="monitoring.html"><strong>Speicher fast voll</strong><span>srv-db-02 · vor 5 Min.</span></a>
@@ -12,7 +21,7 @@
       </div>
     </div>
     <div class="relative">
-      <button type="button" class="flex rounded-full" data-dropdown="menu-user" aria-expanded="false" aria-label="Benutzermenü"><span class="avatar size-8!" style="background:#6d4aff" aria-hidden="true">AM</span></button>
+      <button type="button" class="flex rounded-full" data-dropdown="menu-user" aria-expanded="false" aria-label="Benutzermenü"><span class="avatar size-8! bg-accent" aria-hidden="true">AM</span></button>
       <div id="menu-user" class="menu left-auto! right-0 w-56" hidden>
         <p class="border-b border-line px-3 pb-2 pt-1 text-sm"><strong class="block font-medium">Alex Muster</strong><span class="text-xs text-muted">Administrator</span></p>
         <a class="menu-item" href="profil.html">Profil</a>

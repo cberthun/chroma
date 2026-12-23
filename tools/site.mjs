@@ -1,4 +1,3 @@
-// Baut die Angaben aus site.config.json in die fertigen Seiten ein.
 import { readdirSync, readFileSync } from 'node:fs';
 import { writeFile, mkdir } from 'node:fs/promises';
 import { Transform } from 'node:stream';
@@ -23,7 +22,6 @@ export const each = (change) => new Transform({
   },
 });
 
-// {{site.name}}, {{site.email}} … in Seiten und Bausteinen ersetzen
 export const fill = (html, config, where) => html.replace(/\{\{site\.(\w+)\}\}/g, (match, key) => {
   if (!(key in config)) throw new Error(`${where}: ${match} fehlt in site.config.json`);
   return String(config[key]);
@@ -38,14 +36,12 @@ export const siteData = () => {
   });
 };
 
-// Cookie-Banner nur, wenn er in site.config.json eingeschaltet ist (nicht im Dashboard)
 const addConsent = (html, name, config) => {
   if (!config.cookieBanner || name.startsWith('app/')) return html;
   const banner = fill(readFileSync('src/partials/consent.html', 'utf8'), config, 'consent.html');
   return html.replace('</body>', () => `${banner}</body>`);
 };
 
-// sitemap.xml und robots.txt aus den vorhandenen Seiten
 export async function seoFiles() {
   const config = readConfig();
   await mkdir('dist', { recursive: true });

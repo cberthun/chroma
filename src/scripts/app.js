@@ -2,7 +2,6 @@
 (() => {
   const $$ = (s, root = document) => [...root.querySelectorAll(s)];
 
-  // Seitenleiste auf kleinen Bildschirmen
   const sidebar = document.querySelector('[data-sidebar]');
   const backdrop = document.querySelector('[data-backdrop]');
   const toggle = document.querySelector('[data-sidebar-toggle]');
@@ -18,7 +17,19 @@
   const page = document.body.dataset.page;
   $$(`[data-side="${page}"]`).forEach((a) => a.setAttribute('aria-current', 'page'));
 
-  // Schnellsuche mit Strg/Cmd + K
+  const groups = $$('[data-side-group]');
+  let closed = [];
+  try { closed = JSON.parse(localStorage.getItem('chroma-side-closed')) || []; } catch { /* z. B. privater Modus */ }
+  groups.forEach((group) => {
+    const name = group.dataset.sideGroup;
+    group.open = !closed.includes(name) || Boolean(group.querySelector('[aria-current="page"]'));
+    group.querySelector('summary').addEventListener('click', () => {
+      closed = closed.filter((other) => other !== name);
+      if (group.open) closed.push(name);
+      try { localStorage.setItem('chroma-side-closed', JSON.stringify(closed)); } catch { /* gilt dann nur bis zum Neuladen */ }
+    });
+  });
+
   const palette = document.getElementById('palette');
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && sidebar && toggle?.getAttribute('aria-expanded') === 'true') setSidebar(false);
@@ -28,7 +39,6 @@
     }
   });
 
-  // Demo-Formulare: nichts senden, optional zum nächsten Bildschirm
   $$('[data-next], [data-save]').forEach((form) => form.addEventListener('submit', (e) => {
     e.preventDefault();
     if (form.dataset.next) { window.location.href = form.dataset.next; return; }
@@ -38,10 +48,8 @@
     setTimeout(() => { box.hidden = true; }, 3000);
   }));
 
-  // Drucken oder als PDF speichern
   $$('[data-print]').forEach((button) => button.addEventListener('click', () => window.print()));
 
-  // Zeiterfassung: Timer und neue Einträge (nur bis zum Neuladen)
   $$('[data-tracker]').forEach((root) => {
     const form = root.querySelector('form');
     const button = root.querySelector('[data-timer]');
@@ -92,7 +100,6 @@
     form.querySelector('[type="submit"]').addEventListener('click', () => { if (start) stop(); });
   });
 
-  // Code-Felder: automatisch weiterspringen
   $$('[data-otp]').forEach((group) => {
     const fields = $$('input', group);
     fields.forEach((field, i) => {
@@ -111,7 +118,6 @@
     });
   });
 
-  // Alle Zeilen auswählen
   $$('[data-select-all]').forEach((all) => {
     const rows = $$('tbody input[type="checkbox"]', all.closest('table'));
     const count = document.querySelector('[data-selected]');
@@ -125,7 +131,6 @@
     rows.forEach((r) => r.addEventListener('change', update));
   });
 
-  // Liniendiagramm: Fadenkreuz und Tooltip (auch mit Pfeiltasten)
   $$('[data-chart]').forEach((chart) => {
     const data = JSON.parse(chart.dataset.chart);
     const cross = chart.querySelector('[data-cross]');
